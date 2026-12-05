@@ -1,5 +1,7 @@
-# 实际采集流中的阴性对照
+# Negative controls from the collector
 
-64 份 2026-12-04 的 SEC 8-K（含可能的修订）主文档。使用本程序启动后实际下载的原始字节、SEC 受理时刻与本机收到时间；筛选的是未列示 EX-99 附件、主题明确且没有合并营收金额预测的主文档。先用非财报主题、营业额/销售相关字词筛选，再核对披露主题，按 accession 排序冻结标签。公司行为包括投票、融资、人事、上市规则及股份交易。证据保存在 gold.json，原件地址和校验摘要在 sources.json。
+This cohort contains 64 primary Form 8-K documents filed on December 4, 2026. The selection includes amendments where applicable. The originals came from the running collector, which recorded their unmodified bytes, SEC acceptance times, and local receipt times.
 
-这组数据用于检查简单阴性文档是否产生误报，不能估计所有 SEC 新闻流中的误报率。盈利公告中混有季度/分部指引的困难阴性样本在另外两个留出组中。
+We selected primary documents with a clear non-earnings subject, no listed EX-99 attachment, and no numeric consolidated revenue forecast. We screened by subject and revenue or sales terminology, reviewed each disclosed event, sorted by accession, and froze the labels. The filings cover votes, financing, personnel changes, listing rules, and share transactions. `gold.json` contains the supporting evidence. `sources.json` contains the document URLs and checksums.
+
+These files test for false positives in straightforward negative examples. They cannot establish the false-positive rate across the SEC feed. The other two held-out cohorts include earnings releases with more difficult quarterly and segment-level guidance.

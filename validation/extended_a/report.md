@@ -1,27 +1,31 @@
-# SEC 营收指引提取核验
+# SEC Revenue Guidance Extraction Results
 
-本组包括 64 份文档，覆盖 8 家公司。金额统一为美元。
+This sample covers 64 filings from 8 issuers. All amounts are in US dollars.
 
 | Metric | Correct / total |
 |---|---:|
-| exact_documents | 37/64 |
-| range_recall | 28/55 |
-| range_precision | 28/28 |
-| main_year | 27/54 |
-| main_low | 27/54 |
-| main_high | 27/54 |
-| baseline_observations | 9/20 |
-| skip_specificity | 10/10 |
-| two_document_old_and_new | 18/34 |
-| end_to_end_old_new_direction | 18/34 |
-| end_to_end_up | 15/29 |
-| direction_only | 18/34 |
-| end_to_end_down | 0/2 |
-| end_to_end_unchanged | 3/3 |
+| Filings with all expected ranges or a correct skip | 37/64 |
+| Expected ranges captured exactly (recall) | 28/55 |
+| Reported ranges that match exactly (precision) | 28/28 |
+| Primary range with the correct fiscal year | 27/54 |
+| Primary range with the correct year and lower bound | 27/54 |
+| Primary range with the correct year and upper bound | 27/54 |
+| Initial and snapshot observations identified correctly | 9/20 |
+| Filings correctly skipped | 10/10 |
+| Prior and current ranges across paired filings | 18/34 |
+| Exact prior range, current range and direction | 18/34 |
+| Fully matched increases | 15/29 |
+| Changes with the correct direction | 18/34 |
+| Fully matched decreases | 0/2 |
+| Fully matched unchanged midpoints | 3/3 |
 
-区间精确命中要求财年、低值和高值全部一致。漏提和多提的行分别进入召回率和精确率的分母。单篇新旧区间核验和前后两篇公告核验可涵盖同一事件，因此不能把两个分母相加。端到端指标按时间顺序比较本篇明确旧值或此前成功提取的同公司同财年记录，同时要求新旧两对端点与方向全部正确。initial/snapshot 只评估有无起始观察。
+An exact range matches the fiscal year and both bounds. Recall uses every expected range as its denominator. Precision uses every range the extractor reported.
 
-| 公告 | 人工分类 | 当前区间/跳过 | 单篇新旧 | 前后两篇 | 端到端变动 |
+The single-filing and paired-filing checks can cover the same event. End-to-end scoring processes filings in chronological order and uses an explicit prior range or the last successfully extracted range for the same issuer and fiscal year. A match requires all four bounds and the direction of the midpoint change. Initial and snapshot cases are scored as starting observations.
+
+✓ = pass, ✗ = miss, — = not applicable
+
+| SEC filing | Reference label | Current range or skip | Both ranges in one filing | Both ranges across filings | End-to-end change |
 |---|---|---|---|---|---|
 | [ddog20231107](https://www.sec.gov/Archives/edgar/data/1561550/000156155023000053/ex-991x20230930x8k.htm) | snapshot | ✓ | — | — | — |
 | [zm20231120](https://www.sec.gov/Archives/edgar/data/1585521/000158552123000246/zm-20231120ex991.htm) | snapshot | ✗ | — | — | — |
@@ -88,4 +92,4 @@
 | [docu20250904](https://www.sec.gov/Archives/edgar/data/1261333/000126133325000129/q226ex-991er.htm) | up | ✗ | — | ✗ | ✗ |
 | [asgn20251022](https://www.sec.gov/Archives/edgar/data/890564/000089056425000058/earningsrelease-q325.htm) | skip | ✓ | — | — | — |
 
-逐条标注理由见 gold.json，实际提取的原文证据及错误见 results.json。来源、原件路径与摘要校验值见 sources.json。
+Review the reference labels and their rationale in `gold.json`, extracted evidence and errors in `results.json`, and source URLs, local filenames and checksums in `sources.json`.

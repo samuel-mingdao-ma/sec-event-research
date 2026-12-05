@@ -1,19 +1,21 @@
-# SEC 全年营收指引提取验证
+# Full-year revenue guidance validation
 
-冻结的提取器版本为 `f634ea7ca0351ecc1a16c704545130bcddd4939a93293b4efab1017f08c36bfc`。共核对 215 个不同的 SEC 申报编号。26 份边界样本用于开发，125 份业绩公告用于冻结后的检验，另有 64 份日常公告用于检查误报。标签和逐项理由由本项目基于 SEC 原文建立，未经过独立人工审计。
+Frozen extractor SHA-256: `f634ea7ca0351ecc1a16c704545130bcddd4939a93293b4efab1017f08c36bfc`.
 
-| 样本 | 份数 | 当前区间完全一致或正确跳过 | 报出区间中的正确数 | 应有区间中的正确数 | 新旧端点与方向都正确 |
+The validation covers 215 distinct SEC accessions. We used 26 challenging filings for development, evaluated the frozen parser on 125 held-out earnings releases, and checked it for false positives on 64 routine filings. The project assigned each reference label and recorded its rationale from the original SEC document. The labels have not undergone independent human audit.
+
+| Cohort | Filings | Exact current ranges or correct skip | Correct / reported ranges | Correct / eligible ranges | Both ranges and direction correct |
 |---|---:|---:|---:|---:|---:|
-| [开发集](report.md) | 26 | 26/26 | 17/17 | 17/17 | 13/13 |
-| [软件与 IT 服务](extended_a/report.md) | 64 | 37/64 | 28/28 | 28/55 | 18/34 |
-| [医药和医疗](extended_b/report.md) | 61 | 52/61 | 31/35 | 31/38 | 18/26 |
-| **两组留出业绩公告** | **125** | **89/125** | **59/63（93.7%）** | **59/93（63.4%）** | **36/60（60.0%）** |
-| [采集流阴性对照](stream_controls/report.md) | 64 | 64/64 | — | — | — |
+| [Development](report.md) | 26 | 26/26 | 17/17 | 17/17 | 13/13 |
+| [Software and IT services](extended_a/report.md) | 64 | 37/64 | 28/28 | 28/55 | 18/34 |
+| [Pharmaceuticals and healthcare](extended_b/report.md) | 61 | 52/61 | 31/35 | 31/38 | 18/26 |
+| **Combined held-out earnings releases** | **125** | **89/125** | **59/63 (93.7%)** | **59/93 (63.4%)** | **36/60 (60.0%)** |
+| [Collector-stream negative controls](stream_controls/report.md) | 64 | 64/64 | — | — | — |
 
-一份公告有时同时给出两个财年的指引，因此区间数与公告数不同。金额精确到美元，方向按区间中点判断。变动考核允许使用公告明示的前值，或按时序从同公司同财年的上一条可用观察取得前值；只有四个端点和方向全部相符才算完整命中。在留出集的五次下调中完整命中一次。样本按发行人聚集，行业和公司模板集中。开发集最初的版本与错误保存在 [baseline](baseline/report.md)。
+A filing can give guidance for two fiscal years, so filing and range counts can differ. We compare amounts to the nearest dollar and assign direction by midpoint. The parser can use a previous range stated in the current document or the last available observation for the same issuer and fiscal year. A change counts as fully correct only when all four endpoints and the direction match. Of five downward revisions in the holdout, the parser fully recovered one. The sample clusters around a small number of issuers, sectors, and reporting templates. The original development parser and its errors are preserved in the [baseline report](baseline/report.md).
 
-例如 Okta 的 FY2025 区间从 24.60–24.70 亿美元上调至 24.95–25.05 亿美元，按前后披露成功连接。默克的一份公告并列含 Organon 和持续经营业务的两套预测，规则仍然报出了单一区间。前一类证据可以进研究候选，后一类需要人工复核。[Okta SEC 公告](https://www.sec.gov/Archives/edgar/data/1660134/000166013424000019/okta-01312024_ex991.htm) · [默克 SEC 公告](https://www.sec.gov/Archives/edgar/data/310158/000110465921056877/tm2114316d1_ex99-1.htm)
+In Okta's FY2025 disclosures, the parser linked a previous range of $2.460–$2.470 billion to a new range of $2.495–$2.505 billion. A Merck filing illustrates a failure case: it presented forecasts both including Organon and on a continuing-operations basis, and the parser returned a single range. An analyst can use the Okta observation as a research candidate and should review the Merck case before treating the figures as comparable. [Okta filing](https://www.sec.gov/Archives/edgar/data/1660134/000166013424000019/okta-01312024_ex991.htm) · [Merck filing](https://www.sec.gov/Archives/edgar/data/310158/000110465921056877/tm2114316d1_ex99-1.htm)
 
-每个样本组的 sources.json 保存原件地址和 SHA-256，gold.json 保存预先标注的值和依据，results.json 记录该版本逐条给出的结果。全部评分均可使用已保存的原件离线复现。本次验证针对信息提取；策略收益仍待单独回测。
+In each cohort, `sources.json` records document URLs and SHA-256 checksums, `gold.json` stores the reference values and supporting evidence, and `results.json` records each parser prediction. The scores can be reproduced offline from the archived files. Strategy returns require a separate backtest.
 
-另用临时 SQLite 按 SEC 受理顺序回放了全部 125 份留出业绩公告，经实际采集器的解析、入库和历史区间比较逻辑，写入 63 个区间。新旧区间、方向和中点变化率全部正确的仍是 36/60，与离线评估逐笔一致。这 36 次均用到了较早一篇已观测公告。本机从未把回放时刻记为历史上的接收时间。[实际存储路径回放结果](store_replay.json)
+We also replayed all 125 held-out earnings filings in SEC acceptance order through the collector's parsing, SQLite storage, and prior-range comparison logic. It stored 63 ranges. Both ranges, direction, and percentage change in midpoint were correct for 36 of 60 comparable events, agreeing case by case with the offline evaluation. All 36 used a previously observed filing. The replay recorded its actual local receipt times and preserved historical acceptance times separately. [SQLite replay results](store_replay.json)

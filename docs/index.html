@@ -1,70 +1,70 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="Filing Desk 美股公告研究台：查看 SEC 披露、全年营收指引和可核查的历史原文。">
-  <title>Filing Desk · 美股公告研究台</title>
+  <meta name="description" content="Explore SEC filings, compare full-year revenue guidance and verify changes against the original disclosures.">
+  <title>Filing Desk · SEC Filing Monitor</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./styles.css">
   <script src="./app.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#workspace">跳到公告列表</a>
+  <a class="skip" href="#workspace">Skip to the filing browser</a>
   <header class="header">
     <div class="frame header-inner">
-      <a class="brand" href="./" aria-label="Filing Desk 主页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Filing Desk</a>
-      <nav class="site-nav" aria-label="网站导航"><a href="#method">验证结果</a><a id="repo-link" hidden>GitHub</a></nav>
+      <a class="brand" href="./" aria-label="Filing Desk home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Filing Desk</a>
+      <nav class="site-nav" aria-label="Site navigation"><a href="#method">Validation</a><a id="repo-link" hidden>GitHub</a></nav>
     </div>
   </header>
 
   <main class="frame">
     <section class="intro" aria-labelledby="headline">
       <div>
-        <h1 id="headline">美股公告研究台</h1>
-        <p>查阅 SEC 原始披露，追踪公司全年营收指引的变化。</p>
-        <div class="freshness"><span>快照更新</span><time id="generated-at">读取中</time><button id="refresh" class="refresh" type="button" aria-label="重新载入公开快照" title="重新载入公开快照">↻</button></div>
+        <h1 id="headline">SEC filing monitor</h1>
+        <p>Track changes in full-year revenue guidance and read the original SEC filings.</p>
+        <div class="freshness"><span>Snapshot updated</span><time id="generated-at">Loading</time><button id="refresh" class="refresh" type="button" aria-label="Reload public snapshot" title="Reload public snapshot">↻</button></div>
       </div>
       <figure class="distribution" aria-labelledby="chart-caption">
-        <figcaption id="chart-caption"><span>快照内的公告</span><span class="figure-total"><strong id="filing-total">—</strong><span>份</span></span></figcaption>
+        <figcaption id="chart-caption"><span>Filings by form</span><span class="figure-total"><strong id="filing-total">—</strong></span></figcaption>
         <div class="bar" id="distribution-bar" aria-hidden="true"></div>
-        <ul class="legend" id="distribution-legend" aria-label="表单分布"></ul>
+        <ul class="legend" id="distribution-legend" aria-label="Number of filings by form"></ul>
       </figure>
     </section>
 
-    <section class="workspace" id="workspace" aria-label="披露浏览器">
-      <div class="tabs" role="tablist" aria-label="数据视图">
-        <button role="tab" id="tab-filings" aria-controls="workspace-panel" aria-selected="true" data-tab="filings">最近公告</button>
-        <button role="tab" id="tab-guidance" aria-controls="workspace-panel" aria-selected="false" tabindex="-1" data-tab="guidance">营收指引</button>
-        <button role="tab" id="tab-examples" aria-controls="workspace-panel" aria-selected="false" tabindex="-1" data-tab="examples">历史样例</button>
+    <section class="workspace" id="workspace" aria-label="Filing browser">
+      <div class="tabs" role="tablist" aria-label="Data views">
+        <button role="tab" id="tab-filings" aria-controls="workspace-panel" aria-selected="true" data-tab="filings">Recent filings</button>
+        <button role="tab" id="tab-guidance" aria-controls="workspace-panel" aria-selected="false" tabindex="-1" data-tab="guidance">Guidance</button>
+        <button role="tab" id="tab-examples" aria-controls="workspace-panel" aria-selected="false" tabindex="-1" data-tab="examples">Historical examples</button>
       </div>
       <div role="tabpanel" id="workspace-panel" aria-labelledby="tab-filings">
         <div class="work-grid">
           <div class="ledger">
-            <p id="view-note" class="view-note">按 SEC 受理时间倒序排列。</p>
+            <p id="view-note" class="view-note">Sorted by SEC acceptance time, newest first. All times Eastern.</p>
             <div class="tools">
-              <label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" aria-label="搜索公告" placeholder="搜索公司或申报编号" autocomplete="off"></label>
-              <label class="select-wrap"><span class="sr-only" id="filter-label">筛选表单</span><select id="filter" aria-labelledby="filter-label"><option>全部表单</option></select></label>
+              <label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" aria-label="Search filings" placeholder="Search company or accession number" autocomplete="off"></label>
+              <label class="select-wrap"><span class="sr-only" id="filter-label">Filter by form</span><select id="filter" aria-labelledby="filter-label"><option>All forms</option></select></label>
             </div>
-            <div id="list-wrap" aria-busy="true"><p class="empty">正在读取公开快照…</p></div>
+            <div id="list-wrap" aria-busy="true"><p class="empty">Loading the public snapshot…</p></div>
             <div class="pagination">
               <span id="count" aria-live="polite"></span>
-              <div class="page-buttons"><button type="button" id="prev" aria-label="上一页" disabled>上一页</button><button type="button" id="next" aria-label="下一页" disabled>下一页</button></div>
+              <div class="page-buttons"><button type="button" id="prev" aria-label="Previous" disabled>Previous</button><button type="button" id="next" aria-label="Next" disabled>Next</button></div>
             </div>
           </div>
-          <aside id="inspector" class="inspector" aria-label="所选记录详情" tabindex="-1"><h2>公告详情</h2><p class="muted">正在读取数据。</p></aside>
+          <aside id="inspector" class="inspector" aria-label="Selected record details" tabindex="-1"><h2>Filing details</h2><p class="muted">Loading data.</p></aside>
         </div>
       </div>
     </section>
 
     <section class="method" id="method" aria-labelledby="method-title">
-      <div class="method-intro"><h2 id="method-title">提取效果如何？</h2><p id="validation-note">以留出业绩公告核验全年营收区间及变动方向。</p></div>
+      <div class="method-intro"><h2 id="method-title">Extraction accuracy</h2><p id="validation-note">Full-year revenue ranges and revisions were checked against held-out earnings releases.</p></div>
       <dl class="metrics" id="metrics"></dl>
     </section>
   </main>
-  <footer><div class="frame footer-inner"><span>Filing Desk</span><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">数据来源 · SEC EDGAR</a></div></footer>
+  <footer><div class="frame footer-inner"><span>Filing Desk</span><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">Source · SEC EDGAR</a></div></footer>
   <p class="sr-only" role="status" id="status"></p>
-  <noscript><p>请启用 JavaScript 以查询公告和查看指引。</p></noscript>
+  <noscript><p>Enable JavaScript to browse filings and compare revenue guidance.</p></noscript>
 </body>
 </html>

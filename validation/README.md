@@ -1,19 +1,23 @@
-# 如何复核真实公告提取结果
+# Reproduce the filing validation
 
-从 GitHub 克隆项目后，先用 `python3 validation/fetch_originals.py` 根据来源清单从 SEC 下载并校验原件。原件齐备后，下面的评估命令都可以离线运行。
+After cloning the project, run `python3 validation/fetch_originals.py` to download and verify the SEC originals listed in the source manifests. Once downloaded, the evaluations run offline.
 
 ```bash
 python3 validation/evaluate.py validation
 python3 validation/evaluate.py validation --parser validation/baseline/extractor.py --out /tmp/sec-guidance-baseline
 ```
 
-本目录的开发样本包含 26 个不同的 SEC 申报编号、11 家发行人，共 17 份有效的年度美元总营收区间和 9 份应跳过的文件。样本覆盖相邻季度的指引变化和重申，也包括季度指引、撤回、产品级收入、欧元、增速百分比以及因剥离业务改变合并范围的反例。人为选择的困难样本无法代表整个市场中各类事件的频率。
+The development set contains 26 distinct SEC accessions from 11 issuers. Seventeen contain eligible full-year USD consolidated revenue ranges, and nine should be skipped. The set includes revisions and reaffirmations in successive quarters. It also covers quarterly guidance, withdrawals, product-specific revenue, euro-denominated forecasts, growth percentages, and changes in consolidation scope following a divestiture. These deliberately selected cases do not establish market-wide event frequencies.
 
-- `raw/` 保存下载的完整 SEC 文件。 `sources.json` 保存原件地址、SEC 索引页、SEC 接收时刻、这次下载的 UTC 时刻和原件 SHA-256。下载日期仅表示本次验证取得文件的时间。
-- `gold.json` 保存逐份核对的财年、美元端点、上一份参照公告，以及核对理由。`prior_in_doc` 仅在本篇给出旧区间数值时填写。`prior_doc` 指向一份较早的同财年原件。`initial` 表示发布年度新指引，首次看见但无法确认初始发布的数值可以标为 `snapshot`。两者在数值评分中均作为起始观察。
-- `results.json` 记录逐份预测、证据、人工值、单项对错，以及评估的程序版本和标签文件 SHA-256。`report.md` 提供一页对照，公告编号可以点击打开。
-- `baseline/` 保存第一次运行的程序和结果。人工标注先于首次评估冻结。随后用这 26 份修正了年度段落标题、旧值换行和业务剥离等规则，所以当前 `report.md` 是开发集回归结果。每个扩展目录单独运行，以其报告记录的程序哈希为准。
+- `raw/` holds the complete downloaded SEC files. `sources.json` records each document URL, SEC index page, SEC acceptance time, UTC download time, and SHA-256 checksum. The download timestamp records when this project obtained the file.
+- `gold.json` contains the reviewed fiscal year, range endpoints in US dollars, reference filing, and label rationale. `prior_in_doc` is populated only when the filing gives the old numbers. `prior_doc` points to an earlier original for the same fiscal year. The `initial` label identifies newly issued annual guidance. A `snapshot` is the first value observed in the corpus when the date of initial guidance cannot be established. Both count as starting observations in the numeric evaluation.
+- `results.json` records predictions, evidence, reference values, field-level checks, and the SHA-256 hashes of the parser and label file. `report.md` summarizes each result and links the accession to the original filing.
+- `baseline/` preserves the first parser and its results. We froze the labels before the initial evaluation. We then used these 26 files to improve handling of annual-section headings, prior ranges that wrap onto another line, and divestitures. The current `report.md` therefore reports development-set regression results. Evaluate each additional cohort separately and use its recorded parser hash to identify the version.
 
-**三个分母回答不同的问题。** 读对一份公告的当前区间，要求财年、低值、高值都正确。能复原单篇明确给出的变化，还要求读对该篇中的旧值。按时序重建变动，则允许读取之前已经成功提取的同公司、同财年的年度区间。金额比较精确到 1 美元，变动方向按新旧区间中点判断。连续两次中点相同、区间宽度变化时，方向归为 unchanged，两个端点仍要分别读对。
+## How the scores work
 
-时序验证只遍历本组已标注的公告。它检验逐条抽取和连接的结果，无法证明所有历史中间更新都已找到。这份结果也没有计入交易收益或发布当时的可成交价格。
+A current range counts as correct only when its fiscal year and both endpoints match. A single-document revision also requires the previous endpoints to match the figures explicitly cited in that document. In chronological evaluation, the parser can use an earlier range it successfully extracted for the same issuer and fiscal year.
+
+Amounts are compared to the nearest US dollar. Direction follows the movement in the range midpoint. A range that changes width but keeps the same midpoint is labeled `unchanged`. All endpoints must still match.
+
+The chronological evaluation covers the labeled filings in each cohort. It tests extraction and linking and cannot establish that the corpus includes every intermediate update. Trading returns and executable prices at the time of the original announcement are outside this evaluation.

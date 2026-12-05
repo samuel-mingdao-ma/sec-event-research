@@ -2,17 +2,19 @@
 
 const $ = id => document.getElementById(id);
 const viewConfig = {
-  filings: { tab: "最近公告", note: "按 SEC 受理时间排列，时间均为美东时间。", filter: "全部表单", search: "搜索公司或申报编号" },
-  guidance: { tab: "营收指引", note: "当前公开快照中，已提取全年营收区间的公司披露。", filter: "全部方向", search: "搜索公司或财年" },
-  examples: { tab: "历史样例", note: "选自历史验证集的已核对样例，以前后公告还原指引变化。", filter: "全部方向", search: "搜索公司或财年" }
+  filings: { tab: "Recent filings", note: "Sorted by SEC acceptance time, newest first. All times Eastern.", filter: "All forms", search: "Search company or accession number" },
+  guidance: { tab: "Guidance", note: "Full-year revenue ranges extracted from the current public snapshot.", filter: "All revisions", search: "Search company or fiscal year" },
+  examples: { tab: "Historical examples", note: "Verified historical examples with the source filings used to compare guidance.", filter: "All revisions", search: "Search company or fiscal year" }
 };
-const directionText = { up: "上调", down: "下调", unchanged: "持平", range_only: "仅有现值" };
-const basisText = { explicit: "本篇明确列出前值", observed: "与较早收录的公告比较", range_only: "仅有当前区间" };
+const directionText = { up: "Raised", down: "Lowered", unchanged: "Unchanged", range_only: "Range only" };
+const basisText = { explicit: "Prior range stated in this filing", observed: "Compared with an earlier filing", range_only: "Current range only" };
 const colors = ["#28563f", "#6a8965", "#a0b490", "#c4ceac", "#dddcca"];
 const pageSize = 8;
+const narrow = matchMedia("(max-width:680px)");
 const state = Object.fromEntries(Object.keys(viewConfig).map(key => [key, { query: "", filter: "", page: 0, selected: "" }]));
-const et = new Intl.DateTimeFormat("zh-CN", { timeZone: "America/New_York", hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" });
-const units = new Intl.NumberFormat("zh-CN",{maximumFractionDigits:10});
+const dateET = new Intl.DateTimeFormat("en-US", {timeZone:"America/New_York",month:"short",day:"numeric",year:"numeric"});
+const clockET = new Intl.DateTimeFormat("en-US", {timeZone:"America/New_York",hour:"numeric",minute:"2-digit",hour12:true});
+const units = new Intl.NumberFormat("en-US",{maximumFractionDigits:10});
 let data = null;
 let current = "filings";
 let requestInFlight = false;
@@ -24,22 +26,22 @@ function el(tag,text,cls) {
   return element;
 }
 function timeET(text) {
-  if (!text || !Number.isFinite(Date.parse(text))) return "未记录";
-  return et.format(new Date(text)).replaceAll("/",".");
+  if (!text || !Number.isFinite(Date.parse(text))) return "Not recorded";
+  return dateET.format(new Date(text)) + ", " + clockET.format(new Date(text)) + " ET";
 }
 function moneyBand(lo,hi) {
-  if (!Number.isFinite(lo) || !Number.isFinite(hi)) return "未提供";
-  const unit = Math.max(Math.abs(lo),Math.abs(hi)) >= 1e8 ? 1e8 : 1e4;
-  const suffix = unit === 1e8 ? " 亿美元" : " 万美元";
-  if (lo === hi) return units.format(lo/unit) + suffix;
-  return units.format(lo/unit) + " – " + units.format(hi/unit) + suffix;
+  if (!Number.isFinite(lo) || !Number.isFinite(hi)) return "Not available";
+  const largest = Math.max(Math.abs(lo), Math.abs(hi));
+  const [unit, suffix] = largest >= 1e9 ? [1e9, "B"] : largest >= 1e6 ? [1e6, "M"] : largest >= 1e3 ? [1e3, "K"] : [1, ""];
+  const amount = value => "$" + units.format(value / unit) + suffix;
+  return lo === hi ? amount(lo) : amount(lo) + "–" + amount(hi);
 }
 function midpointRevision(row) {
   if (![row.old_low,row.old_high,row.low,row.high].every(Number.isFinite)) return "";
   const old = (row.old_low+row.old_high)/2;
   if (old <= 0) return "";
   const pct = 100*((row.low+row.high)/2-old)/old;
-  return new Intl.NumberFormat("zh-CN",{signDisplay:"exceptZero",maximumFractionDigits:2}).format(pct) + "%";
+  return new Intl.NumberFormat("en-US",{signDisplay:"exceptZero",maximumFractionDigits:2}).format(pct) + "%";
 }
 function officialLink(url,label,cls) {
   try {
@@ -57,16 +59,16 @@ function textRow(dl,name,value) {
 function rowId(row) { return current === "filings" ? row.accession : row.id; }
 
 function renderOverview() {
-  $("generated-at").textContent = timeET(data.generated_at) + " ET";
+  $("generated-at").textContent = timeET(data.generated_at);
   $("generated-at").dateTime = data.generated_at || "";
-  $("generated-at").title = "采集最近一次成功轮询：" + timeET(data.latest_poll_at) + " ET";
+  $("generated-at").title = "Last successful SEC poll: " + timeET(data.latest_poll_at);
   const tally = new Map();
   for (const item of data.filings) {
-    const form = item.form || "其他";
+    const form = item.form || "Other";
     tally.set(form,(tally.get(form)||0)+1);
   }
   const groups = [...tally].sort((a,b)=>b[1]-a[1]);
-  if (groups.length > 4) groups.splice(4,Infinity,["其他",groups.slice(4).reduce((sum,[,n])=>sum+n,0)]);
+  if (groups.length > 4) groups.splice(4,Infinity,["Other",groups.slice(4).reduce((sum,[,n])=>sum+n,0)]);
   $("filing-total").textContent = data.filings.length;
   const bar=$("distribution-bar"), legend=$("distribution-legend"); bar.replaceChildren(); legend.replaceChildren();
   groups.forEach(([label,count],i)=>{
@@ -76,8 +78,8 @@ function renderOverview() {
   });
   const v=data.validation||{}, metrics=$("metrics");
   metrics.replaceChildren();
-  $("validation-note").textContent = Number.isFinite(v.holdout_filings) ? "冻结规则后，在 "+v.holdout_filings+" 份留出业绩公告中核验。" : "以留出业绩公告核验全年营收区间及变动方向。";
-  for (const [label,n,d] of [["区间精确率",v.correct_ranges,v.reported_ranges],["区间召回率",v.correct_ranges,v.total_ranges],["变动完整命中率",v.correct_changes,v.total_changes]]) {
+  $("validation-note").textContent = Number.isFinite(v.holdout_filings) ? "Tested on "+v.holdout_filings+" held-out earnings releases." : "Tested against held-out earnings releases.";
+  for (const [label,n,d] of [["Range precision",v.correct_ranges,v.reported_ranges],["Range recall",v.correct_ranges,v.total_ranges],["Complete revisions identified",v.correct_changes,v.total_changes]]) {
     const cell=el("div"), val=Number.isFinite(n)&&d>0 ? (100*n/d).toFixed(1)+"%" : "—";
     const number=el("dd",val); number.title=n+" / "+d;
     cell.append(el("dt",label),number); metrics.append(cell);
@@ -91,8 +93,8 @@ function renderFilters() {
     const tab=$("tab-"+name);tab.setAttribute("aria-selected",String(name===current));tab.tabIndex=name===current ? 0 : -1;
   }
   $("view-note").textContent=def.note;
-  $("search").placeholder=def.search; $("search").value=cur.query; $("search").setAttribute("aria-label",def.search);
-  $("filter-label").textContent=current==="filings"?"筛选表单":"筛选指引方向";
+  $("search").placeholder=narrow.matches ? "Search" : def.search; $("search").value=cur.query; $("search").setAttribute("aria-label",def.search);
+  $("filter-label").textContent=current==="filings"?"Filter by form":"Filter by revision";
   const all=el("option",def.filter);all.value="";select.replaceChildren(all);
   const choices=current==="filings"
     ? [...new Set((data?.filings||[]).map(r=>r.form).filter(Boolean))].sort().map(key=>[key,key])
@@ -104,35 +106,35 @@ function renderFilters() {
 function showDetail(row) {
   const detail=$("inspector");detail.replaceChildren();
   const heading=el("div",undefined,"report-head");
-  heading.append(el("span",current==="filings"?"公告详情":current==="examples"?"历史样例详情":"营收指引详情"));
-  const back=el("button","返回列表","back-list");back.type="button";back.addEventListener("click",()=>{
+  heading.append(el("span",current==="filings"?"Filing details":current==="examples"?"Historical example":"Guidance details"));
+  const back=el("button","Back to list","back-list");back.type="button";back.addEventListener("click",()=>{
     const target=document.querySelector("tr.selected button")||$("search");target.focus();target.scrollIntoView({block:"center"});
   });
   if (row) heading.append(back);
   detail.append(heading);
-  if (!row) { detail.append(el("p","选择一条记录即可查看原文和相关数据。","muted")); return; }
-  detail.append(el("h2",row.company || "发行人未识别"));
+  if (!row) { detail.append(el("p","Select a record to see the source filing and its details.","muted")); return; }
+  detail.append(el("h2",row.company || "Unidentified issuer"));
   const dl=el("dl");detail.append(dl);
   if (current==="filings") {
-    textRow(dl,"表单",row.form || "未记录");
-    textRow(dl,"SEC 受理",timeET(row.accepted_at)+" ET");
-    textRow(dl,"本机首次发现",timeET(row.first_seen_at)+" ET");
-    textRow(dl,"申报编号",row.accession || "未记录");
+    textRow(dl,"Form",row.form || "Not recorded");
+    textRow(dl,"SEC accepted",timeET(row.accepted_at));
+    textRow(dl,"First seen by collector",timeET(row.first_seen_at));
+    textRow(dl,"Accession number",row.accession || "Not recorded");
   } else {
-    textRow(dl,"适用财年","FY "+row.fiscal_year);
-    textRow(dl,"变化",directionText[row.direction]||"待核验");
-    textRow(dl,"上次区间",moneyBand(row.old_low,row.old_high));
-    textRow(dl,"本次区间",moneyBand(row.low,row.high));
-    const change=midpointRevision(row);if (change) textRow(dl,"中点变化",change);
-    textRow(dl,"前值依据",basisText[row.basis] || "未记录");
-    textRow(dl,"SEC 受理",timeET(row.accepted_at)+" ET");
+    textRow(dl,"Fiscal year","FY "+row.fiscal_year);
+    textRow(dl,"Revision",directionText[row.direction]||"Unverified");
+    textRow(dl,"Prior range",moneyBand(row.old_low,row.old_high));
+    textRow(dl,"Current range",moneyBand(row.low,row.high));
+    const change=midpointRevision(row);if (change) textRow(dl,"Midpoint change",change);
+    textRow(dl,"Comparison basis",basisText[row.basis] || "Not recorded");
+    textRow(dl,"SEC accepted",timeET(row.accepted_at));
     if (row.evidence) {
       const evidence=el("div",undefined,"evidence");
-      evidence.append(el("h3","披露原文摘录"),el("blockquote",row.evidence));detail.append(evidence);
+      evidence.append(el("h3","Filing excerpt"),el("blockquote",row.evidence));detail.append(evidence);
     }
   }
-  const source=officialLink(row.sec_url,"查看 SEC 原文","source-btn");if(source) detail.append(source);
-  const prior=officialLink(row.prior_sec_url,"上次披露原文","prior-link");if(prior) detail.append(prior);
+  const source=officialLink(row.sec_url,"Read SEC filing","source-btn");if(source) detail.append(source);
+  const prior=officialLink(row.prior_sec_url,"Prior SEC filing","prior-link");if(prior) detail.append(prior);
 }
 function filteredRows() {
   const cur=state[current], q=cur.query.toLocaleLowerCase().trim();
@@ -156,46 +158,55 @@ function paintList() {
       tr.querySelector("button").setAttribute("aria-pressed",String(selected));
     }
     showDetail(row);
-    if (moveFocus&&matchMedia("(max-width:680px)").matches) {
+    if (moveFocus&&narrow.matches) {
       $("inspector").focus({preventScroll:true});$("inspector").scrollIntoView({block:"start"});
-    } else $("status").textContent="已选择 "+row.company;
+    } else $("status").textContent="Selected "+row.company;
   }
   if (visible.length) {
     const table=el("table"),head=el("thead"), hr=el("tr");
     table.setAttribute("aria-label",viewConfig[current].tab);
-    for (const title of ["公司",current==="filings"?"表单":"变动","SEC 受理 · ET"]) {
+    for (const title of ["Company",current==="filings"?"Form":"Revision","Accepted (ET)"]) {
       const th=el("th",title);th.scope="col";hr.append(th);
     }
     head.append(hr);const body=el("tbody");
     for (const row of visible) {
-      const tr=el("tr"),company=el("td"),tag=el("td"),btn=el("button",row.company||"发行人未识别","company-btn");
+      const tr=el("tr"),company=el("td"),tag=el("td"),btn=el("button",row.company||"Unidentified issuer","company-btn");
       const id=rowId(row);tr.dataset.id=id;
       btn.type="button";btn.title=row.company;btn.setAttribute("aria-pressed",String(id===cur.selected));
       btn.setAttribute("aria-controls","inspector");company.append(btn);
       tr.classList.toggle("selected",id===cur.selected);
-      tag.append(current==="filings"?el("span",row.form,"label"):el("span",directionText[row.direction]||"待核验","label "+(directionText[row.direction]?row.direction:"")));
-      tr.append(company,tag,el("td",timeET(row.accepted_at)));
+      tag.append(current==="filings"?el("span",row.form,"label"):el("span",directionText[row.direction]||"Unverified","label "+(directionText[row.direction]?row.direction:"")));
+      const accepted = el("td");
+      if (row.accepted_at && Number.isFinite(Date.parse(row.accepted_at))) {
+        const instant = new Date(row.accepted_at);
+        const stamp = el("time",undefined,"table-time");
+        stamp.dateTime=row.accepted_at;
+        stamp.append(el("span",dateET.format(instant)), el("span",clockET.format(instant)));
+        accepted.append(stamp);
+      } else accepted.textContent="Not recorded";
+      tr.append(company,tag,accepted);
       tr.addEventListener("click",()=>activate(row,true));body.append(tr);
     }
     table.append(head,body);wrap.append(table);
   } else {
     const empty=el("div",undefined,"empty");
     const searching=Boolean(cur.query || cur.filter);
-    empty.append(el("strong",searching?"没有匹配的记录":current==="guidance"?"本批公告暂无营收指引候选":"暂无记录"));
-    if (searching) empty.append(document.createTextNode("试着更换关键词或清除筛选条件。"));
+    empty.append(el("strong",searching?"No matching records":current==="guidance"?"No guidance candidates in this snapshot":"No records available"));
+    if (searching) empty.append(document.createTextNode("Try a different term or clear the filter."));
     else if (current==="guidance") {
-      const examples=el("button","浏览已核对的历史样例","prior-link");examples.type="button";
+      const examples=el("button","Explore verified historical examples","prior-link");examples.type="button";
       examples.addEventListener("click",()=>{switchTab("examples");$("tab-examples").focus();});empty.append(examples);
     }
     wrap.append(empty);
   }
-  $("count").textContent=count?("第 "+(start+1)+"–"+(start+visible.length)+" 条，共 "+count+" 条"):"共 0 条";
+  $("count").textContent=count ? (start+1)+"–"+(start+visible.length)+" of "+count : "0 records";
   $("prev").disabled=cur.page<=0;$("next").disabled=start+visible.length>=count;showDetail(chosen);
 }
 function switchTab(key) {
   if (!Object.hasOwn(viewConfig,key)) return;
   current=key;renderFilters();paintList();
 }
+narrow.addEventListener("change", () => { $("search").placeholder=narrow.matches ? "Search" : viewConfig[current].search; });
 for (const tab of document.querySelectorAll("[role=tab]")) {
   tab.addEventListener("click",()=>switchTab(tab.dataset.tab));
   tab.addEventListener("keydown",e=>{
@@ -221,14 +232,14 @@ async function loadSnapshot() {
     if (!response.ok) throw new Error("snapshot");
     const fresh=await response.json();
     if (fresh.schema_version!==1 || !["filings","guidance","examples"].every(k=>Array.isArray(fresh[k]))) throw new Error("format");
-    data=fresh;renderOverview();renderFilters();paintList();$("status").textContent="公开快照已载入";
+    data=fresh;renderOverview();renderFilters();paintList();$("status").className="sr-only";$("status").textContent="Public snapshot loaded.";
   } catch {
     if (!data) {
-      $("generated-at").textContent="暂不可用";
-      const err=el("div",undefined,"empty");err.append(el("strong","未能载入公开快照"),document.createTextNode("请检查网络后重新载入。"));
+      $("generated-at").textContent="Unavailable";
+      const err=el("div",undefined,"empty");err.append(el("strong","Unable to load the public snapshot"),document.createTextNode("Check your connection and reload the snapshot."));
       $("list-wrap").replaceChildren(err);$("list-wrap").setAttribute("aria-busy","false");showDetail(null);
     }
-    $("status").textContent="刷新失败，请稍后重试";
+    $("status").textContent="Refresh failed. Please try again.";
     if (data) $("status").className="refresh-error";
   } finally {requestInFlight=false;$("refresh").disabled=false;}
 }
