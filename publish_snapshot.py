@@ -9,6 +9,7 @@ from pathlib import Path
 import plistlib
 import re
 import shutil
+import sqlite3
 import subprocess
 import sys
 import tempfile
@@ -22,6 +23,7 @@ RUNTIME = SUPPORT / "publisher"
 DATABASE = SUPPORT / "data/filings.sqlite3"
 PUBLIC_FILE = "docs/data/v1/snapshot.json"
 DIRECTORY_FILE = "docs/data/v1/stocks.json"
+RANKINGS_FILE = "docs/data/v1/rankings.json"
 LABEL = "local.sec-event-research.publisher"
 PLIST = Path.home() / "Library/LaunchAgents" / f"{LABEL}.plist"
 DOMAIN = f"gui/{os.getuid()}"
@@ -158,6 +160,64 @@ def directory_metadata(content):
     return timestamp(data.get("as_of")), len(symbols), mapped
 
 
+def asset_bytes(repo, gh, file):
+    # Above 1 MB GitHub's contents API omits the body but still supplies the Git blob SHA.
+    body = file if file.get("encoding") == "base64" else gh_api(gh, f"repos/{repo}/git/blobs/{file['sha']}")
+    if body.get("encoding") != "base64" or not isinstance(body.get("content"), str):
+        raise PublishError("Could not read the published JSON file.")
+    return base64.b64decode("".join(body["content"].split()), validate=True)
+
+
+def ranking_inputs(payload):
+    snapshot = []
+    for row in payload["rows"]:
+        events = [{k:v for k,v in event.items() if k != "points"} for event in row["events"]]
+        snapshot.append((row["symbol"], row["name"], row["exchange"], row["other_symbols"],
+                         sorted(events, key=lambda e: (e["category"], e["url"]))))
+    return sorted(snapshot, key=lambda row: row[0])
+
+
+def should_publish_rankings(remote, candidate):
+    for item in (remote, candidate):
+        if (item.get("schema_version") != 1 or item.get("model_version") != "event-score-v1"
+                or not isinstance(item.get("rows"), list)):
+            raise PublishError("Incompatible stock rankings snapshot.")
+    previous, current = timestamp(remote["as_of"]), timestamp(candidate["as_of"])
+    if current < previous:
+        raise PublishError("The public rankings have a newer decision time.")
+    for section, clock in (("coverage", "latest_sec_poll_at"), ("news", "last_success_at")):
+        before, after = remote[section][clock], candidate[section][clock]
+        if before and (not after or timestamp(after) < timestamp(before)):
+            raise PublishError("An evidence source predates the existing public rankings.")
+    if (remote["news"]["status"], remote["news"]["truncated"]) != (candidate["news"]["status"], candidate["news"]["truncated"]):
+        return True
+    return (current - previous >= timedelta(hours=1) or
+            remote["listings_as_of"] != candidate["listings_as_of"] or
+            ranking_inputs(remote) != ranking_inputs(candidate))
+
+
+def publish_rankings(repo, branch, gh, database, check_only):
+    from stock_rankings import NEWS_CACHE, build_rankings, encode
+    check_repository(repo, branch, gh)
+    def load(path):
+        endpoint = f"repos/{repo}/contents/{path}"
+        file = gh_api(gh, f"{endpoint}?ref={quote(branch, safe='')}")
+        if (file.get("type") != "file" or file.get("path") != path
+                or not re.fullmatch(r"[a-f0-9]{40}", file.get("sha", ""))):
+            raise PublishError("Expected the configured public asset at " + path)
+        return file["sha"], json.loads(asset_bytes(repo, gh, file))
+    sha, remote = load(RANKINGS_FILE)
+    _, directory = load(DIRECTORY_FILE)
+    candidate = build_rankings(database, directory, NEWS_CACHE)
+    if not should_publish_rankings(remote, candidate):
+        return "Rankings are current."
+    if check_only:
+        return "Ranking update available (checked without publishing)."
+    commit = write_asset(gh, f"repos/{repo}/contents/{RANKINGS_FILE}", branch, sha, encode(candidate),
+                         "Refresh stocks ranked by recent filings and news")
+    return "Published stock rankings: " + commit
+
+
 def publish_directory(repo, branch, gh, check_only):
     check_repository(repo, branch, gh)
     endpoint = f"repos/{repo}/contents/{DIRECTORY_FILE}"
@@ -176,11 +236,7 @@ def publish_directory(repo, branch, gh, check_only):
     blob_sha = hashlib.sha1(f"blob {len(content)}\0".encode("ascii") + content).hexdigest()
     if blob_sha == file["sha"]:
         return f"Stock directory is current ({size:,} listings)."
-    # Above 1 MB the contents API includes the SHA but omits the body.
-    previous = file if file.get("encoding") == "base64" else gh_api(gh, f"repos/{repo}/git/blobs/{file['sha']}")
-    if previous.get("encoding") != "base64" or not isinstance(previous.get("content"), str):
-        raise PublishError("Could not read the current public stock directory.")
-    public_date, public_size, public_mapped = directory_metadata(base64.b64decode("".join(previous["content"].split()), validate=True))
+    public_date, public_size, public_mapped = directory_metadata(asset_bytes(repo, gh, file))
     if as_of < public_date:
         raise PublishError("Source listing date predates the public directory.")
     if size < public_size * 0.8 or mapped < public_mapped * 0.8:
@@ -231,6 +287,10 @@ def run(repo, branch, gh, db, check_only):
             print(status)
     except (PublishError, OSError, ValueError, subprocess.SubprocessError) as error:
         errors.append(f"Stock directory: {error}")
+    try:
+        print(publish_rankings(repo, branch, gh, db, check_only))
+    except (PublishError, OSError, ValueError, sqlite3.Error, subprocess.SubprocessError) as error:
+        errors.append(f"Stock rankings: {error}")
     if errors:
         raise PublishError("\n".join(errors))
 
@@ -259,7 +319,8 @@ def install(repo, branch, gh, database):
     logs = SUPPORT / "logs"
     logs.mkdir(parents=True, exist_ok=True)
     PLIST.parent.mkdir(parents=True, exist_ok=True)
-    for filename in ("publish_snapshot.py", "public_snapshot.py", "store.py", "stock_directory.py", "secsource.py"):
+    for filename in ("publish_snapshot.py", "public_snapshot.py", "store.py", "stock_directory.py", "secsource.py",
+                     "stock_rankings.py", "rank_rules.py", "rank_sec.py", "rank_news.py", "extractor.py"):
         destination = RUNTIME / filename
         temporary = destination.with_suffix(".tmp")
         shutil.copyfile(SOURCE / filename, temporary)

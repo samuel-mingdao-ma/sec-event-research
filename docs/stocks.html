@@ -17,7 +17,7 @@
   <a class="skip" href="#stock-input">Skip to stock search</a>
   <header class="header"><div class="frame header-inner">
     <a class="brand" href="./" aria-label="Filing Desk home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Filing Desk</a>
-    <nav class="site-nav" aria-label="Site navigation"><a href="./">Filing monitor</a><a href="./stocks.html" aria-current="page">Stock search</a></nav>
+    <nav class="site-nav" aria-label="Site navigation"><a href="./#rankings">Stock rankings</a><a href="./stocks.html" aria-current="page">Stock search</a></nav>
   </div></header>
   <main class="frame stock-page">
     <section class="stock-intro" aria-labelledby="page-title">
@@ -39,7 +39,10 @@
     <article id="stock-profile" aria-labelledby="stock-name" hidden>
       <header class="profile-heading">
         <div><p class="listing-id"><strong id="stock-ticker"></strong><span id="stock-exchange"></span></p><h2 id="stock-name"></h2></div>
-        <a class="issuer-filings" id="issuer-filings" target="_blank" rel="noopener noreferrer" hidden>Company filings on EDGAR ↗</a>
+        <div class="issuer-links">
+          <a class="issuer-filings" id="issuer-ranking" hidden>View ranking and sources</a>
+          <a class="issuer-filings" id="issuer-filings" target="_blank" rel="noopener noreferrer" hidden>Company filings on EDGAR ↗</a>
+        </div>
       </header>
       <div class="stock-panels">
         <section aria-labelledby="market-heading"><h3 id="market-heading">Market data</h3><div id="market-panel"></div></section>
@@ -48,6 +51,6 @@
     </article>
     <noscript><p>Enable JavaScript to search for stocks and load market data and news.</p></noscript>
   </main>
-  <footer><div class="frame footer-inner"><span>Filing Desk</span><a href="./">SEC filing monitor</a></div></footer>
+  <footer><div class="frame footer-inner"><span>Filing Desk</span><a href="./#filing-monitor">SEC filing monitor</a></div></footer>
 </body>
 </html>

@@ -23,7 +23,7 @@
 .listing-id{display:flex;align-items:baseline;gap:11px;color:var(--muted);font-size:.8rem}
 .listing-id strong{color:var(--forest);font-size:1rem;letter-spacing:.055em}
 .profile-heading h2,.stock-message h2{font:600 clamp(1.6rem,2.6vw,2.45rem)/1.22 var(--serif);letter-spacing:-.04em;margin-top:3px;overflow-wrap:anywhere}
-.issuer-filings{font-size:.83rem}
+.issuer-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}.issuer-filings{font-size:.83rem}
 .stock-panels{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,3vw,46px)}
 .stock-panels>section{min-width:0;border-top:1px solid var(--rule);padding-top:13px}
 .stock-panels h3{font:600 1.4rem/1.25 var(--serif);letter-spacing:-.025em;margin-bottom:12px}

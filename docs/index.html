@@ -4,28 +4,58 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="Explore SEC filings, compare full-year revenue guidance and verify changes against the original disclosures.">
-  <title>Filing Desk · SEC Filing Monitor</title>
+  <meta name="description" content="Rank US stocks by recent SEC filings and company press releases, inspect each score and read the source disclosures.">
+  <title>Stock Rankings &amp; SEC Filings · Filing Desk</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./rankings.css">
   <script src="./app.js" defer></script>
+  <script src="./rankings.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#workspace">Skip to the filing browser</a>
+  <a class="skip" href="#rankings">Skip to stock rankings</a>
   <header class="header">
     <div class="frame header-inner">
       <a class="brand" href="./" aria-label="Filing Desk home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Filing Desk</a>
-      <nav class="site-nav" aria-label="Site navigation"><a href="./stocks.html">Stock search</a><a href="#method">Validation</a><a id="repo-link" hidden>GitHub</a></nav>
+      <nav class="site-nav" aria-label="Site navigation"><a href="./stocks.html">Stock search</a><a href="#filing-monitor">Filings</a><a href="#method">Validation</a><a id="repo-link" hidden>GitHub</a></nav>
     </div>
   </header>
 
   <main class="frame">
-    <section class="intro" aria-labelledby="headline">
-      <div>
-        <h1 id="headline">SEC filing monitor</h1>
-        <p>Track changes in full-year revenue guidance and read the original SEC filings.</p>
+    <section id="rankings" class="rankings" aria-labelledby="rank-title" tabindex="-1">
+      <header class="rank-masthead">
+        <div><h1 id="rank-title">Stock rankings</h1>
+          <p>US stocks ranked by signals in recent SEC filings and company press releases.</p>
+        </div>
         <form class="home-lookup" action="./stocks.html" role="search" aria-label="Find a stock"><label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><input type="search" name="q" aria-label="Stock ticker or company name" placeholder="Ticker or company name" required></label><button class="source-btn" type="submit">Search stocks</button></form>
-        <div class="freshness"><span>Snapshot updated</span><time id="generated-at">Loading</time><button id="refresh" class="refresh" type="button" aria-label="Reload public snapshot" title="Reload public snapshot">↻</button></div>
+      </header>
+
+      <div class="rank-toolbar">
+        <div class="rank-asof"><span>Scores as of</span> <time id="rank-asof">Loading</time>
+          <button id="rank-refresh" class="refresh" type="button" aria-label="Refresh stock rankings" title="Refresh stock rankings">↻</button>
+        </div>
+        <label class="select-wrap"><span class="sr-only">Filter rankings by score</span>
+          <select id="rank-filter" disabled><option value="all">All scores</option><option value="positive">Positive scores</option><option value="negative">Negative scores</option></select>
+        </label>
+      </div>
+      <p class="rank-notice" id="rank-notice" role="status" hidden></p>
+      <div id="rank-board" aria-busy="true"><p class="empty">Loading stock rankings…</p></div>
+      <div class="pagination rank-pagination" id="rank-pagination" hidden>
+        <span id="rank-count" aria-live="polite"></span>
+        <div class="page-buttons"><button type="button" id="rank-prev" aria-label="Previous ranking page" disabled>Previous</button><button type="button" id="rank-next" aria-label="Next ranking page" disabled>Next</button></div>
+      </div>
+      <details class="rank-method">
+        <summary>How the scores work</summary>
+        <p id="rank-method-text">Each score adds the signed points from qualifying events. Open a stock’s row to see the evidence behind its score.</p>
+        <p id="rank-source-info"></p>
+      </details>
+    </section>
+
+    <section class="intro" id="filing-monitor" aria-labelledby="headline">
+      <div>
+        <h2 id="headline">SEC filing monitor</h2>
+        <p>Track changes in full-year revenue guidance and read the original SEC filings.</p>
+        <div class="freshness"><span>Filing snapshot updated</span><time id="generated-at">Loading</time><button id="refresh" class="refresh" type="button" aria-label="Reload public snapshot" title="Reload public snapshot">↻</button></div>
       </div>
       <figure class="distribution" aria-labelledby="chart-caption">
         <figcaption id="chart-caption"><span>Filings by form</span><span class="figure-total"><strong id="filing-total">—</strong></span></figcaption>
@@ -66,6 +96,6 @@
   </main>
   <footer><div class="frame footer-inner"><span>Filing Desk</span><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">Source · SEC EDGAR</a></div></footer>
   <p class="sr-only" role="status" id="status"></p>
-  <noscript><p>Enable JavaScript to browse filings and compare revenue guidance.</p></noscript>
+  <noscript><p>Enable JavaScript to view stock rankings and browse filings.</p></noscript>
 </body>
 </html>

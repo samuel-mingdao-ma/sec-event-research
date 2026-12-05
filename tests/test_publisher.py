@@ -165,11 +165,13 @@ class StockDirectoryPublisherTests(unittest.TestCase):
             self.assertEqual(publish.call_count, 4)
 
     def test_snapshot_and_directory_fail_independently(self):
-        with patch("sys.stdout", new_callable=StringIO), patch.object(pub, "publish") as snapshot, patch.object(pub, "scheduled_directory") as directory:
+        with patch("sys.stdout", new_callable=StringIO), patch.object(pub, "publish") as snapshot, \
+                patch.object(pub, "scheduled_directory") as directory, patch.object(pub, "publish_rankings") as ranks:
             snapshot.side_effect = pub.PublishError("no filings")
             with self.assertRaisesRegex(pub.PublishError, "Filing snapshot"):
                 pub.run("r/r", "main", "gh", Path(__file__), False)
             directory.assert_called_once()
+            ranks.assert_called_once()
             snapshot.reset_mock(side_effect=True)
             directory.side_effect = pub.PublishError("source failed")
             with self.assertRaisesRegex(pub.PublishError, "Stock directory"):

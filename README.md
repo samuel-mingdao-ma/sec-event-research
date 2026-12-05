@@ -2,11 +2,11 @@
 
 [Open the research desk](https://samuel-mingdao-ma.github.io/sec-event-research/) · [Search US stocks](https://samuel-mingdao-ma.github.io/sec-event-research/stocks.html) · [View the public JSON snapshot](https://samuel-mingdao-ma.github.io/sec-event-research/data/v1/snapshot.json)
 
-Filing Desk tracks US SEC filings and changes in full-year revenue guidance. Explore time-stamped filings, compare reported ranges, and follow each observation to its original SEC document.
+Filing Desk ranks US-listed stocks using recent SEC filings and company press releases. Open a ranking to see its score, the events behind it, the time each source was available and links to the original disclosures. The filing monitor also tracks changes in full-year revenue guidance.
 
 The public site runs on GitHub Pages and works on desktop and mobile browsers without a login. The collector runs on the publisher's Mac. Every 15 minutes, the publisher checks for changes and updates the public JSON snapshot when the data changes. The site displays the snapshot time. A future mobile app can read the same versioned data.
 
-The collector archives original EDGAR documents and extracts evidence for comparable full-year consolidated revenue ranges in US dollars. Stock rankings and strategy backtests are planned for a later stage.
+The collector archives original EDGAR documents and extracts evidence for comparable full-year consolidated revenue ranges in US dollars. The event ranking uses fixed research weights. Strategy returns and transaction costs have yet to be tested.
 
 ## Run the collector
 
@@ -47,6 +47,28 @@ python3 publish_snapshot.py status
 ```
 
 The publisher checks every 15 minutes and updates the JSON file only when its public data changes. Run `python3 publish_snapshot.py stop` to stop these updates independently. The published site remains accessible.
+
+## Stock rankings
+
+The homepage ranks issuers with qualifying events published in the last seven calendar days. EDGAR filings are matched to the listing directory by CIK. For a press release, the feed must tag a single listed issuer and its headline must identify that issuer as the actor. Issuers without a qualifying event do not receive a rank. Share classes share one company score. The row links to the other listed classes. [Live stock rankings](https://samuel-mingdao-ma.github.io/sec-event-research/#rankings) · [Public ranking snapshot](https://samuel-mingdao-ma.github.io/sec-event-research/data/v1/rankings.json)
+
+| Recognized event | Base points |
+|---|---:|
+| Raised or lowered full-year revenue guidance | +8 or −8 |
+| Increased or reduced dividend (including a suspension in a release headline) | +4 or −4 |
+| New or expanded share repurchase authorization | +4 |
+| Customer contract award | +3 |
+| FDA product approval or complete response letter | +5 or −5 |
+| Issuer bankruptcy filing | −10 |
+| Exchange delisting determination | −6 |
+
+Each event contributes `base points × 2^(−age in days / 3)`, aged from the source publication time. Within a topic, the latest direction wins. Repeated coverage in that direction counts once and ages from the earliest report in the current run. An opposing pair at the same latest publication time suppresses that topic. Independent topics add. Contributions are rounded to two decimals before summing. A positive score indicates favorable events under these rules. Points have no calibrated relationship to expected returns.
+
+The SEC rules read the collector’s single-issuer 8-K and 6-K filings and their text exhibits. A numeric guidance change requires a comparable previous and current fiscal-year revenue range in the same document. News rules read English-language company press release headlines from Press Release Feed’s exchange-tagged universe of roughly 3,000 issuers. SEC acceptance and publisher publication are the two source clocks. The calculation also requires that Filing Desk had obtained the evidence by its decision time. For parsed guidance, the parser must have finished too. The stock profile’s embedded editorial headlines are display-only. [EDGAR filing access](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data) · [Press Release Feed coverage](https://pressreleasefeed.org/docs)
+
+The publisher checks every 15 minutes while running. New contributing evidence, coverage-status changes and expiring events can trigger immediate publication on that check. With unchanged evidence, decay is republished hourly. The JSON records the cutoff, source status, original dates, first availability, component points, related reports and coverage. A failed press feed can use the prior local observations and marks the source as cached. Every public snapshot is dated so a visitor can see when updates paused.
+
+Run `python3 stock_rankings.py` to build the ranking against your local collector and stock directory. The default news cache lives alongside the local filing database. Each run records source observations at their actual discovery time. Historical filings downloaded during startup become eligible when collected. A forward evaluation must also allow for score publication and trading delays.
 
 ## Stock search
 

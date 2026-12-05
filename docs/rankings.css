@@ -1,0 +1,74 @@
+/* Stock ranking ledger */
+#rankings {scroll-margin-top:12px}
+.rank-masthead {display:grid;grid-template-columns:minmax(0, 1fr) minmax(250px, 35%);align-items:center;gap:30px;padding:clamp(32px,5vw,64px) 0 clamp(24px,3.5vw,44px)}
+.rank-masthead p {color:var(--muted);margin:.55rem 0 0;font-size:clamp(.96rem,1.22vw,1.08rem)}
+.rank-masthead .home-lookup {width:100%;max-width:unset;margin:0}
+.rank-toolbar {border-top:2px solid var(--forest);display:flex;align-items:center;justify-content:space-between;gap:9px;padding:10px 0}
+.rank-toolbar select {height:34px}
+.rank-toolbar .select-wrap::after {top:12px}
+.rank-asof {display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 7px;color:var(--muted);font-size:.8rem;font-variant-numeric:tabular-nums}
+.rank-asof time {color:var(--ink)}
+.rank-notice {border-left:2px solid #977749;background:#eee9dc;padding:7px 12px;margin:2px 0 12px;font-size:.85rem}
+.rank-grid {display:grid;grid-template-columns:minmax(29px,.16fr) minmax(160px,1.05fr) minmax(200px,1.9fr) minmax(66px,.33fr) 16px;gap:clamp(8px,1.6vw,22px);align-items:center;padding:8px 9px}
+.rank-columns {font-size:.75rem;color:var(--muted);border-block:1px solid var(--rule)}
+.rank-columns .rank-score-label {text-align:right}
+.rank-row {border-bottom:1px solid var(--rule)}
+.rank-row > summary,.rank-method > summary {cursor:pointer;list-style:none}
+.rank-row > summary::-webkit-details-marker,.rank-method > summary::-webkit-details-marker {display:none}
+.rank-row > summary {min-height:62px;transition:background .12s ease}
+.rank-row > summary:hover,.rank-row[open] > summary {background:var(--soft)}
+.rank-row > summary:focus-visible,.rank-method > summary:focus-visible {outline:2px solid #287554;outline-offset:-2px}
+.rank-position {color:var(--muted);font-size:.83rem;font-variant-numeric:tabular-nums}
+.rank-ticker,.rank-company {display:block;overflow-wrap:anywhere}
+.rank-ticker {font-size:.96rem;line-height:1.2;font-weight:680}
+.rank-company {font-size:.78rem;color:var(--muted);line-height:1.3;margin-top:3px}
+.rank-driver {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.87rem;line-height:1.35}
+.rank-points {font:600 1.22rem/1.2 var(--serif);font-variant-numeric:lining-nums tabular-nums;text-align:right;white-space:nowrap}
+.rank-positive {color:var(--forest)}
+.rank-negative {color:#83452e}
+.rank-caret {width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);justify-self:center;transition:transform .12s ease}
+.rank-row[open] .rank-caret {transform:rotate(225deg)}
+.rank-detail {padding:13px clamp(13px,4vw,55px) 16px;background:var(--surface);border-left:2px solid var(--forest)}
+.rank-profile-links,.rank-source-links {display:flex;flex-wrap:wrap;gap:3px 16px;align-items:baseline}
+.rank-detail a {text-decoration:underline;text-underline-offset:3px;color:var(--forest)}
+.rank-profile-links {font-size:.83rem;margin-bottom:8px}
+.rank-evidence {list-style:none;margin:0;padding:0}
+.rank-evidence > li {padding:10px 0;border-top:1px solid var(--rule)}
+.rank-evidence > li:last-child {padding-bottom:0}
+.rank-event-top {display:flex;align-items:baseline;gap:12px;justify-content:space-between}
+.rank-event-top h3 {font-size:.94rem;line-height:1.4;font-weight:620;overflow-wrap:anywhere}
+.rank-event-points {font-size:.84rem;font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rank-evidence p {margin-top:4px;font-size:.85rem;overflow-wrap:anywhere}
+.rank-evidence .rank-meta,.rank-evidence .rank-source-links,.rank-evidence .rank-corroboration {color:var(--muted);font-size:.77rem}
+.rank-meta {display:flex;flex-wrap:wrap;gap:1px 12px}
+.rank-method {margin:13px 0 0;font-size:.82rem;color:var(--muted)}
+.rank-method summary {display:inline-flex;align-items:center;gap:8px;color:var(--forest);padding:5px 0;font-weight:550}
+.rank-method summary::before {content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(-45deg);transition:transform .12s}
+.rank-method[open] summary::before {transform:rotate(45deg)}
+.rank-method p {max-width:88ch;margin:4px 0}
+.rankings {padding-bottom:20px}
+#filing-monitor {border-top:1px solid #747c73;padding-top:clamp(27px,3.4vw,45px);padding-bottom:25px}
+#headline {font:600 clamp(1.8rem,3.2vw,2.65rem)/1.18 var(--serif);letter-spacing:-.055em}
+#filing-monitor p {font-size:.9rem;margin:7px 0 9px}
+@media (max-width:720px) {
+  .rank-masthead {grid-template-columns:1fr;gap:14px;padding:25px 0 21px}
+  .rank-masthead .home-lookup {max-width:400px}
+  .rank-grid {grid-template-columns:27px minmax(0,1fr) 67px 10px;gap:3px 7px;padding:8px 4px}
+  .rank-columns .rank-driver-label {display:none}
+  .rank-row > summary {min-height:76px}
+  .rank-position {grid-column:1;grid-row:1;align-self:start}
+  .rank-issuer {grid-column:2;grid-row:1}
+  .rank-points {grid-column:3;grid-row:1;align-self:start}
+  .rank-caret {grid-column:4;grid-row:1}
+  .rank-driver {grid-column:2/5;grid-row:2;font-size:.79rem;line-height:1.35}
+  .rank-toolbar {align-items:flex-start}
+  .rank-asof {align-self:center;font-size:.73rem}
+  .rank-toolbar select {font-size:16px}
+  .rank-detail {padding-inline:12px}
+  .header-inner {gap:12px}
+  .site-nav {flex-wrap:wrap;justify-content:flex-end;gap:2px 11px}
+  .brand {white-space:nowrap}
+}
+@media (prefers-reduced-motion:reduce) {
+  .rank-row > summary,.rank-caret,.rank-method summary::before {transition:none}
+}

@@ -8,6 +8,7 @@ const submit = form.querySelector("button");
 const message = byId("search-message");
 const profile = byId("stock-profile");
 let directory = [];
+const rankedSymbols = new Map();
 let suggestions = [];
 let activeIndex = -1;
 let unmount = [];
@@ -106,11 +107,37 @@ function showMessage(title, detail) {
   document.title = "Stock search · Filing Desk";
 }
 
+function updateRankLink() {
+  const row = rankedSymbols.get(byId("stock-ticker").textContent);
+  const link = byId("issuer-ranking");
+  link.hidden = !row;
+  if (row) {
+    link.href = "./?" + new URLSearchParams({rank:row.symbol}) + "#rankings";
+    link.textContent = "Rank #" + row.rank + " · Score and sources";
+  }
+}
+
+async function loadRankLinks() {
+  try {
+    const response = await fetch("./data/v1/rankings.json", {cache:"no-cache"});
+    if (!response.ok) return;
+    const data = await response.json();
+    if (data.schema_version !== 1 || !Array.isArray(data.rows)) return;
+    for (const row of data.rows) {
+      for (const symbol of [row.symbol, ...row.other_symbols]) rankedSymbols.set(symbol, row);
+    }
+    updateRankLink();
+  } catch {
+    // The stock profile can load even when its optional ranking is unavailable.
+  }
+}
+
 function showStock(stock) {
   clearProfile();
   closeOptions();
   input.value = stock.symbol;
   byId("stock-ticker").textContent = stock.symbol;
+  updateRankLink();
   byId("stock-exchange").textContent = stock.exchange;
   byId("stock-name").textContent = stock.name;
   const filings = byId("issuer-filings");
@@ -247,3 +274,4 @@ async function loadDirectory() {
 }
 
 loadDirectory();
+loadRankLinks();
