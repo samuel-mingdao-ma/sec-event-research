@@ -25,6 +25,20 @@ python3 collector.py guidance --limit 5
 - 实际运行的代码副本和日志分别在上述目录的 `runtime/` 和 `logs/`。改动源码后执行 `python3 service.py install`；更换提取规则后，执行 `python3 collector.py reprocess`，旧提取结果保留版本号。
 - 采集器使用项目标识声明 User-Agent，单进程共享每 0.55 秒最多一次请求的限速器。可通过环境变量 `SEC_USER_AGENT` 指定自己的机构联系标识后重新运行安装命令。
 
+## 公开网页与数据接口
+
+GitHub Pages 从 `main` 分支的 `docs/` 发布。浏览器与未来的移动客户端均可读取 `data/v1/snapshot.json`。日期时间采用 UTC；JSON 中的 `filings` 是最新公告，`guidance` 是当前采集器产生的候选，`examples` 是经核对的历史示例，`validation` 给出留出样本的检验结果。公开列表最多展示 100 条 8-K、6-K 及其修订。快照注明发布时刻，Mac 休眠时网站继续展示最近一次成功发布的版本。
+
+在克隆的项目目录运行 `python3 -m http.server 8000 --directory docs`，即可在本机预览已发布版本。需要发布自己采集的数据时，先用 `python3 public_snapshot.py` 从本地只读数据库导出快照。已取得自己仓库写入权限的维护者可运行以下命令配置发布服务：
+
+```sh
+python3 publish_snapshot.py check --repo OWNER/REPOSITORY
+python3 publish_snapshot.py install --repo OWNER/REPOSITORY
+python3 publish_snapshot.py status
+```
+
+发布服务每 15 分钟检查一次，仅在公开数据有变化时通过 GitHub 更新该 JSON 文件。运行 `python3 publish_snapshot.py stop` 可单独停止更新，已发布网页仍可访问。
+
 ## 覆盖范围与时钟
 
 每 60 秒轮询 SEC Latest Filings 的 8-K、6-K、10-K、10-Q 和 20-F 订阅，并识别订阅中对应的 /A 修订。8-K、6-K 的正文和 EX-99 系列附件按 URL 和 SHA-256 归档。提取器读取 HTML 和纯文本；二进制附件只归档。定期报告保存索引原件和文档链接，供后续构建公司关系时使用。每小时对已完成交易日的官方 master index 进行对账。首次运行从最近一次索引开始，以后按已完成日期续接。软件允许网络错误进入重试队列。SEC 返回限流或拒绝时会退避，单份资源的 403 错误会保留原因并延后重试。[SEC 实时订阅](https://www.sec.gov/files/about/secrss.shtml) · [SEC 日索引和访问规范](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data)
