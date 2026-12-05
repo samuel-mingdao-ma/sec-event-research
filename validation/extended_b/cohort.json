@@ -1,0 +1,19 @@
+{
+  "sample": "Complete census of 8-K Form with item 2.02 for three selected US issuers, 2020-01-01 through 2024-12-31. One EX-99.1 earnings or supplemental reconciliation exhibit per filing.",
+  "issuers": {
+    "AMGN": "318154",
+    "MRK": "310158",
+    "ABT": "1800"
+  },
+  "as_retrieved_documents": {
+    "AMGN": 20,
+    "MRK": 21,
+    "ABT": 20
+  },
+  "selection": "Select by form, filing date, filer CIK and reported SEC item code; no filtering by contents, whether a revenue interval is present, or parser results.",
+  "label": "Manual transcription of annual operating-company revenue/sales USD bands after reviewing original exhibits. Initial observed baselines are snapshots. Prior documents are identified time-ordered comparisons in this exhibit cohort, not claims that no company update could have appeared in another source or form.",
+  "basis": "FY2021 Merck dual Organon scenarios abstain. The post-spin Merck forecast and first post-Horizon Amgen forecast start fresh observable baselines; they should not produce a cross-basis revision.",
+  "evaluation": "Gold frozen independently before running either extractor on this cohort. The same 61 documents are not statistically independent; this set spans only three healthcare companies.",
+  "gold_sha256": "c508b56167fe8fbe700e134846695199023440c13c39876d86c8961bcfe38f79",
+  "frozen_v2_sha256": "f634ea7ca0351ecc1a16c704545130bcddd4939a93293b4efab1017f08c36bfc"
+}

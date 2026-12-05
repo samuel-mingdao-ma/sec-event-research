@@ -1,0 +1,824 @@
+{
+  "documents": 26,
+  "issuers": [
+    "ACOR",
+    "ASML",
+    "DHR",
+    "INFA",
+    "LULU",
+    "NOTE",
+    "NVDA",
+    "PEN",
+    "PFE",
+    "SMWB",
+    "TOST"
+  ],
+  "extractor_sha256": "f634ea7ca0351ecc1a16c704545130bcddd4939a93293b4efab1017f08c36bfc",
+  "gold_sha256": "8ee405939e097533e33f7696162f5fe1bce2fc118eb2114a86bde1af13a80bf6",
+  "metrics": {
+    "exact_documents": {
+      "correct": 26,
+      "total": 26
+    },
+    "skip_specificity": {
+      "correct": 9,
+      "total": 9
+    },
+    "range_recall": {
+      "correct": 17,
+      "total": 17
+    },
+    "range_precision": {
+      "correct": 17,
+      "total": 17
+    },
+    "main_year": {
+      "correct": 17,
+      "total": 17
+    },
+    "main_low": {
+      "correct": 17,
+      "total": 17
+    },
+    "main_high": {
+      "correct": 17,
+      "total": 17
+    },
+    "baseline_observations": {
+      "correct": 4,
+      "total": 4
+    },
+    "two_document_old_and_new": {
+      "correct": 12,
+      "total": 12
+    },
+    "end_to_end_old_new_direction": {
+      "correct": 13,
+      "total": 13
+    },
+    "end_to_end_unchanged": {
+      "correct": 5,
+      "total": 5
+    },
+    "direction_only": {
+      "correct": 13,
+      "total": 13
+    },
+    "in_doc_old_and_new": {
+      "correct": 4,
+      "total": 4
+    },
+    "end_to_end_down": {
+      "correct": 4,
+      "total": 4
+    },
+    "end_to_end_up": {
+      "correct": 4,
+      "total": 4
+    }
+  },
+  "rows": [
+    {
+      "id": "pen20withdraw",
+      "issuer": "PEN",
+      "expected": {
+        "id": "pen20withdraw",
+        "issuer": "PEN",
+        "status": "skip",
+        "reason": "Withdraws FY2020 guidance and gives preliminary quarterly revenue only."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1321732/000132173220000057/ex9914062020.htm"
+    },
+    {
+      "id": "acor20seg",
+      "issuer": "ACOR",
+      "expected": {
+        "id": "acor20seg",
+        "issuer": "ACOR",
+        "status": "skip",
+        "reason": "AMPYRA-only FY2020 revenue and withdrawal for INBRIJA; no consolidated revenue forecast."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459020021240/acor-ex991_26.htm"
+    },
+    {
+      "id": "pfe23init",
+      "issuer": "PFE",
+      "expected": {
+        "id": "pfe23init",
+        "issuer": "PFE",
+        "status": "initial",
+        "reason": "Jan 31 release, Provides Full-Year 2023 Financial Guidance, revenue bullet and table.",
+        "year": 2023,
+        "low": 67000000000,
+        "high": 71000000000
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 67000000000.0,
+          "high": 71000000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "▪Provides Full-Year 2023 Revenue Guidance(4) of $67.0 to $71.0 Billion and Adjusted Diluted EPS(3) Guidance of $3.25 to $3.45"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800323000004/pfe-12312022xex99.htm"
+    },
+    {
+      "id": "pfe23q1",
+      "issuer": "PFE",
+      "expected": {
+        "id": "pfe23q1",
+        "issuer": "PFE",
+        "status": "unchanged",
+        "reason": "2023 Financial Guidance table gives Revenues, and Q1 release reaffirms FY outlook.",
+        "year": 2023,
+        "low": 67000000000,
+        "high": 71000000000,
+        "prior_doc": "pfe23init"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        67000000000,
+        71000000000
+      ],
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 67000000000.0,
+          "high": 71000000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "2023 Financial Guidance | Revenues* | | | | $67.0 to $71.0 billion"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/78003/000162828023014759/pfe-04022023xex99.htm"
+    },
+    {
+      "id": "pfe23q2",
+      "issuer": "PFE",
+      "expected": {
+        "id": "pfe23q2",
+        "issuer": "PFE",
+        "status": "down",
+        "reason": "The 2023 guidance table gives current revenue range and a separate parenthesized previous range; only upper endpoint narrowed.",
+        "year": 2023,
+        "low": 67000000000,
+        "high": 70000000000,
+        "prior_doc": "pfe23q1",
+        "prior_in_doc": [
+          67000000000,
+          71000000000
+        ]
+      },
+      "checks": {
+        "current": true,
+        "in_doc": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "down",
+      "estimated_prior": [
+        67000000000,
+        71000000000
+      ],
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 67000000000.0,
+          "high": 70000000000.0,
+          "prior_low": 67000000000.0,
+          "prior_high": 71000000000.0,
+          "evidence": "Pfizer narrowed its 2023 revenue guidance range to $67 to $70 billion, while maintaining its guidance for Adjusted diluted EPS(3). The Company’s updated guidance is presented below. | Revenues | | $67.0 to $70.0 billion (previously $67.0 to $71.0 billion)"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800323000085/pfe-07022023xex99.htm"
+    },
+    {
+      "id": "pfe23cut",
+      "issuer": "PFE",
+      "expected": {
+        "id": "pfe23cut",
+        "issuer": "PFE",
+        "status": "down",
+        "reason": "Full-year revision in Oct 13 press release; paragraph and 2023 Previous Guidance/Revised Guidance reconciliation cover consolidated figures.",
+        "year": 2023,
+        "low": 58000000000,
+        "high": 61000000000,
+        "prior_doc": "pfe23q2",
+        "prior_in_doc": [
+          67000000000,
+          70000000000
+        ]
+      },
+      "checks": {
+        "current": true,
+        "in_doc": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "down",
+      "estimated_prior": [
+        67000000000,
+        70000000000
+      ],
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 58000000000.0,
+          "high": 61000000000.0,
+          "prior_low": 67000000000.0,
+          "prior_high": 70000000000.0,
+          "evidence": "Pfizer also announced that it now anticipates full-year 2023 revenues to be in the range of $58.0 to $61.0 billion, versus its previous guidance range of $67.0 to $70.0 billion solely due to its COVID products."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800323000099/ex99_pressrelease1013.htm"
+    },
+    {
+      "id": "pfe23q3",
+      "issuer": "PFE",
+      "expected": {
+        "id": "pfe23q3",
+        "issuer": "PFE",
+        "status": "unchanged",
+        "reason": "Reaffirms Oct 13 full-year range in earnings release; excludes individual COVID-product forecasts.",
+        "year": 2023,
+        "low": 58000000000,
+        "high": 61000000000,
+        "prior_doc": "pfe23cut"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        58000000000,
+        61000000000
+      ],
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 58000000000.0,
+          "high": 61000000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "▪Reaffirms Full-Year 2023 Guidance(4) Provided on October 13, 2023, of Revenues of $58.0 to $61.0 Billion and Adjusted(3) Diluted EPS of $1.45 to $1.65, and Provides All Guidance Components"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800323000111/pfe-10012023xex99.htm"
+    },
+    {
+      "id": "dhr24pct",
+      "issuer": "DHR",
+      "expected": {
+        "id": "dhr24pct",
+        "issuer": "DHR",
+        "status": "skip",
+        "reason": "Non-GAAP core revenue guidance is qualitative percentage growth, not dollar endpoints."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361624000006/dhr-20240130xex991.htm"
+    },
+    {
+      "id": "smwb24init",
+      "issuer": "SMWB",
+      "expected": {
+        "id": "smwb24init",
+        "issuer": "SMWB",
+        "status": "initial",
+        "reason": "Q4 2023 shareholder letter, Business Outlook, full year 2024; source repeats the word million.",
+        "year": 2024,
+        "low": 242000000,
+        "high": 246000000
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 242000000.0,
+          "high": 246000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year of 2024, we expect total revenue in the range of $242.0 million to $246.0 million million, representing approximately 12% growth YoY at the midpoint of the range."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1842731/000184273124000006/a6-kxex992xq42023smwbsha.htm"
+    },
+    {
+      "id": "infa24init",
+      "issuer": "INFA",
+      "expected": {
+        "id": "infa24init",
+        "issuer": "INFA",
+        "status": "initial",
+        "reason": "First Quarter and Full-Year 2024 Financial Outlook, full-year GAAP Total Revenues; separate ARR guidance.",
+        "year": 2024,
+        "low": 1685000000,
+        "high": 1705000000
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 1685000000.0,
+          "high": 1705000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Full-Year 2024 Ending December 31, 2024: | •GAAP Total Revenues are expected to be in the range of $1.685 billion to $1.705 billion, representing approximately 6.3% year-over-year growth at the midpoint of the range."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1868778/000186877824000003/infa-2023q4x8k_ex991final.htm"
+    },
+    {
+      "id": "lulu24init",
+      "issuer": "LULU",
+      "expected": {
+        "id": "lulu24init",
+        "issuer": "LULU",
+        "status": "initial",
+        "reason": "Fiscal 2024 outlook in FY2023 earnings release. Distinct full-year net-revenue and Q1 ranges.",
+        "year": 2024,
+        "low": 10700000000,
+        "high": 10800000000
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 10700000000.0,
+          "high": 10800000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For 2024, the Company expects net revenue to be in the range of $10.700 billion to $10.800 billion, representing growth of 11% to 12%, or 10% to 11% excluding the 53rd week of 2024."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718724000009/lulu-20240128xex991.htm"
+    },
+    {
+      "id": "infa24q1",
+      "issuer": "INFA",
+      "expected": {
+        "id": "infa24q1",
+        "issuer": "INFA",
+        "status": "unchanged",
+        "reason": "Under Full-Year 2024 Ending December 31, first bullet, GAAP Total Revenues. Other metrics are updated.",
+        "year": 2024,
+        "low": 1685000000,
+        "high": 1705000000,
+        "prior_doc": "infa24init"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        1685000000,
+        1705000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 1685000000.0,
+          "high": 1705000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Full-Year 2024 Ending December 31, 2024: | •GAAP Total Revenues are expected to be in the range of $1.685 billion to $1.705 billion, representing approximately 6.3% year-over-year growth at the midpoint of the range."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1868778/000186877824000018/infa-2024q1x8k_ex991.htm"
+    },
+    {
+      "id": "tost24q1",
+      "issuer": "TOST",
+      "expected": {
+        "id": "tost24q1",
+        "issuer": "TOST",
+        "status": "skip",
+        "reason": "Full-year guidance covers non-GAAP gross profit and adjusted EBITDA, not total revenue."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1650164/000165016424000175/tost-20240331xexhibit991.htm"
+    },
+    {
+      "id": "smwb24q1",
+      "issuer": "SMWB",
+      "expected": {
+        "id": "smwb24q1",
+        "issuer": "SMWB",
+        "status": "unchanged",
+        "reason": "Q1 Business Outlook gives the same FY2024 total-revenue range. Upward change to profit is a different metric.",
+        "year": 2024,
+        "low": 242000000,
+        "high": 246000000,
+        "prior_doc": "smwb24init"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        242000000,
+        246000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 242000000.0,
+          "high": 246000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year of 2024, we expect total revenue in the range of $242.0 million to $246.0 million, representing approximately 12% growth YoY at the midpoint of the range."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1842731/000184273124000031/a6-kxex992xq12024smwbsha.htm"
+    },
+    {
+      "id": "lulu24q1",
+      "issuer": "LULU",
+      "expected": {
+        "id": "lulu24q1",
+        "issuer": "LULU",
+        "status": "unchanged",
+        "reason": "For 2024 the company continues to expect this net revenue; EPS was updated separately.",
+        "year": 2024,
+        "low": 10700000000,
+        "high": 10800000000,
+        "prior_doc": "lulu24init"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        10700000000,
+        10800000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 10700000000.0,
+          "high": 10800000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For 2024, the Company continues to expect net revenue to be in the range of $10.700 billion to $10.800 billion, representing growth of 11% to 12%, or 10% to 11% excluding the 53rd week of 2024."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718724000023/lulu-20240428xex991.htm"
+    },
+    {
+      "id": "infa24q2",
+      "issuer": "INFA",
+      "expected": {
+        "id": "infa24q2",
+        "issuer": "INFA",
+        "status": "down",
+        "reason": "Full-year GAAP Total Revenues bullet explicitly gives from-range and to-range, despite increases for other metrics.",
+        "year": 2024,
+        "low": 1660000000,
+        "high": 1680000000,
+        "prior_doc": "infa24q1",
+        "prior_in_doc": [
+          1685000000,
+          1705000000
+        ]
+      },
+      "checks": {
+        "current": true,
+        "in_doc": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "down",
+      "estimated_prior": [
+        1685000000,
+        1705000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 1660000000.0,
+          "high": 1680000000.0,
+          "prior_low": 1685000000.0,
+          "prior_high": 1705000000.0,
+          "evidence": "Full-Year 2024 Ending December 31, 2024: | •Updating GAAP Total Revenues from $1.685 billion to $1.705 billion to a range of $1.660 billion to $1.680 billion, representing approximately 4.7% year-over-year growth at the midpoint of the range."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1868778/000186877824000025/infa-2024q2x8k_ex991.htm"
+    },
+    {
+      "id": "smwb24q2",
+      "issuer": "SMWB",
+      "expected": {
+        "id": "smwb24q2",
+        "issuer": "SMWB",
+        "status": "up",
+        "reason": "Business Outlook differentiates Q3 from full-year total revenue and explicitly increases FY range. Issuer also discusses an acquisition, so no organic-growth inference.",
+        "year": 2024,
+        "low": 246000000,
+        "high": 248000000,
+        "prior_doc": "smwb24q1"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        242000000,
+        246000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 246000000.0,
+          "high": 248000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year of 2024, we expect total revenue in the range of $246.0 million to $248.0 million, an increase from our previous expectation."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1842731/000184273124000054/q22024smwbshareholderlet.htm"
+    },
+    {
+      "id": "nvda25q2",
+      "issuer": "NVDA",
+      "expected": {
+        "id": "nvda25q2",
+        "issuer": "NVDA",
+        "status": "skip",
+        "reason": "Outlook is Q3 revenue with a plus-or-minus percentage; full-year margin is a different metric."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000262/q2fy25pr.htm"
+    },
+    {
+      "id": "lulu24q2",
+      "issuer": "LULU",
+      "expected": {
+        "id": "lulu24q2",
+        "issuer": "LULU",
+        "status": "down",
+        "reason": "Updated full-year 2024 net revenue in outlook; comparison uses Q1 release.",
+        "year": 2024,
+        "low": 10375000000,
+        "high": 10475000000,
+        "prior_doc": "lulu24q1"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "down",
+      "estimated_prior": [
+        10700000000,
+        10800000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 10375000000.0,
+          "high": 10475000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For 2024, the Company now expects net revenue to be in the range of $10.375 billion to $10.475 billion, representing growth of 8% to 9%, or 6% to 7% excluding the 53rd week of 2024."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718724000033/lulu-20240728xex991.htm"
+    },
+    {
+      "id": "smwb24q3",
+      "issuer": "SMWB",
+      "expected": {
+        "id": "smwb24q3",
+        "issuer": "SMWB",
+        "status": "up",
+        "reason": "2024 full-year total revenue sentence in Business Outlook; quarterly and operating profit ranges are distractors.",
+        "year": 2024,
+        "low": 249000000,
+        "high": 250000000,
+        "prior_doc": "smwb24q2"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        246000000,
+        248000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 249000000.0,
+          "high": 250000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year of 2024, we expect total revenue in the range of $249.0 million to $250.0 million, an increase from our previous expectation."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1842731/000184273124000082/q32024smwbshareholderlet.htm"
+    },
+    {
+      "id": "lulu24q3",
+      "issuer": "LULU",
+      "expected": {
+        "id": "lulu24q3",
+        "issuer": "LULU",
+        "status": "up",
+        "reason": "Updated 2024 net revenue in outlook; compare Q2 full-year endpoints, not upcoming quarter.",
+        "year": 2024,
+        "low": 10452000000,
+        "high": 10487000000,
+        "prior_doc": "lulu24q2"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        10375000000,
+        10475000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 10452000000.0,
+          "high": 10487000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For 2024, the Company now expects net revenue to be in the range of $10.452 billion to $10.487 billion, representing growth of 9%, or 7% excluding the 53rd week of 2024."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718724000040/lulu-20241027xex991.htm"
+    },
+    {
+      "id": "lulu25pre",
+      "issuer": "LULU",
+      "expected": {
+        "id": "lulu25pre",
+        "issuer": "LULU",
+        "status": "skip",
+        "reason": "Preannouncement revises Q4 of FY2024 revenue and EPS; no full-year consolidated revenue revision."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000004/lulu-20250113xex991.htm"
+    },
+    {
+      "id": "nvda25h20",
+      "issuer": "NVDA",
+      "expected": {
+        "id": "nvda25h20",
+        "issuer": "NVDA",
+        "status": "skip",
+        "reason": "H20 export restrictions and inventory-related expense; no full-year revenue guidance range."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm"
+    },
+    {
+      "id": "asml25eur",
+      "issuer": "ASML",
+      "expected": {
+        "id": "asml25eur",
+        "issuer": "ASML",
+        "status": "skip",
+        "reason": "Annual 2025 net sales €30–35bn are denominated in EUR, outside the USD extraction scope."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000014/pressreleasequarterlyresul.htm"
+    },
+    {
+      "id": "pfe26q2",
+      "issuer": "PFE",
+      "expected": {
+        "id": "pfe26q2",
+        "issuer": "PFE",
+        "status": "up",
+        "reason": "2026 updated revenue guidance; old and new ranges shown together and also in the guidance bridge table.",
+        "year": 2026,
+        "low": 60500000000,
+        "high": 62500000000,
+        "prior_in_doc": [
+          59500000000,
+          62500000000
+        ]
+      },
+      "checks": {
+        "current": true,
+        "in_doc": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        59500000000,
+        62500000000
+      ],
+      "predictions": [
+        {
+          "year": 2026,
+          "low": 60500000000.0,
+          "high": 62500000000.0,
+          "prior_low": 59500000000.0,
+          "prior_high": 62500000000.0,
+          "evidence": "■Raises full-year 2026 Revenue guidance(2) by $500 million at the midpoint to a range of $60.5 to $62.5 billion, from $59.5 to $62.5 billion previously."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000094/pfe-6282026xex99.htm"
+    },
+    {
+      "id": "note26sale",
+      "issuer": "NOTE",
+      "expected": {
+        "id": "note26sale",
+        "issuer": "NOTE",
+        "status": "skip",
+        "reason": "Full-year $74–76m for the post-sale perimeter; issuer explicitly attributes revision to removal of FrontierView. Not comparable."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526380190/d111500dex991.htm"
+    }
+  ]
+}

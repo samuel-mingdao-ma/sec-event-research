@@ -1,0 +1,18 @@
+{
+  "extractor_version": "f634ea7ca035",
+  "store_sha256": "b9f03badc5aa1d2c0b0b70973b6518ef2d1157562d36664a73122555a2f8e611",
+  "held_out_filings": 125,
+  "archived_and_parsed": 125,
+  "stored_range_rows": 63,
+  "amount_tolerance": "1 USD rounded; midpoint change in percentage points must agree within floating-point precision",
+  "full_old_new_and_direction": {
+    "correct": 36,
+    "total": 60
+  },
+  "correct_by_comparison_basis": {
+    "versus_last_observed_filing": 36
+  },
+  "offline_disagreements": [],
+  "clock": "archived SEC acceptance determines order; local receive and ready times are generated during the replay",
+  "scope": "temporary database; verified archived exhibit bytes substitute for network discovery and download"
+}

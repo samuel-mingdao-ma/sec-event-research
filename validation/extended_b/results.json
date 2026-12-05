@@ -1,0 +1,1731 @@
+{
+  "documents": 61,
+  "issuers": [
+    "ABT",
+    "AMGN",
+    "MRK"
+  ],
+  "extractor_sha256": "f634ea7ca0351ecc1a16c704545130bcddd4939a93293b4efab1017f08c36bfc",
+  "gold_sha256": "c508b56167fe8fbe700e134846695199023440c13c39876d86c8961bcfe38f79",
+  "metrics": {
+    "exact_documents": {
+      "correct": 52,
+      "total": 61
+    },
+    "skip_specificity": {
+      "correct": 22,
+      "total": 23
+    },
+    "range_recall": {
+      "correct": 31,
+      "total": 38
+    },
+    "range_precision": {
+      "correct": 31,
+      "total": 35
+    },
+    "main_year": {
+      "correct": 33,
+      "total": 38
+    },
+    "main_low": {
+      "correct": 31,
+      "total": 38
+    },
+    "main_high": {
+      "correct": 31,
+      "total": 38
+    },
+    "baseline_observations": {
+      "correct": 9,
+      "total": 12
+    },
+    "two_document_old_and_new": {
+      "correct": 18,
+      "total": 26
+    },
+    "end_to_end_old_new_direction": {
+      "correct": 18,
+      "total": 26
+    },
+    "end_to_end_down": {
+      "correct": 1,
+      "total": 3
+    },
+    "direction_only": {
+      "correct": 18,
+      "total": 26
+    },
+    "end_to_end_unchanged": {
+      "correct": 6,
+      "total": 6
+    },
+    "end_to_end_up": {
+      "correct": 11,
+      "total": 17
+    },
+    "in_doc_old_and_new": {
+      "correct": 0,
+      "total": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "abt_2020-01-22",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2020-01-22",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Company outlook gives organic growth percentage and EPS targets only."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465920005717/tm205456d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2020-01-30",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2020-01-30",
+        "issuer": "AMGN",
+        "status": "snapshot",
+        "year": 2020,
+        "low": 25000000000,
+        "high": 25600000000,
+        "reason": "Management outlook for FY2020: consolidated sales of USD 25.0–25.6 billion.",
+        "evidence_fragment": "2020 total revenues guidance of $25.0-$25.6 billion; EPS guidance of $10.85-$11.65 on a GAAP basis and $14.85-$15.60 on a non-GAAP"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2020,
+          "low": 25000000000.0,
+          "high": 25600000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2020, the Company expects: | • | Total revenues in the range of $25.0 billion to $25.6 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815420000012/amgn-20191231xq4ex991.htm"
+    },
+    {
+      "id": "mrk_2020-02-05",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2020-02-05",
+        "issuer": "MRK",
+        "status": "snapshot",
+        "year": 2020,
+        "low": 48800000000,
+        "high": 50300000000,
+        "reason": "Management outlook for FY2020: consolidated sales of USD 48.8–50.3 billion.",
+        "evidence_fragment": "o | Anticipates Full-Year 2020 Worldwide Sales to Be Between $48.8 Billion and $50.3 Billion, Including a Negative Impact from"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2020,
+          "low": 48800000000.0,
+          "high": 50300000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "At mid-January 2020 exchange rates, Merck anticipates full-year 2020 revenue to be between $48.8 billion and $50.3 billion, including a negative impact from foreign exchange of less than 1%."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465920010958/tm206551d1_ex99-1.htm"
+    },
+    {
+      "id": "abt_2020-04-16",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2020-04-16",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Explicitly suspends annual 2020 guidance due to COVID-19."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465920047187/tm2015945d1_ex99-1.htm"
+    },
+    {
+      "id": "mrk_2020-04-28",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2020-04-28",
+        "issuer": "MRK",
+        "status": "down",
+        "year": 2020,
+        "low": 46100000000,
+        "high": 48100000000,
+        "reason": "Management outlook for FY2020: consolidated sales of USD 46.1–48.1 billion.",
+        "evidence_fragment": "· | Due to the Impact of COVID-19, Company Lowers 2020 Full-Year Revenue Range to be Between $46.1 Billion and",
+        "prior_doc": "mrk_2020-02-05"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465920051922/tm2016917d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2020-04-30",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2020-04-30",
+        "issuer": "AMGN",
+        "status": "unchanged",
+        "year": 2020,
+        "low": 25000000000,
+        "high": 25600000000,
+        "reason": "Management outlook for FY2020: consolidated sales of USD 25.0–25.6 billion.",
+        "evidence_fragment": "2020 total revenues guidance reaffirmed at $25.0-$25.6 billion; EPS guidance revised to $10.65-$11.45 on a GAAP basis and reaffirmed at",
+        "prior_doc": "amgn_2020-01-30"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        25000000000,
+        25600000000
+      ],
+      "predictions": [
+        {
+          "year": 2020,
+          "low": 25000000000.0,
+          "high": 25600000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2020, the Company reaffirmed total revenues and non-GAAP EPS guidance: | • | Total revenues in the range of $25.0 billion to $25.6 billion, unchanged from previous guidance."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815420000027/amgn-2020331xq1ex991.htm"
+    },
+    {
+      "id": "abt_2020-07-16",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2020-07-16",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465920083929/tm2024852d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2020-07-28",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2020-07-28",
+        "issuer": "AMGN",
+        "status": "unchanged",
+        "year": 2020,
+        "low": 25000000000,
+        "high": 25600000000,
+        "reason": "Management outlook for FY2020: consolidated sales of USD 25.0–25.6 billion.",
+        "evidence_fragment": "•2020 total revenues guidance reaffirmed at $25.0-$25.6 billion; EPS guidance revised to $10.73-$11.43 on a GAAP basis and revised to",
+        "prior_doc": "amgn_2020-04-30"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        25000000000,
+        25600000000
+      ],
+      "predictions": [
+        {
+          "year": 2020,
+          "low": 25000000000.0,
+          "high": 25600000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2020, the Company now expects: | •Total revenues in the range of $25.0 billion to $25.6 billion, unchanged from previous guidance."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815420000046/amgn-2020630xq1ex991.htm"
+    },
+    {
+      "id": "mrk_2020-07-31",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2020-07-31",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2020,
+        "low": 47200000000,
+        "high": 48700000000,
+        "reason": "Management outlook for FY2020: consolidated sales of USD 47.2–48.7 billion.",
+        "evidence_fragment": "· | Company Narrows and Raises 2020 Full-Year Revenue Range to be Between $47.2 Billion and $48.7 Billion, Including a",
+        "prior_doc": "mrk_2020-04-28"
+      },
+      "checks": {
+        "current": true,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "down",
+      "estimated_prior": [
+        48800000000,
+        50300000000
+      ],
+      "predictions": [
+        {
+          "year": 2020,
+          "low": 47200000000.0,
+          "high": 48700000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "· | Company Narrows and Raises 2020 Full-Year Revenue Range to be Between $47.2 Billion and $48.7 Billion, Including a Negative Impact from Foreign Exchange of Approximately 2%"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465920088675/tm2026006d1_ex99-1.htm"
+    },
+    {
+      "id": "abt_2020-10-21",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2020-10-21",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465920116611/tm2033805d1_ex99-1.htm"
+    },
+    {
+      "id": "mrk_2020-10-27",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2020-10-27",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2020,
+        "low": 47600000000,
+        "high": 48600000000,
+        "reason": "Management outlook for FY2020: consolidated sales of USD 47.6–48.6 billion.",
+        "evidence_fragment": "· | Company Narrows and Raises 2020 Full-Year Revenue Range to be Between $47.6 Billion and $48.6 Billion, Including a",
+        "prior_doc": "mrk_2020-07-31"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        47200000000,
+        48700000000
+      ],
+      "predictions": [
+        {
+          "year": 2020,
+          "low": 47600000000.0,
+          "high": 48600000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "· | Company Narrows and Raises 2020 Full-Year Revenue Range to be Between $47.6 Billion and $48.6 Billion, Including a Negative Impact from Foreign Exchange of Approximately 1.5%"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465920118364/tm2032785d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2020-10-28",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2020-10-28",
+        "issuer": "AMGN",
+        "status": "unchanged",
+        "year": 2020,
+        "low": 25100000000,
+        "high": 25500000000,
+        "reason": "Narrows from $25.0–25.6bn to $25.1–25.5bn; the midpoint is unchanged.",
+        "evidence_fragment": "•2020 total revenues guidance narrowed to $25.1-$25.5 billion; EPS guidance revised to $11.53-$11.93 on a GAAP basis and revised to",
+        "prior_doc": "amgn_2020-07-28",
+        "prior_in_doc": [
+          25000000000,
+          25600000000
+        ]
+      },
+      "checks": {
+        "current": true,
+        "in_doc": false,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        25000000000,
+        25600000000
+      ],
+      "predictions": [
+        {
+          "year": 2020,
+          "low": 25100000000.0,
+          "high": 25500000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2020, the Company now expects: | •Total revenues in the range of $25.1 billion to $25.5 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815420000058/amgn-2020930xq3ex991.htm"
+    },
+    {
+      "id": "abt_2021-01-27",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2021-01-27",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465921007942/tm214153d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2021-02-02",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2021-02-02",
+        "issuer": "AMGN",
+        "status": "snapshot",
+        "year": 2021,
+        "low": 25800000000,
+        "high": 26600000000,
+        "reason": "Management outlook for FY2021: consolidated sales of USD 25.8–26.6 billion.",
+        "evidence_fragment": "•2021 total revenues guidance of $25.8-$26.6 billion; EPS guidance of $12.12-$13.17 on a GAAP basis and $16.00-$17.00 on a non-GAAP"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2021,
+          "low": 25800000000.0,
+          "high": 26600000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2021, the Company expects: | •Total revenues in the range of $25.8 billion to $26.6 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000005/amgn-20201231xq4ex991.htm"
+    },
+    {
+      "id": "mrk_2021-02-04",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2021-02-04",
+        "issuer": "MRK",
+        "status": "snapshot",
+        "year": 2021,
+        "low": 51800000000,
+        "high": 53800000000,
+        "reason": "Management outlook for FY2021: consolidated sales of USD 51.8–53.8 billion. Assumes Organon remains part of Merck for all 2021.",
+        "evidence_fragment": "o | Anticipates Full-Year 2021 Worldwide Sales to Be Between $51.8 Billion and $53.8 Billion, Including a Positive Impact from"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2021,
+          "low": 51800000000.0,
+          "high": 53800000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "At mid-January 2021 exchange rates, Merck anticipates full-year 2021 revenue to be between $51.8 billion and $53.8 billion, including a positive impact from foreign exchange of approximately 2%."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465921011912/tm213179d2_ex99-1.htm"
+    },
+    {
+      "id": "abt_2021-04-20",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2021-04-20",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465921052205/tm2113390d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2021-04-27",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2021-04-27",
+        "issuer": "AMGN",
+        "status": "unchanged",
+        "year": 2021,
+        "low": 25800000000,
+        "high": 26600000000,
+        "reason": "Management outlook for FY2021: consolidated sales of USD 25.8–26.6 billion.",
+        "evidence_fragment": "•2021 total revenues guidance reaffirmed at $25.8-$26.6 billion; EPS guidance revised to $9.11-$10.71 on a GAAP basis, and reaffirmed at",
+        "prior_doc": "amgn_2021-02-02"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        25800000000,
+        26600000000
+      ],
+      "predictions": [
+        {
+          "year": 2021,
+          "low": 25800000000.0,
+          "high": 26600000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2021, the Company now expects: | •Total revenues in the range of $25.8 billion to $26.6 billion, unchanged from previous guidance."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000017/amgn-2021331xq1ex991.htm"
+    },
+    {
+      "id": "mrk_2021-04-29",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2021-04-29",
+        "issuer": "MRK",
+        "status": "skip",
+        "reason": "Two incompatible FY2021 forecasts ($51.8–53.8bn with Organon and $45.8–47.8bn on a continuing-operations basis); no unique unconditional interval."
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "extra",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2021,
+          "low": 51800000000.0,
+          "high": 53800000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "o | Continues to Expect Sales Growth of 8% to 12%; Full-Year 2021 Sales Estimated to be Between $51.8 Billion and $53.8 Billion, Including a Positive Impact from Foreign Exchange of Less Than 2%, Assuming Organon is Part of Merck for the Full Year"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465921056877/tm2114316d1_ex99-1.htm"
+    },
+    {
+      "id": "abt_2021-07-22",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2021-07-22",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465921094680/tm2122884d1_ex99-1.htm"
+    },
+    {
+      "id": "mrk_2021-07-29",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2021-07-29",
+        "issuer": "MRK",
+        "status": "snapshot",
+        "year": 2021,
+        "low": 46400000000,
+        "high": 47400000000,
+        "reason": "Continuing-operations basis after Organon spin; start fresh after the preceding dual-scenario exhibit.",
+        "evidence_fragment": "o | Expects Full-Year 2021 Sales Growth of 12% to 14%; Narrows and Raises Estimated Full-Year 2021 Revenue Range to",
+        "basis_break": true
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "down",
+      "estimated_prior": [
+        51800000000,
+        53800000000
+      ],
+      "predictions": [
+        {
+          "year": 2021,
+          "low": 46400000000.0,
+          "high": 47400000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "o | Expects Full-Year 2021 Sales Growth of 12% to 14%; Narrows and Raises Estimated Full-Year 2021 Revenue Range to be Between $46.4 Billion and $47.4 Billion, Including a Positive Impact from Foreign Exchange of Less Than 2%"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465921097239/tm2123400d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2021-08-03",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2021-08-03",
+        "issuer": "AMGN",
+        "status": "unchanged",
+        "year": 2021,
+        "low": 25800000000,
+        "high": 26600000000,
+        "reason": "Management outlook for FY2021: consolidated sales of USD 25.8–26.6 billion.",
+        "evidence_fragment": "•2021 total revenues guidance reaffirmed at $25.8-$26.6 billion; EPS guidance revised to $8.84-$9.90 on a GAAP basis, and reaffirmed at",
+        "prior_doc": "amgn_2021-04-27"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        25800000000,
+        26600000000
+      ],
+      "predictions": [
+        {
+          "year": 2021,
+          "low": 25800000000.0,
+          "high": 26600000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2021, the Company now expects: | •Total revenues in the range of $25.8 billion to $26.6 billion, unchanged from previous guidance."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000031/amgn-2021630xq2ex991.htm"
+    },
+    {
+      "id": "abt_2021-10-20",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2021-10-20",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465921127874/tm2130546d1_ex99-1.htm"
+    },
+    {
+      "id": "mrk_2021-10-28",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2021-10-28",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2021,
+        "low": 47400000000,
+        "high": 47900000000,
+        "reason": "Management outlook for FY2021: consolidated sales of USD 47.4–47.9 billion.",
+        "evidence_fragment": "o | Raises and Narrows Estimated Full-Year 2021 Revenue Range to Be Between $47.4 Billion and $47.9 Billion, Including a",
+        "prior_doc": "mrk_2021-07-29"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        46400000000,
+        47400000000
+      ],
+      "predictions": [
+        {
+          "year": 2021,
+          "low": 47400000000.0,
+          "high": 47900000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "o | Raises and Narrows Estimated Full-Year 2021 Revenue Range to Be Between $47.4 Billion and $47.9 Billion, Including a Positive Impact from Foreign Exchange of Approximately 1.5%; Now Expects Full-Year 2021 Sales Growth of 14% to 15%"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465921130675/tm2131077d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2021-11-02",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2021-11-02",
+        "issuer": "AMGN",
+        "status": "down",
+        "year": 2021,
+        "low": 25800000000,
+        "high": 26200000000,
+        "reason": "Management outlook for FY2021: consolidated sales of USD 25.8–26.2 billion.",
+        "evidence_fragment": "•2021 total revenues guidance of $25.8-$26.2 billion; EPS guidance of $9.55-$10.21 on a GAAP basis and $16.50-$17.10 on a non-GAAP",
+        "prior_doc": "amgn_2021-08-03"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "down",
+      "estimated_prior": [
+        25800000000,
+        26600000000
+      ],
+      "predictions": [
+        {
+          "year": 2021,
+          "low": 25800000000.0,
+          "high": 26200000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2021, the Company now expects: | •Total revenues in the range of $25.8 billion to $26.2 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000042/amgn-2021930xq3ex991.htm"
+    },
+    {
+      "id": "abt_2022-01-26",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2022-01-26",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Annual dollar sales forecast applies to COVID-19 tests; whole-company guidance concerns EPS."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465922007648/tm224433d1_ex99-1.htm"
+    },
+    {
+      "id": "mrk_2022-02-03",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2022-02-03",
+        "issuer": "MRK",
+        "status": "snapshot",
+        "year": 2022,
+        "low": 56100000000,
+        "high": 57600000000,
+        "reason": "Management outlook for FY2022: consolidated sales of USD 56.1–57.6 billion.",
+        "evidence_fragment": "o | Anticipates Full-Year 2022 Worldwide Sales to be Between $56.1 Billion and $57.6 Billion"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2021,
+          "low": 5000000000.0,
+          "high": 6000000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "6 Includes the estimated tax impact on the reconciling items. In addition, the amount for full-year 2021 includes a $207 million net tax benefit related to the settlement of certain federal income tax matters. The amount for full-year 2020 includes a tax cost of $67 million, representing an adjustment to the tax benefits recorded in conjunction with the 2015 acquisition of Cubist Pharmaceuticals, Inc. 14 | This full year guidance includes expected sales of $5 billion to $6 billion from molnupiravir."
+        },
+        {
+          "year": 2022,
+          "low": 56100000000.0,
+          "high": 57600000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Merck anticipates full-year 2022 revenue to be between $56.1 billion and $57.6 billion, including a negative impact from foreign exchange of approximately 2% at mid-January 2022 exchange rates."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465922011130/tm222755d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2022-02-07",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2022-02-07",
+        "issuer": "AMGN",
+        "status": "skip",
+        "reason": "2021 actual results; refers readers to a separate February 8 business review. No FY2022 consolidated dollar revenue guidance in this exhibit."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000005/amgenq42021earningsrelease.htm"
+    },
+    {
+      "id": "abt_2022-04-20",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2022-04-20",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Annual dollar sales forecast applies to COVID-19 tests; whole-company guidance concerns EPS."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465922047560/tm2213006d1_ex99-1.htm"
+    },
+    {
+      "id": "mrk_2022-04-21",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2022-04-21",
+        "issuer": "MRK",
+        "status": "skip",
+        "reason": "Retrospective GAAP-to-non-GAAP reconciliation; no annual sales outlook."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465922047977/tm2212593d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2022-04-27",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2022-04-27",
+        "issuer": "AMGN",
+        "status": "snapshot",
+        "year": 2022,
+        "low": 25400000000,
+        "high": 26500000000,
+        "reason": "Management outlook for FY2022: consolidated sales of USD 25.4–26.5 billion. Reaffirmed; originating release is outside this corpus.",
+        "evidence_fragment": "•2022 total revenues guidance reaffirmed at $25.4-$26.5 billion; EPS guidance revised to $12.53-$13.58 on a GAAP basis, and reaffirmed at"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2022,
+          "low": 25400000000.0,
+          "high": 26500000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2022, the Company now expects: | •Total revenues in the range of $25.4 billion to $26.5 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000019/amgenq12022earningsrelease.htm"
+    },
+    {
+      "id": "mrk_2022-04-28",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2022-04-28",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2022,
+        "low": 56900000000,
+        "high": 58100000000,
+        "reason": "Management outlook for FY2022: consolidated sales of USD 56.9–58.1 billion.",
+        "evidence_fragment": "o | Company Raises and Narrows Full-Year 2022 Worldwide Sales To Be Between $56.9 Billion and $58.1 Billion, Reflecting Projected",
+        "prior_doc": "mrk_2022-02-03"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "down",
+      "estimated_prior": [
+        56100000000,
+        57600000000
+      ],
+      "predictions": [
+        {
+          "year": 2022,
+          "low": 5000000000.0,
+          "high": 5500000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Merck is raising and narrowing its full-year 2022 non-GAAP EPS range to be between $7.24 and $7.36, including a negative impact from foreign exchange of approximately 2%, or $0.11, at mid-April 2022 exchange rates. The non-GAAP range excludes acquisition- and divestiture-related costs and costs related to restructuring programs as well as income and losses from investments in equity securities. | This full year guidance includes expected sales of $5.0 billion to $5.5 billion from LAGEVRIO."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465922051588/tm2213615d1_ex99-1.htm"
+    },
+    {
+      "id": "abt_2022-07-20",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2022-07-20",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Annual dollar sales forecast applies to COVID-19 tests; whole-company guidance concerns EPS."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465922081006/tm2221376d1_ex99-1.htm"
+    },
+    {
+      "id": "mrk_2022-07-28",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2022-07-28",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2022,
+        "low": 57500000000,
+        "high": 58500000000,
+        "reason": "Management outlook for FY2022: consolidated sales of USD 57.5–58.5 billion.",
+        "evidence_fragment": "o | Company Raises and Narrows Expected Full-Year 2022 Worldwide Sales Range To Be Between $57.5 Billion and $58.5 Billion,",
+        "prior_doc": "mrk_2022-04-28"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        5000000000,
+        5500000000
+      ],
+      "predictions": [
+        {
+          "year": 2022,
+          "low": 5000000000.0,
+          "high": 5500000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "The company continues to expect sales of $5.0 billion to $5.5 billion from LAGEVRIO for full-year 2022."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465922083410/tm2221828d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2022-08-04",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2022-08-04",
+        "issuer": "AMGN",
+        "status": "unchanged",
+        "year": 2022,
+        "low": 25500000000,
+        "high": 26400000000,
+        "reason": "Management outlook for FY2022: consolidated sales of USD 25.5–26.4 billion.",
+        "evidence_fragment": "•2022 total revenues guidance revised to $25.5-$26.4 billion; EPS guidance revised to $11.01-$12.15 on a GAAP basis, and reaffirmed at",
+        "prior_doc": "amgn_2022-04-27"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        25400000000,
+        26500000000
+      ],
+      "predictions": [
+        {
+          "year": 2022,
+          "low": 25500000000.0,
+          "high": 26400000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2022, the Company now expects: | •Total revenues in the range of $25.5 billion to $26.4 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000039/amgn-2022630earningsrelease.htm"
+    },
+    {
+      "id": "abt_2022-10-19",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2022-10-19",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Annual dollar sales forecast applies to COVID-19 tests; whole-company guidance concerns EPS."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000162828022026588/abt-20221019xexhibitx991.htm"
+    },
+    {
+      "id": "mrk_2022-10-27",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2022-10-27",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2022,
+        "low": 58500000000,
+        "high": 59000000000,
+        "reason": "Management outlook for FY2022: consolidated sales of USD 58.5–59.0 billion.",
+        "evidence_fragment": "o | Company Raises and Narrows Expected Full-Year 2022 Worldwide Sales To Be Between $58.5 Billion and $59.0 Billion, Reflecting",
+        "prior_doc": "mrk_2022-07-28"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465922111729/tm2227726d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2022-11-03",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2022-11-03",
+        "issuer": "AMGN",
+        "status": "up",
+        "year": 2022,
+        "low": 26000000000,
+        "high": 26300000000,
+        "reason": "Management outlook for FY2022: consolidated sales of USD 26.0–26.3 billion.",
+        "evidence_fragment": "•2022 total revenues guidance revised to $26.0-$26.3 billion; EPS guidance revised to $11.46-$12.17 on a GAAP basis, and $17.25-$17.85 on",
+        "prior_doc": "amgn_2022-08-04"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        25500000000,
+        26400000000
+      ],
+      "predictions": [
+        {
+          "year": 2022,
+          "low": 26000000000.0,
+          "high": 26300000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2022, the Company now expects: | •Total revenues in the range of $26.0 billion to $26.3 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000053/amgn-2022930earningsrelease.htm"
+    },
+    {
+      "id": "abt_2023-01-25",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2023-01-25",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Organic sales growth and COVID-19 testing sales are separate; no annual consolidated dollar sales interval."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023001516/abt-202212523xexhibitx99111.htm"
+    },
+    {
+      "id": "amgn_2023-01-31",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2023-01-31",
+        "issuer": "AMGN",
+        "status": "snapshot",
+        "year": 2023,
+        "low": 26000000000,
+        "high": 27200000000,
+        "reason": "Management outlook for FY2023: consolidated sales of USD 26.0–27.2 billion. Excludes the announced but not yet completed Horizon transaction.",
+        "evidence_fragment": "•Total revenues in the range of $26.0 billion to $27.2 billion."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 26000000000.0,
+          "high": 27200000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2023, excluding any contribution from the announced acquisition of Horizon Therapeutics, the Company expects: | •Total revenues in the range of $26.0 billion to $27.2 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000011/amgn-20221231earningsrelea.htm"
+    },
+    {
+      "id": "mrk_2023-02-02",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2023-02-02",
+        "issuer": "MRK",
+        "status": "snapshot",
+        "year": 2023,
+        "low": 57200000000,
+        "high": 58700000000,
+        "reason": "Management outlook for FY2023: consolidated sales of USD 57.2–58.7 billion.",
+        "evidence_fragment": "o | Anticipates Full-Year 2023 Worldwide Sales To Be Between $57.2 Billion and $58.7 Billion; Outlook Includes Approximately $1.0 Billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 57200000000.0,
+          "high": 58700000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Merck anticipates full-year 2023 revenue to be between $57.2 billion and $58.7 billion, including a negative impact of foreign exchange of approximately 2% at mid-January 2023 exchange rates."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465923009552/tm235007d1_ex99-1.htm"
+    },
+    {
+      "id": "abt_2023-04-19",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2023-04-19",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Organic sales growth and COVID-19 testing sales are separate; no annual consolidated dollar sales interval."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023012020/abt-2023q1xexhibitx991.htm"
+    },
+    {
+      "id": "mrk_2023-04-27",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2023-04-27",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2023,
+        "low": 57700000000,
+        "high": 58900000000,
+        "reason": "Management outlook for FY2023: consolidated sales of USD 57.7–58.9 billion.",
+        "evidence_fragment": "o | Raises and Narrows Expected Full-Year 2023 Worldwide Sales Range To Be Between $57.7 Billion and $58.9 Billion, Including",
+        "prior_doc": "mrk_2023-02-02"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        57200000000,
+        58700000000
+      ],
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 57700000000.0,
+          "high": 58900000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Merck now expects full-year 2023 sales to be between $57.7 billion and $58.9 billion, including a negative impact of foreign exchange of approximately 2 percentage points, at mid-April 2023 exchange rates."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465923050654/tm2313695d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2023-04-27",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2023-04-27",
+        "issuer": "AMGN",
+        "status": "up",
+        "year": 2023,
+        "low": 26200000000,
+        "high": 27300000000,
+        "reason": "Management outlook for FY2023: consolidated sales of USD 26.2–27.3 billion. Excludes the announced but not yet completed Horizon transaction.",
+        "evidence_fragment": "•Total revenues in the range of $26.2 billion to $27.3 billion.",
+        "prior_doc": "amgn_2023-01-31"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        26000000000,
+        27200000000
+      ],
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 26200000000.0,
+          "high": 27300000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "The Company expects the announced acquisition of Horizon Therapeutics plc (Horizon) to close in the first half of 2023. For the full year 2023, excluding any contribution from the announced acquisition of Horizon, the Company now expects: | •Total revenues in the range of $26.2 billion to $27.3 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000026/amgn-2023331earningsrelease.htm"
+    },
+    {
+      "id": "abt_2023-07-20",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2023-07-20",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Organic sales growth and COVID-19 testing sales are separate; no annual consolidated dollar sales interval."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023025156/abt-2023q2xexhibitx991.htm"
+    },
+    {
+      "id": "mrk_2023-08-01",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2023-08-01",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2023,
+        "low": 58600000000,
+        "high": 59600000000,
+        "reason": "Management outlook for FY2023: consolidated sales of USD 58.6–59.6 billion.",
+        "evidence_fragment": "o | Raises and Narrows Expected Worldwide Sales Range To Be Between $58.6 Billion and $59.6 Billion, Including Negative Impact",
+        "prior_doc": "mrk_2023-04-27"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        57700000000,
+        58900000000
+      ],
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 58600000000.0,
+          "high": 59600000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Full-Year 2023 Financial Outlook The following table summarizes the company’s full-year financial outlook. | Sales* | | $58.6 to $59.6 billion"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465923086030/tm2322190d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2023-08-03",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2023-08-03",
+        "issuer": "AMGN",
+        "status": "up",
+        "year": 2023,
+        "low": 26600000000,
+        "high": 27400000000,
+        "reason": "Management outlook for FY2023: consolidated sales of USD 26.6–27.4 billion. Excludes the announced but not yet completed Horizon transaction.",
+        "evidence_fragment": "•Total revenues in the range of $26.6 billion to $27.4 billion.",
+        "prior_doc": "amgn_2023-04-27"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        26200000000,
+        27300000000
+      ],
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 26600000000.0,
+          "high": 27400000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "The Company expects the announced acquisition of Horizon Therapeutics plc (Horizon) to close by mid-December 2023. For the full year 2023, excluding any contribution from the announced acquisition of Horizon, the Company now expects: | •Total revenues in the range of $26.6 billion to $27.4 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000049/amgn-2023630earningsrelease.htm"
+    },
+    {
+      "id": "abt_2023-10-18",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2023-10-18",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Organic sales growth and COVID-19 testing sales are separate; no annual consolidated dollar sales interval."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023034544/abt-2023q3xexhibitx991.htm"
+    },
+    {
+      "id": "mrk_2023-10-26",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2023-10-26",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2023,
+        "low": 59700000000,
+        "high": 60200000000,
+        "reason": "Management outlook for FY2023: consolidated sales of USD 59.7–60.2 billion.",
+        "evidence_fragment": "o | Raises and Narrows Expected Worldwide Sales Range To Be Between $59.7 Billion and $60.2 Billion, Including Negative Impact",
+        "prior_doc": "mrk_2023-08-01"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465923111585/tm2328962d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2023-10-31",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2023-10-31",
+        "issuer": "AMGN",
+        "status": "snapshot",
+        "year": 2023,
+        "low": 28000000000,
+        "high": 28400000000,
+        "reason": "New basis after Horizon acquisition; August guidance excluded Horizon. Record a new snapshot.",
+        "evidence_fragment": "•Total revenues in the range of $28.0 billion to $28.4 billion.",
+        "basis_break": true
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        26600000000,
+        27400000000
+      ],
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 28000000000.0,
+          "high": 28400000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2023, the Company now expects: | •Total revenues in the range of $28.0 billion to $28.4 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000061/amgn-2023930earningsrelease.htm"
+    },
+    {
+      "id": "abt_2024-01-24",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2024-01-24",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Organic sales growth and EPS guidance without a consolidated dollar sales interval."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000162828024002009/abt-2023q4xexhibitx991.htm"
+    },
+    {
+      "id": "mrk_2024-02-01",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2024-02-01",
+        "issuer": "MRK",
+        "status": "snapshot",
+        "year": 2024,
+        "low": 62700000000,
+        "high": 64200000000,
+        "reason": "Management outlook for FY2024: consolidated sales of USD 62.7–64.2 billion.",
+        "evidence_fragment": "o | Anticipates Worldwide Sales To Be Between $62.7 Billion and $64.2 Billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 62700000000.0,
+          "high": 64200000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Merck anticipates full-year 2024 sales to be between $62.7 billion and $64.2 billion, including a negative impact of foreign exchange of approximately 2% at mid-January 2024 exchange rates."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2024-02-06",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2024-02-06",
+        "issuer": "AMGN",
+        "status": "snapshot",
+        "year": 2024,
+        "low": 32400000000,
+        "high": 33800000000,
+        "reason": "Management outlook for FY2024: consolidated sales of USD 32.4–33.8 billion.",
+        "evidence_fragment": "•Total revenues in the range of $32.4 billion to $33.8 billion."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 32400000000.0,
+          "high": 33799999999.999996,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2024, the Company expects: | •Total revenues in the range of $32.4 billion to $33.8 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000004/amgn-20231231earningsrelea.htm"
+    },
+    {
+      "id": "abt_2024-04-17",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2024-04-17",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Organic sales growth and EPS guidance without a consolidated dollar sales interval."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000162828024016497/abt-2024q1xexhibitx991.htm"
+    },
+    {
+      "id": "mrk_2024-04-25",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2024-04-25",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2024,
+        "low": 63100000000,
+        "high": 64300000000,
+        "reason": "Management outlook for FY2024: consolidated sales of USD 63.1–64.3 billion.",
+        "evidence_fragment": "o | Raises and Narrows Expected Worldwide Sales Range To Be Between $63.1 Billion and $64.3 Billion",
+        "prior_doc": "mrk_2024-02-01"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        62700000000,
+        64200000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 63100000000.0,
+          "high": 64300000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Merck now expects its full-year 2024 sales to be between $63.1 billion and $64.3 billion, including a negative impact of foreign exchange of approximately 3% at mid-April 2024 exchange rates."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2024-05-02",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2024-05-02",
+        "issuer": "AMGN",
+        "status": "up",
+        "year": 2024,
+        "low": 32500000000,
+        "high": 33800000000,
+        "reason": "Management outlook for FY2024: consolidated sales of USD 32.5–33.8 billion.",
+        "evidence_fragment": "•Total revenues in the range of $32.5 billion to $33.8 billion.",
+        "prior_doc": "amgn_2024-02-06"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        32400000000,
+        33800000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 32500000000.0,
+          "high": 33799999999.999996,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2024, the Company now expects: | •Total revenues in the range of $32.5 billion to $33.8 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000018/amgn-20240331earningsrelea.htm"
+    },
+    {
+      "id": "abt_2024-07-18",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2024-07-18",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Organic sales growth and EPS guidance without a consolidated dollar sales interval."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000162828024032182/abt-2024q2xexhibitx991.htm"
+    },
+    {
+      "id": "mrk_2024-07-30",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2024-07-30",
+        "issuer": "MRK",
+        "status": "up",
+        "year": 2024,
+        "low": 63400000000,
+        "high": 64400000000,
+        "reason": "Management outlook for FY2024: consolidated sales of USD 63.4–64.4 billion.",
+        "evidence_fragment": "o | Raises and Narrows Expected Worldwide Sales Range To Be Between $63.4 Billion and $64.4 Billion",
+        "prior_doc": "mrk_2024-04-25"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924083722/tm2420272d1_ex99-1.htm"
+    },
+    {
+      "id": "amgn_2024-08-06",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2024-08-06",
+        "issuer": "AMGN",
+        "status": "up",
+        "year": 2024,
+        "low": 32800000000,
+        "high": 33800000000,
+        "reason": "Management outlook for FY2024: consolidated sales of USD 32.8–33.8 billion.",
+        "evidence_fragment": "•Total revenues in the range of $32.8 billion to $33.8 billion.",
+        "prior_doc": "amgn_2024-05-02"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        32500000000,
+        33800000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 32799999999.999996,
+          "high": 33799999999.999996,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2024, the Company now expects: | •Total revenues in the range of $32.8 billion to $33.8 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000033/amgn-20240630earningsrelea.htm"
+    },
+    {
+      "id": "abt_2024-10-16",
+      "issuer": "ABT",
+      "expected": {
+        "id": "abt_2024-10-16",
+        "issuer": "ABT",
+        "status": "skip",
+        "reason": "Organic sales growth and EPS guidance without a consolidated dollar sales interval."
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800/000162828024042893/abt-2024q3xexhibitx991.htm"
+    },
+    {
+      "id": "amgn_2024-10-30",
+      "issuer": "AMGN",
+      "expected": {
+        "id": "amgn_2024-10-30",
+        "issuer": "AMGN",
+        "status": "up",
+        "year": 2024,
+        "low": 33000000000,
+        "high": 33800000000,
+        "reason": "Management outlook for FY2024: consolidated sales of USD 33.0–33.8 billion.",
+        "evidence_fragment": "•Total revenues in the range of $33.0 billion to $33.8 billion.",
+        "prior_doc": "amgn_2024-08-06"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        32800000000,
+        33800000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 33000000000.0,
+          "high": 33799999999.999996,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year 2024, the Company now expects: | •Total revenues in the range of $33.0 billion to $33.8 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000042/amgn-20240930earningsrelea.htm"
+    },
+    {
+      "id": "mrk_2024-10-31",
+      "issuer": "MRK",
+      "expected": {
+        "id": "mrk_2024-10-31",
+        "issuer": "MRK",
+        "status": "down",
+        "year": 2024,
+        "low": 63600000000,
+        "high": 64100000000,
+        "reason": "Management outlook for FY2024: consolidated sales of USD 63.6–64.1 billion.",
+        "evidence_fragment": "o | Narrows Expected Worldwide Sales Range To Be Between $63.6 Billion and $64.1 Billion",
+        "prior_doc": "mrk_2024-07-30"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924112841/tm2426878d1_ex99-1.htm"
+    }
+  ]
+}

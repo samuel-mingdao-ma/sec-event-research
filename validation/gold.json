@@ -1,0 +1,237 @@
+[
+  {
+    "id": "pfe23init",
+    "issuer": "PFE",
+    "status": "initial",
+    "reason": "Jan 31 release, Provides Full-Year 2023 Financial Guidance, revenue bullet and table.",
+    "year": 2023,
+    "low": 67000000000,
+    "high": 71000000000
+  },
+  {
+    "id": "pfe23q1",
+    "issuer": "PFE",
+    "status": "unchanged",
+    "reason": "2023 Financial Guidance table gives Revenues, and Q1 release reaffirms FY outlook.",
+    "year": 2023,
+    "low": 67000000000,
+    "high": 71000000000,
+    "prior_doc": "pfe23init"
+  },
+  {
+    "id": "pfe23q2",
+    "issuer": "PFE",
+    "status": "down",
+    "reason": "The 2023 guidance table gives current revenue range and a separate parenthesized previous range; only upper endpoint narrowed.",
+    "year": 2023,
+    "low": 67000000000,
+    "high": 70000000000,
+    "prior_doc": "pfe23q1",
+    "prior_in_doc": [
+      67000000000,
+      71000000000
+    ]
+  },
+  {
+    "id": "pfe23cut",
+    "issuer": "PFE",
+    "status": "down",
+    "reason": "Full-year revision in Oct 13 press release; paragraph and 2023 Previous Guidance/Revised Guidance reconciliation cover consolidated figures.",
+    "year": 2023,
+    "low": 58000000000,
+    "high": 61000000000,
+    "prior_doc": "pfe23q2",
+    "prior_in_doc": [
+      67000000000,
+      70000000000
+    ]
+  },
+  {
+    "id": "pfe23q3",
+    "issuer": "PFE",
+    "status": "unchanged",
+    "reason": "Reaffirms Oct 13 full-year range in earnings release; excludes individual COVID-product forecasts.",
+    "year": 2023,
+    "low": 58000000000,
+    "high": 61000000000,
+    "prior_doc": "pfe23cut"
+  },
+  {
+    "id": "pfe26q2",
+    "issuer": "PFE",
+    "status": "up",
+    "reason": "2026 updated revenue guidance; old and new ranges shown together and also in the guidance bridge table.",
+    "year": 2026,
+    "low": 60500000000,
+    "high": 62500000000,
+    "prior_in_doc": [
+      59500000000,
+      62500000000
+    ]
+  },
+  {
+    "id": "smwb24init",
+    "issuer": "SMWB",
+    "status": "initial",
+    "reason": "Q4 2023 shareholder letter, Business Outlook, full year 2024; source repeats the word million.",
+    "year": 2024,
+    "low": 242000000,
+    "high": 246000000
+  },
+  {
+    "id": "smwb24q1",
+    "issuer": "SMWB",
+    "status": "unchanged",
+    "reason": "Q1 Business Outlook gives the same FY2024 total-revenue range. Upward change to profit is a different metric.",
+    "year": 2024,
+    "low": 242000000,
+    "high": 246000000,
+    "prior_doc": "smwb24init"
+  },
+  {
+    "id": "smwb24q2",
+    "issuer": "SMWB",
+    "status": "up",
+    "reason": "Business Outlook differentiates Q3 from full-year total revenue and explicitly increases FY range. Issuer also discusses an acquisition, so no organic-growth inference.",
+    "year": 2024,
+    "low": 246000000,
+    "high": 248000000,
+    "prior_doc": "smwb24q1"
+  },
+  {
+    "id": "smwb24q3",
+    "issuer": "SMWB",
+    "status": "up",
+    "reason": "2024 full-year total revenue sentence in Business Outlook; quarterly and operating profit ranges are distractors.",
+    "year": 2024,
+    "low": 249000000,
+    "high": 250000000,
+    "prior_doc": "smwb24q2"
+  },
+  {
+    "id": "infa24init",
+    "issuer": "INFA",
+    "status": "initial",
+    "reason": "First Quarter and Full-Year 2024 Financial Outlook, full-year GAAP Total Revenues; separate ARR guidance.",
+    "year": 2024,
+    "low": 1685000000,
+    "high": 1705000000
+  },
+  {
+    "id": "infa24q1",
+    "issuer": "INFA",
+    "status": "unchanged",
+    "reason": "Under Full-Year 2024 Ending December 31, first bullet, GAAP Total Revenues. Other metrics are updated.",
+    "year": 2024,
+    "low": 1685000000,
+    "high": 1705000000,
+    "prior_doc": "infa24init"
+  },
+  {
+    "id": "infa24q2",
+    "issuer": "INFA",
+    "status": "down",
+    "reason": "Full-year GAAP Total Revenues bullet explicitly gives from-range and to-range, despite increases for other metrics.",
+    "year": 2024,
+    "low": 1660000000,
+    "high": 1680000000,
+    "prior_doc": "infa24q1",
+    "prior_in_doc": [
+      1685000000,
+      1705000000
+    ]
+  },
+  {
+    "id": "lulu24init",
+    "issuer": "LULU",
+    "status": "initial",
+    "reason": "Fiscal 2024 outlook in FY2023 earnings release. Distinct full-year net-revenue and Q1 ranges.",
+    "year": 2024,
+    "low": 10700000000,
+    "high": 10800000000
+  },
+  {
+    "id": "lulu24q1",
+    "issuer": "LULU",
+    "status": "unchanged",
+    "reason": "For 2024 the company continues to expect this net revenue; EPS was updated separately.",
+    "year": 2024,
+    "low": 10700000000,
+    "high": 10800000000,
+    "prior_doc": "lulu24init"
+  },
+  {
+    "id": "lulu24q2",
+    "issuer": "LULU",
+    "status": "down",
+    "reason": "Updated full-year 2024 net revenue in outlook; comparison uses Q1 release.",
+    "year": 2024,
+    "low": 10375000000,
+    "high": 10475000000,
+    "prior_doc": "lulu24q1"
+  },
+  {
+    "id": "lulu24q3",
+    "issuer": "LULU",
+    "status": "up",
+    "reason": "Updated 2024 net revenue in outlook; compare Q2 full-year endpoints, not upcoming quarter.",
+    "year": 2024,
+    "low": 10452000000,
+    "high": 10487000000,
+    "prior_doc": "lulu24q2"
+  },
+  {
+    "id": "lulu25pre",
+    "issuer": "LULU",
+    "status": "skip",
+    "reason": "Preannouncement revises Q4 of FY2024 revenue and EPS; no full-year consolidated revenue revision."
+  },
+  {
+    "id": "pen20withdraw",
+    "issuer": "PEN",
+    "status": "skip",
+    "reason": "Withdraws FY2020 guidance and gives preliminary quarterly revenue only."
+  },
+  {
+    "id": "nvda25q2",
+    "issuer": "NVDA",
+    "status": "skip",
+    "reason": "Outlook is Q3 revenue with a plus-or-minus percentage; full-year margin is a different metric."
+  },
+  {
+    "id": "nvda25h20",
+    "issuer": "NVDA",
+    "status": "skip",
+    "reason": "H20 export restrictions and inventory-related expense; no full-year revenue guidance range."
+  },
+  {
+    "id": "tost24q1",
+    "issuer": "TOST",
+    "status": "skip",
+    "reason": "Full-year guidance covers non-GAAP gross profit and adjusted EBITDA, not total revenue."
+  },
+  {
+    "id": "acor20seg",
+    "issuer": "ACOR",
+    "status": "skip",
+    "reason": "AMPYRA-only FY2020 revenue and withdrawal for INBRIJA; no consolidated revenue forecast."
+  },
+  {
+    "id": "note26sale",
+    "issuer": "NOTE",
+    "status": "skip",
+    "reason": "Full-year $74–76m for the post-sale perimeter; issuer explicitly attributes revision to removal of FrontierView. Not comparable."
+  },
+  {
+    "id": "asml25eur",
+    "issuer": "ASML",
+    "status": "skip",
+    "reason": "Annual 2025 net sales €30–35bn are denominated in EUR, outside the USD extraction scope."
+  },
+  {
+    "id": "dhr24pct",
+    "issuer": "DHR",
+    "status": "skip",
+    "reason": "Non-GAAP core revenue guidance is qualitative percentage growth, not dollar endpoints."
+  }
+]

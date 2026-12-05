@@ -1,0 +1,552 @@
+[
+  {
+    "id": "abt_2020-01-22",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Company outlook gives organic growth percentage and EPS targets only."
+  },
+  {
+    "id": "abt_2020-04-16",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Explicitly suspends annual 2020 guidance due to COVID-19."
+  },
+  {
+    "id": "abt_2020-07-16",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+  },
+  {
+    "id": "abt_2020-10-21",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+  },
+  {
+    "id": "abt_2021-01-27",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+  },
+  {
+    "id": "abt_2021-04-20",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+  },
+  {
+    "id": "abt_2021-07-22",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+  },
+  {
+    "id": "abt_2021-10-20",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Annual EPS outlook only; reported company-wide dollar sales are historical."
+  },
+  {
+    "id": "abt_2022-01-26",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Annual dollar sales forecast applies to COVID-19 tests; whole-company guidance concerns EPS."
+  },
+  {
+    "id": "abt_2022-04-20",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Annual dollar sales forecast applies to COVID-19 tests; whole-company guidance concerns EPS."
+  },
+  {
+    "id": "abt_2022-07-20",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Annual dollar sales forecast applies to COVID-19 tests; whole-company guidance concerns EPS."
+  },
+  {
+    "id": "abt_2022-10-19",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Annual dollar sales forecast applies to COVID-19 tests; whole-company guidance concerns EPS."
+  },
+  {
+    "id": "abt_2023-01-25",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Organic sales growth and COVID-19 testing sales are separate; no annual consolidated dollar sales interval."
+  },
+  {
+    "id": "abt_2023-04-19",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Organic sales growth and COVID-19 testing sales are separate; no annual consolidated dollar sales interval."
+  },
+  {
+    "id": "abt_2023-07-20",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Organic sales growth and COVID-19 testing sales are separate; no annual consolidated dollar sales interval."
+  },
+  {
+    "id": "abt_2023-10-18",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Organic sales growth and COVID-19 testing sales are separate; no annual consolidated dollar sales interval."
+  },
+  {
+    "id": "abt_2024-01-24",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Organic sales growth and EPS guidance without a consolidated dollar sales interval."
+  },
+  {
+    "id": "abt_2024-04-17",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Organic sales growth and EPS guidance without a consolidated dollar sales interval."
+  },
+  {
+    "id": "abt_2024-07-18",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Organic sales growth and EPS guidance without a consolidated dollar sales interval."
+  },
+  {
+    "id": "abt_2024-10-16",
+    "issuer": "ABT",
+    "status": "skip",
+    "reason": "Organic sales growth and EPS guidance without a consolidated dollar sales interval."
+  },
+  {
+    "id": "amgn_2020-01-30",
+    "issuer": "AMGN",
+    "status": "snapshot",
+    "year": 2020,
+    "low": 25000000000,
+    "high": 25600000000,
+    "reason": "Management outlook for FY2020: consolidated sales of USD 25.0\u201325.6 billion.",
+    "evidence_fragment": "2020 total revenues guidance of $25.0-$25.6 billion; EPS guidance of $10.85-$11.65 on a GAAP basis and $14.85-$15.60 on a non-GAAP"
+  },
+  {
+    "id": "amgn_2020-04-30",
+    "issuer": "AMGN",
+    "status": "unchanged",
+    "year": 2020,
+    "low": 25000000000,
+    "high": 25600000000,
+    "reason": "Management outlook for FY2020: consolidated sales of USD 25.0\u201325.6 billion.",
+    "evidence_fragment": "2020 total revenues guidance reaffirmed at $25.0-$25.6 billion; EPS guidance revised to $10.65-$11.45 on a GAAP basis and reaffirmed at",
+    "prior_doc": "amgn_2020-01-30"
+  },
+  {
+    "id": "amgn_2020-07-28",
+    "issuer": "AMGN",
+    "status": "unchanged",
+    "year": 2020,
+    "low": 25000000000,
+    "high": 25600000000,
+    "reason": "Management outlook for FY2020: consolidated sales of USD 25.0\u201325.6 billion.",
+    "evidence_fragment": "\u20222020 total revenues guidance reaffirmed at $25.0-$25.6 billion; EPS guidance revised to $10.73-$11.43 on a GAAP basis and revised to",
+    "prior_doc": "amgn_2020-04-30"
+  },
+  {
+    "id": "amgn_2020-10-28",
+    "issuer": "AMGN",
+    "status": "unchanged",
+    "year": 2020,
+    "low": 25100000000,
+    "high": 25500000000,
+    "reason": "Narrows from $25.0\u201325.6bn to $25.1\u201325.5bn; the midpoint is unchanged.",
+    "evidence_fragment": "\u20222020 total revenues guidance narrowed to $25.1-$25.5 billion; EPS guidance revised to $11.53-$11.93 on a GAAP basis and revised to",
+    "prior_doc": "amgn_2020-07-28",
+    "prior_in_doc": [
+      25000000000,
+      25600000000
+    ]
+  },
+  {
+    "id": "amgn_2021-02-02",
+    "issuer": "AMGN",
+    "status": "snapshot",
+    "year": 2021,
+    "low": 25800000000,
+    "high": 26600000000,
+    "reason": "Management outlook for FY2021: consolidated sales of USD 25.8\u201326.6 billion.",
+    "evidence_fragment": "\u20222021 total revenues guidance of $25.8-$26.6 billion; EPS guidance of $12.12-$13.17 on a GAAP basis and $16.00-$17.00 on a non-GAAP"
+  },
+  {
+    "id": "amgn_2021-04-27",
+    "issuer": "AMGN",
+    "status": "unchanged",
+    "year": 2021,
+    "low": 25800000000,
+    "high": 26600000000,
+    "reason": "Management outlook for FY2021: consolidated sales of USD 25.8\u201326.6 billion.",
+    "evidence_fragment": "\u20222021 total revenues guidance reaffirmed at $25.8-$26.6 billion; EPS guidance revised to $9.11-$10.71 on a GAAP basis, and reaffirmed at",
+    "prior_doc": "amgn_2021-02-02"
+  },
+  {
+    "id": "amgn_2021-08-03",
+    "issuer": "AMGN",
+    "status": "unchanged",
+    "year": 2021,
+    "low": 25800000000,
+    "high": 26600000000,
+    "reason": "Management outlook for FY2021: consolidated sales of USD 25.8\u201326.6 billion.",
+    "evidence_fragment": "\u20222021 total revenues guidance reaffirmed at $25.8-$26.6 billion; EPS guidance revised to $8.84-$9.90 on a GAAP basis, and reaffirmed at",
+    "prior_doc": "amgn_2021-04-27"
+  },
+  {
+    "id": "amgn_2021-11-02",
+    "issuer": "AMGN",
+    "status": "down",
+    "year": 2021,
+    "low": 25800000000,
+    "high": 26200000000,
+    "reason": "Management outlook for FY2021: consolidated sales of USD 25.8\u201326.2 billion.",
+    "evidence_fragment": "\u20222021 total revenues guidance of $25.8-$26.2 billion; EPS guidance of $9.55-$10.21 on a GAAP basis and $16.50-$17.10 on a non-GAAP",
+    "prior_doc": "amgn_2021-08-03"
+  },
+  {
+    "id": "amgn_2022-02-07",
+    "issuer": "AMGN",
+    "status": "skip",
+    "reason": "2021 actual results; refers readers to a separate February 8 business review. No FY2022 consolidated dollar revenue guidance in this exhibit."
+  },
+  {
+    "id": "amgn_2022-04-27",
+    "issuer": "AMGN",
+    "status": "snapshot",
+    "year": 2022,
+    "low": 25400000000,
+    "high": 26500000000,
+    "reason": "Management outlook for FY2022: consolidated sales of USD 25.4\u201326.5 billion. Reaffirmed; originating release is outside this corpus.",
+    "evidence_fragment": "\u20222022 total revenues guidance reaffirmed at $25.4-$26.5 billion; EPS guidance revised to $12.53-$13.58 on a GAAP basis, and reaffirmed at"
+  },
+  {
+    "id": "amgn_2022-08-04",
+    "issuer": "AMGN",
+    "status": "unchanged",
+    "year": 2022,
+    "low": 25500000000,
+    "high": 26400000000,
+    "reason": "Management outlook for FY2022: consolidated sales of USD 25.5\u201326.4 billion.",
+    "evidence_fragment": "\u20222022 total revenues guidance revised to $25.5-$26.4 billion; EPS guidance revised to $11.01-$12.15 on a GAAP basis, and reaffirmed at",
+    "prior_doc": "amgn_2022-04-27"
+  },
+  {
+    "id": "amgn_2022-11-03",
+    "issuer": "AMGN",
+    "status": "up",
+    "year": 2022,
+    "low": 26000000000,
+    "high": 26300000000,
+    "reason": "Management outlook for FY2022: consolidated sales of USD 26.0\u201326.3 billion.",
+    "evidence_fragment": "\u20222022 total revenues guidance revised to $26.0-$26.3 billion; EPS guidance revised to $11.46-$12.17 on a GAAP basis, and $17.25-$17.85 on",
+    "prior_doc": "amgn_2022-08-04"
+  },
+  {
+    "id": "amgn_2023-01-31",
+    "issuer": "AMGN",
+    "status": "snapshot",
+    "year": 2023,
+    "low": 26000000000,
+    "high": 27200000000,
+    "reason": "Management outlook for FY2023: consolidated sales of USD 26.0\u201327.2 billion. Excludes the announced but not yet completed Horizon transaction.",
+    "evidence_fragment": "\u2022Total revenues in the range of $26.0 billion to $27.2 billion."
+  },
+  {
+    "id": "amgn_2023-04-27",
+    "issuer": "AMGN",
+    "status": "up",
+    "year": 2023,
+    "low": 26200000000,
+    "high": 27300000000,
+    "reason": "Management outlook for FY2023: consolidated sales of USD 26.2\u201327.3 billion. Excludes the announced but not yet completed Horizon transaction.",
+    "evidence_fragment": "\u2022Total revenues in the range of $26.2 billion to $27.3 billion.",
+    "prior_doc": "amgn_2023-01-31"
+  },
+  {
+    "id": "amgn_2023-08-03",
+    "issuer": "AMGN",
+    "status": "up",
+    "year": 2023,
+    "low": 26600000000,
+    "high": 27400000000,
+    "reason": "Management outlook for FY2023: consolidated sales of USD 26.6\u201327.4 billion. Excludes the announced but not yet completed Horizon transaction.",
+    "evidence_fragment": "\u2022Total revenues in the range of $26.6 billion to $27.4 billion.",
+    "prior_doc": "amgn_2023-04-27"
+  },
+  {
+    "id": "amgn_2023-10-31",
+    "issuer": "AMGN",
+    "status": "snapshot",
+    "year": 2023,
+    "low": 28000000000,
+    "high": 28400000000,
+    "reason": "New basis after Horizon acquisition; August guidance excluded Horizon. Record a new snapshot.",
+    "evidence_fragment": "\u2022Total revenues in the range of $28.0 billion to $28.4 billion.",
+    "basis_break": true
+  },
+  {
+    "id": "amgn_2024-02-06",
+    "issuer": "AMGN",
+    "status": "snapshot",
+    "year": 2024,
+    "low": 32400000000,
+    "high": 33800000000,
+    "reason": "Management outlook for FY2024: consolidated sales of USD 32.4\u201333.8 billion.",
+    "evidence_fragment": "\u2022Total revenues in the range of $32.4 billion to $33.8 billion."
+  },
+  {
+    "id": "amgn_2024-05-02",
+    "issuer": "AMGN",
+    "status": "up",
+    "year": 2024,
+    "low": 32500000000,
+    "high": 33800000000,
+    "reason": "Management outlook for FY2024: consolidated sales of USD 32.5\u201333.8 billion.",
+    "evidence_fragment": "\u2022Total revenues in the range of $32.5 billion to $33.8 billion.",
+    "prior_doc": "amgn_2024-02-06"
+  },
+  {
+    "id": "amgn_2024-08-06",
+    "issuer": "AMGN",
+    "status": "up",
+    "year": 2024,
+    "low": 32800000000,
+    "high": 33800000000,
+    "reason": "Management outlook for FY2024: consolidated sales of USD 32.8\u201333.8 billion.",
+    "evidence_fragment": "\u2022Total revenues in the range of $32.8 billion to $33.8 billion.",
+    "prior_doc": "amgn_2024-05-02"
+  },
+  {
+    "id": "amgn_2024-10-30",
+    "issuer": "AMGN",
+    "status": "up",
+    "year": 2024,
+    "low": 33000000000,
+    "high": 33800000000,
+    "reason": "Management outlook for FY2024: consolidated sales of USD 33.0\u201333.8 billion.",
+    "evidence_fragment": "\u2022Total revenues in the range of $33.0 billion to $33.8 billion.",
+    "prior_doc": "amgn_2024-08-06"
+  },
+  {
+    "id": "mrk_2020-02-05",
+    "issuer": "MRK",
+    "status": "snapshot",
+    "year": 2020,
+    "low": 48800000000,
+    "high": 50300000000,
+    "reason": "Management outlook for FY2020: consolidated sales of USD 48.8\u201350.3 billion.",
+    "evidence_fragment": "o | Anticipates Full-Year 2020 Worldwide Sales to Be Between $48.8 Billion and $50.3 Billion, Including a Negative Impact from"
+  },
+  {
+    "id": "mrk_2020-04-28",
+    "issuer": "MRK",
+    "status": "down",
+    "year": 2020,
+    "low": 46100000000,
+    "high": 48100000000,
+    "reason": "Management outlook for FY2020: consolidated sales of USD 46.1\u201348.1 billion.",
+    "evidence_fragment": "\u00b7 | Due to the Impact of COVID-19, Company Lowers 2020 Full-Year Revenue Range to be Between $46.1 Billion and",
+    "prior_doc": "mrk_2020-02-05"
+  },
+  {
+    "id": "mrk_2020-07-31",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2020,
+    "low": 47200000000,
+    "high": 48700000000,
+    "reason": "Management outlook for FY2020: consolidated sales of USD 47.2\u201348.7 billion.",
+    "evidence_fragment": "\u00b7 | Company Narrows and Raises 2020 Full-Year Revenue Range to be Between $47.2 Billion and $48.7 Billion, Including a",
+    "prior_doc": "mrk_2020-04-28"
+  },
+  {
+    "id": "mrk_2020-10-27",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2020,
+    "low": 47600000000,
+    "high": 48600000000,
+    "reason": "Management outlook for FY2020: consolidated sales of USD 47.6\u201348.6 billion.",
+    "evidence_fragment": "\u00b7 | Company Narrows and Raises 2020 Full-Year Revenue Range to be Between $47.6 Billion and $48.6 Billion, Including a",
+    "prior_doc": "mrk_2020-07-31"
+  },
+  {
+    "id": "mrk_2021-02-04",
+    "issuer": "MRK",
+    "status": "snapshot",
+    "year": 2021,
+    "low": 51800000000,
+    "high": 53800000000,
+    "reason": "Management outlook for FY2021: consolidated sales of USD 51.8\u201353.8 billion. Assumes Organon remains part of Merck for all 2021.",
+    "evidence_fragment": "o | Anticipates Full-Year 2021 Worldwide Sales to Be Between $51.8 Billion and $53.8 Billion, Including a Positive Impact from"
+  },
+  {
+    "id": "mrk_2021-04-29",
+    "issuer": "MRK",
+    "status": "skip",
+    "reason": "Two incompatible FY2021 forecasts ($51.8\u201353.8bn with Organon and $45.8\u201347.8bn on a continuing-operations basis); no unique unconditional interval."
+  },
+  {
+    "id": "mrk_2021-07-29",
+    "issuer": "MRK",
+    "status": "snapshot",
+    "year": 2021,
+    "low": 46400000000,
+    "high": 47400000000,
+    "reason": "Continuing-operations basis after Organon spin; start fresh after the preceding dual-scenario exhibit.",
+    "evidence_fragment": "o | Expects Full-Year 2021 Sales Growth of 12% to 14%; Narrows and Raises Estimated Full-Year 2021 Revenue Range to",
+    "basis_break": true
+  },
+  {
+    "id": "mrk_2021-10-28",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2021,
+    "low": 47400000000,
+    "high": 47900000000,
+    "reason": "Management outlook for FY2021: consolidated sales of USD 47.4\u201347.9 billion.",
+    "evidence_fragment": "o | Raises and Narrows Estimated Full-Year 2021 Revenue Range to Be Between $47.4 Billion and $47.9 Billion, Including a",
+    "prior_doc": "mrk_2021-07-29"
+  },
+  {
+    "id": "mrk_2022-02-03",
+    "issuer": "MRK",
+    "status": "snapshot",
+    "year": 2022,
+    "low": 56100000000,
+    "high": 57600000000,
+    "reason": "Management outlook for FY2022: consolidated sales of USD 56.1\u201357.6 billion.",
+    "evidence_fragment": "o | Anticipates Full-Year 2022 Worldwide Sales to be Between $56.1 Billion and $57.6 Billion"
+  },
+  {
+    "id": "mrk_2022-04-21",
+    "issuer": "MRK",
+    "status": "skip",
+    "reason": "Retrospective GAAP-to-non-GAAP reconciliation; no annual sales outlook."
+  },
+  {
+    "id": "mrk_2022-04-28",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2022,
+    "low": 56900000000,
+    "high": 58100000000,
+    "reason": "Management outlook for FY2022: consolidated sales of USD 56.9\u201358.1 billion.",
+    "evidence_fragment": "o | Company Raises and Narrows Full-Year 2022 Worldwide Sales To Be Between $56.9 Billion and $58.1 Billion, Reflecting Projected",
+    "prior_doc": "mrk_2022-02-03"
+  },
+  {
+    "id": "mrk_2022-07-28",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2022,
+    "low": 57500000000,
+    "high": 58500000000,
+    "reason": "Management outlook for FY2022: consolidated sales of USD 57.5\u201358.5 billion.",
+    "evidence_fragment": "o | Company Raises and Narrows Expected Full-Year 2022 Worldwide Sales Range To Be Between $57.5 Billion and $58.5 Billion,",
+    "prior_doc": "mrk_2022-04-28"
+  },
+  {
+    "id": "mrk_2022-10-27",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2022,
+    "low": 58500000000,
+    "high": 59000000000,
+    "reason": "Management outlook for FY2022: consolidated sales of USD 58.5\u201359.0 billion.",
+    "evidence_fragment": "o | Company Raises and Narrows Expected Full-Year 2022 Worldwide Sales To Be Between $58.5 Billion and $59.0 Billion, Reflecting",
+    "prior_doc": "mrk_2022-07-28"
+  },
+  {
+    "id": "mrk_2023-02-02",
+    "issuer": "MRK",
+    "status": "snapshot",
+    "year": 2023,
+    "low": 57200000000,
+    "high": 58700000000,
+    "reason": "Management outlook for FY2023: consolidated sales of USD 57.2\u201358.7 billion.",
+    "evidence_fragment": "o | Anticipates Full-Year 2023 Worldwide Sales To Be Between $57.2 Billion and $58.7 Billion; Outlook Includes Approximately $1.0 Billion"
+  },
+  {
+    "id": "mrk_2023-04-27",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2023,
+    "low": 57700000000,
+    "high": 58900000000,
+    "reason": "Management outlook for FY2023: consolidated sales of USD 57.7\u201358.9 billion.",
+    "evidence_fragment": "o | Raises and Narrows Expected Full-Year 2023 Worldwide Sales Range To Be Between $57.7 Billion and $58.9 Billion, Including",
+    "prior_doc": "mrk_2023-02-02"
+  },
+  {
+    "id": "mrk_2023-08-01",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2023,
+    "low": 58600000000,
+    "high": 59600000000,
+    "reason": "Management outlook for FY2023: consolidated sales of USD 58.6\u201359.6 billion.",
+    "evidence_fragment": "o | Raises and Narrows Expected Worldwide Sales Range To Be Between $58.6 Billion and $59.6 Billion, Including Negative Impact",
+    "prior_doc": "mrk_2023-04-27"
+  },
+  {
+    "id": "mrk_2023-10-26",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2023,
+    "low": 59700000000,
+    "high": 60200000000,
+    "reason": "Management outlook for FY2023: consolidated sales of USD 59.7\u201360.2 billion.",
+    "evidence_fragment": "o | Raises and Narrows Expected Worldwide Sales Range To Be Between $59.7 Billion and $60.2 Billion, Including Negative Impact",
+    "prior_doc": "mrk_2023-08-01"
+  },
+  {
+    "id": "mrk_2024-02-01",
+    "issuer": "MRK",
+    "status": "snapshot",
+    "year": 2024,
+    "low": 62700000000,
+    "high": 64200000000,
+    "reason": "Management outlook for FY2024: consolidated sales of USD 62.7\u201364.2 billion.",
+    "evidence_fragment": "o | Anticipates Worldwide Sales To Be Between $62.7 Billion and $64.2 Billion"
+  },
+  {
+    "id": "mrk_2024-04-25",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2024,
+    "low": 63100000000,
+    "high": 64300000000,
+    "reason": "Management outlook for FY2024: consolidated sales of USD 63.1\u201364.3 billion.",
+    "evidence_fragment": "o | Raises and Narrows Expected Worldwide Sales Range To Be Between $63.1 Billion and $64.3 Billion",
+    "prior_doc": "mrk_2024-02-01"
+  },
+  {
+    "id": "mrk_2024-07-30",
+    "issuer": "MRK",
+    "status": "up",
+    "year": 2024,
+    "low": 63400000000,
+    "high": 64400000000,
+    "reason": "Management outlook for FY2024: consolidated sales of USD 63.4\u201364.4 billion.",
+    "evidence_fragment": "o | Raises and Narrows Expected Worldwide Sales Range To Be Between $63.4 Billion and $64.4 Billion",
+    "prior_doc": "mrk_2024-04-25"
+  },
+  {
+    "id": "mrk_2024-10-31",
+    "issuer": "MRK",
+    "status": "down",
+    "year": 2024,
+    "low": 63600000000,
+    "high": 64100000000,
+    "reason": "Management outlook for FY2024: consolidated sales of USD 63.6\u201364.1 billion.",
+    "evidence_fragment": "o | Narrows Expected Worldwide Sales Range To Be Between $63.6 Billion and $64.1 Billion",
+    "prior_doc": "mrk_2024-07-30"
+  }
+]

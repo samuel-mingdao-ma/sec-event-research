@@ -1,0 +1,1739 @@
+{
+  "documents": 64,
+  "issuers": [
+    "ASGN",
+    "BOX",
+    "CRM",
+    "DDOG",
+    "DOCU",
+    "MDB",
+    "OKTA",
+    "ZM"
+  ],
+  "extractor_sha256": "f634ea7ca0351ecc1a16c704545130bcddd4939a93293b4efab1017f08c36bfc",
+  "gold_sha256": "d2f3d5992237282bee18bab1e9dc653156d54a4a2b1367e360651ec3fecdfde6",
+  "metrics": {
+    "exact_documents": {
+      "correct": 37,
+      "total": 64
+    },
+    "range_recall": {
+      "correct": 28,
+      "total": 55
+    },
+    "range_precision": {
+      "correct": 28,
+      "total": 28
+    },
+    "main_year": {
+      "correct": 27,
+      "total": 54
+    },
+    "main_low": {
+      "correct": 27,
+      "total": 54
+    },
+    "main_high": {
+      "correct": 27,
+      "total": 54
+    },
+    "baseline_observations": {
+      "correct": 9,
+      "total": 20
+    },
+    "skip_specificity": {
+      "correct": 10,
+      "total": 10
+    },
+    "two_document_old_and_new": {
+      "correct": 18,
+      "total": 34
+    },
+    "end_to_end_old_new_direction": {
+      "correct": 18,
+      "total": 34
+    },
+    "end_to_end_up": {
+      "correct": 15,
+      "total": 29
+    },
+    "direction_only": {
+      "correct": 18,
+      "total": 34
+    },
+    "end_to_end_down": {
+      "correct": 0,
+      "total": 2
+    },
+    "end_to_end_unchanged": {
+      "correct": 3,
+      "total": 3
+    }
+  },
+  "rows": [
+    {
+      "id": "ddog20231107",
+      "issuer": "DDOG",
+      "expected": {
+        "id": "ddog20231107",
+        "issuer": "DDOG",
+        "status": "snapshot",
+        "year": 2023,
+        "low": 2103000000,
+        "high": 2107000000,
+        "reason": "Full Year 2023 Outlook: ◦Revenue between $2.103 billion and $2.107 billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2023,
+          "low": 2103000000.0000002,
+          "high": 2107000000.0000002,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Full Year 2023 Outlook: | ◦Revenue between $2.103 billion and $2.107 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155023000053/ex-991x20230930x8k.htm"
+    },
+    {
+      "id": "zm20231120",
+      "issuer": "ZM",
+      "expected": {
+        "id": "zm20231120",
+        "issuer": "ZM",
+        "status": "snapshot",
+        "year": 2024,
+        "low": 4506000000,
+        "high": 4511000000,
+        "reason": "Full Fiscal Year 2024: Total revenue is expected to be between $4.506 billion and $4.511 billion"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552123000246/zm-20231120ex991.htm"
+    },
+    {
+      "id": "okta20231129",
+      "issuer": "OKTA",
+      "expected": {
+        "id": "okta20231129",
+        "issuer": "OKTA",
+        "status": "snapshot",
+        "year": 2024,
+        "low": 2243000000,
+        "high": 2245000000,
+        "reason": "For the full year fiscal 2024, the Company now expects: •Total revenue of $2.243 billion to $2.245 billion Separate preliminary FY2025 range: Preliminary outlook for fiscal 2025: •Total revenue of $2.460 billion to $2.470 billion",
+        "additional_ranges": [
+          {
+            "year": 2025,
+            "low": 2460000000,
+            "high": 2470000000
+          }
+        ]
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 2243000000.0,
+          "high": 2245000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year fiscal 2024, the Company now expects: | •Total revenue of $2.243 billion to $2.245 billion, representing a growth rate of 21% year-over-year;"
+        },
+        {
+          "year": 2025,
+          "low": 2460000000.0,
+          "high": 2470000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Preliminary outlook for fiscal 2025: | •Total revenue of $2.460 billion to $2.470 billion, representing a growth rate of 10% year-over-year;"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013423000065/okta-10312023_ex991.htm"
+    },
+    {
+      "id": "crm20231129",
+      "issuer": "CRM",
+      "expected": {
+        "id": "crm20231129",
+        "issuer": "CRM",
+        "status": "snapshot",
+        "year": 2024,
+        "low": 34750000000,
+        "high": 34800000000,
+        "reason": "Narrows Full Year FY24 Revenue Guidance to $34.75 Billion to $34.8 Billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 34750000000.0,
+          "high": 34800000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Narrows Full Year FY24 Revenue Guidance to $34.75 Billion to $34.8 Billion, up 11% Y/Y"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852423000046/crm-q3fy24xexhibit991.htm"
+    },
+    {
+      "id": "box20231205",
+      "issuer": "BOX",
+      "expected": {
+        "id": "box20231205",
+        "issuer": "BOX",
+        "status": "snapshot",
+        "year": 2024,
+        "low": 1037000000,
+        "high": 1039000000,
+        "reason": "Full Year FY24 Guidance • Revenue is expected to be in the range of $1.037 billion to $1.039 billion"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1372612/000095017023068148/box-ex99_1.htm"
+    },
+    {
+      "id": "mdb20231205",
+      "issuer": "MDB",
+      "expected": {
+        "id": "mdb20231205",
+        "issuer": "MDB",
+        "status": "snapshot",
+        "year": 2024,
+        "low": 1654000000,
+        "high": 1658000000,
+        "reason": "Fourth Quarter Fiscal 2024 Full Year Fiscal 2024 Revenue $429.0 million to $433.0 million $1.654 billion to $1.658 billion"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181623000239/mdb-103123xex991xrelease.htm"
+    },
+    {
+      "id": "docu20231207",
+      "issuer": "DOCU",
+      "expected": {
+        "id": "docu20231207",
+        "issuer": "DOCU",
+        "status": "snapshot",
+        "year": 2024,
+        "low": 2746000000,
+        "high": 2750000000,
+        "reason": "Table units: USD millions. Year ending January 31, 2024 (in millions, except percentages): Total revenue $2,746 to $2,750"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133323000101/q324ex-991er.htm"
+    },
+    {
+      "id": "asgn20240207",
+      "issuer": "ASGN",
+      "expected": {
+        "id": "asgn20240207",
+        "issuer": "ASGN",
+        "status": "skip",
+        "reason": "Only next-quarter estimates in forward revenue table. First Quarter 2024 Financial Estimates: Low High Revenues $ 1,032.0 $ 1,052.0"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/890564/000089056424000005/earningsrelease-q423.htm"
+    },
+    {
+      "id": "ddog20240213",
+      "issuer": "DDOG",
+      "expected": {
+        "id": "ddog20240213",
+        "issuer": "DDOG",
+        "status": "snapshot",
+        "year": 2024,
+        "low": 2555000000,
+        "high": 2575000000,
+        "reason": "Fiscal Year 2024 Outlook: ◦Revenue between $2.555 billion and $2.575 billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 2555000000.0,
+          "high": 2575000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Fiscal Year 2024 Outlook: | ◦Revenue between $2.555 billion and $2.575 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000004/ex-991x20231231x8k.htm"
+    },
+    {
+      "id": "zm20240226",
+      "issuer": "ZM",
+      "expected": {
+        "id": "zm20240226",
+        "issuer": "ZM",
+        "status": "skip",
+        "reason": "Annual reported-currency guidance is a point estimate, outside the closed-range target. Full Fiscal Year 2025: Total revenue is expected to be approximately $4.600 billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552124000025/zm-20240226ex991.htm"
+    },
+    {
+      "id": "okta20240228",
+      "issuer": "OKTA",
+      "expected": {
+        "id": "okta20240228",
+        "issuer": "OKTA",
+        "status": "up",
+        "year": 2025,
+        "low": 2495000000,
+        "high": 2505000000,
+        "reason": "For the full year fiscal 2025, the Company now expects: •Total revenue of $2.495 billion to $2.505 billion",
+        "prior_doc": "okta20231129"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        2460000000,
+        2470000000
+      ],
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 2495000000.0,
+          "high": 2505000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year fiscal 2025, the Company now expects: | •Total revenue of $2.495 billion to $2.505 billion, representing a growth rate of 10% to 11% year-over-year;"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013424000019/okta-01312024_ex991.htm"
+    },
+    {
+      "id": "crm20240228",
+      "issuer": "CRM",
+      "expected": {
+        "id": "crm20240228",
+        "issuer": "CRM",
+        "status": "initial",
+        "year": 2025,
+        "low": 37700000000,
+        "high": 38000000000,
+        "reason": "Initiates Full Year FY25 Revenue Guidance of $37.7 Billion to $38.0 Billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 37700000000.0,
+          "high": 38000000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Initiates Full Year FY25 Revenue Guidance of $37.7 Billion to $38.0 Billion, up 8% - 9% Y/Y"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000002/crm-q4fy24xexhibit991.htm"
+    },
+    {
+      "id": "box20240305",
+      "issuer": "BOX",
+      "expected": {
+        "id": "box20240305",
+        "issuer": "BOX",
+        "status": "snapshot",
+        "year": 2025,
+        "low": 1080000000,
+        "high": 1085000000,
+        "reason": "Full Year FY25 Guidance • Revenue is expected to be in the range of $1.08 billion to $1.085 billion"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1372612/000095017024025868/box-ex99_1.htm"
+    },
+    {
+      "id": "docu20240307",
+      "issuer": "DOCU",
+      "expected": {
+        "id": "docu20240307",
+        "issuer": "DOCU",
+        "status": "snapshot",
+        "year": 2025,
+        "low": 2915000000,
+        "high": 2927000000,
+        "reason": "Table units: USD millions. year ending January 31, 2025 (in millions, except percentages): Total revenue $2,915 to $2,927"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133324000027/q424ex-991er.htm"
+    },
+    {
+      "id": "mdb20240307",
+      "issuer": "MDB",
+      "expected": {
+        "id": "mdb20240307",
+        "issuer": "MDB",
+        "status": "snapshot",
+        "year": 2025,
+        "low": 1900000000,
+        "high": 1930000000,
+        "reason": "First Quarter Fiscal 2025 Full Year Fiscal 2025 Revenue $436.0 million to $440.0 million $1.90 billion to $1.93 billion"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181624000045/mdb-13124xex991xrelease.htm"
+    },
+    {
+      "id": "asgn20240424",
+      "issuer": "ASGN",
+      "expected": {
+        "id": "asgn20240424",
+        "issuer": "ASGN",
+        "status": "skip",
+        "reason": "Only next-quarter estimates in forward revenue table. Second Quarter 2024 Financial Estimates: Low High Revenues $ 1,034.5 $ 1,054.5"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/890564/000089056424000009/earningsrelease-q124.htm"
+    },
+    {
+      "id": "ddog20240507",
+      "issuer": "DDOG",
+      "expected": {
+        "id": "ddog20240507",
+        "issuer": "DDOG",
+        "status": "up",
+        "year": 2024,
+        "low": 2590000000,
+        "high": 2610000000,
+        "reason": "Full Year 2024 Outlook: ◦Revenue between $2.59 billion and $2.61 billion",
+        "prior_doc": "ddog20240213"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        2555000000,
+        2575000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 2590000000.0,
+          "high": 2610000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Full Year 2024 Outlook: | ◦Revenue between $2.59 billion and $2.61 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000048/ex-991x20240331x8k.htm"
+    },
+    {
+      "id": "zm20240520",
+      "issuer": "ZM",
+      "expected": {
+        "id": "zm20240520",
+        "issuer": "ZM",
+        "status": "snapshot",
+        "year": 2025,
+        "low": 4610000000,
+        "high": 4620000000,
+        "reason": "Full Fiscal Year 2025: Total revenue is expected to be between $4.610 billion and $4.620 billion"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552124000091/zm-20240430ex991.htm"
+    },
+    {
+      "id": "box20240528",
+      "issuer": "BOX",
+      "expected": {
+        "id": "box20240528",
+        "issuer": "BOX",
+        "status": "down",
+        "year": 2025,
+        "low": 1075000000,
+        "high": 1080000000,
+        "reason": "Full Year FY25 Guidance • Revenue is expected to be in the range of $1.075 billion to $1.08 billion",
+        "prior_doc": "box20240305"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1372612/000095017024065181/box-ex99_1.htm"
+    },
+    {
+      "id": "okta20240529",
+      "issuer": "OKTA",
+      "expected": {
+        "id": "okta20240529",
+        "issuer": "OKTA",
+        "status": "up",
+        "year": 2025,
+        "low": 2530000000,
+        "high": 2540000000,
+        "reason": "For the full year fiscal 2025, the Company now expects: •Total revenue of $2.530 billion to $2.540 billion",
+        "prior_doc": "okta20240228"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        2495000000,
+        2505000000
+      ],
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 2530000000.0,
+          "high": 2540000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year fiscal 2025, the Company now expects: | •Total revenue of $2.530 billion to $2.540 billion, representing a growth rate of 12% year-over-year;"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013424000085/okta-4302024_ex991.htm"
+    },
+    {
+      "id": "crm20240529",
+      "issuer": "CRM",
+      "expected": {
+        "id": "crm20240529",
+        "issuer": "CRM",
+        "status": "unchanged",
+        "year": 2025,
+        "low": 37700000000,
+        "high": 38000000000,
+        "reason": "Maintains Full Year FY25 Revenue Guidance of $37.7 Billion to $38.0 Billion",
+        "prior_doc": "crm20240228"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        37700000000,
+        38000000000
+      ],
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 37700000000.0,
+          "high": 38000000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Maintains Full Year FY25 Revenue Guidance of $37.7 Billion to $38.0 Billion, up 8% - 9% Y/Y and Lowers Full Year FY25 Subscription & Support Revenue Growth Guidance to Slightly Below 10% Y/Y & Approximately 10% in CC"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000007/crm-q1fy25xexhibit991.htm"
+    },
+    {
+      "id": "mdb20240530",
+      "issuer": "MDB",
+      "expected": {
+        "id": "mdb20240530",
+        "issuer": "MDB",
+        "status": "down",
+        "year": 2025,
+        "low": 1880000000,
+        "high": 1900000000,
+        "reason": "Second Quarter Fiscal 2025 Full Year Fiscal 2025 Revenue $460.0 million to $464.0 million $1.88 billion to $1.90 billion",
+        "prior_doc": "mdb20240307"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181624000108/mdb-43024xex991xrelease.htm"
+    },
+    {
+      "id": "docu20240606",
+      "issuer": "DOCU",
+      "expected": {
+        "id": "docu20240606",
+        "issuer": "DOCU",
+        "status": "up",
+        "year": 2025,
+        "low": 2920000000,
+        "high": 2932000000,
+        "reason": "Table units: USD millions. Year ending January 31, 2025 (in millions, except percentages): Total revenue $2,920 to $2,932",
+        "prior_doc": "docu20240307"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133324000083/q125ex-991er.htm"
+    },
+    {
+      "id": "asgn20240724",
+      "issuer": "ASGN",
+      "expected": {
+        "id": "asgn20240724",
+        "issuer": "ASGN",
+        "status": "skip",
+        "reason": "Only next-quarter estimates in forward revenue table. Third Quarter 2024 Financial Estimates: Low High Revenues $ 1,024.0 $ 1,044.0"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/890564/000089056424000017/earningsrelease-q224.htm"
+    },
+    {
+      "id": "ddog20240808",
+      "issuer": "DDOG",
+      "expected": {
+        "id": "ddog20240808",
+        "issuer": "DDOG",
+        "status": "up",
+        "year": 2024,
+        "low": 2620000000,
+        "high": 2630000000,
+        "reason": "Full Year 2024 Outlook: ◦Revenue between $2.62 billion and $2.63 billion",
+        "prior_doc": "ddog20240507"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        2590000000,
+        2610000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 2620000000.0,
+          "high": 2630000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Full Year 2024 Outlook: | ◦Revenue between $2.62 billion and $2.63 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000109/ex-991x20240630x8k.htm"
+    },
+    {
+      "id": "zm20240821",
+      "issuer": "ZM",
+      "expected": {
+        "id": "zm20240821",
+        "issuer": "ZM",
+        "status": "up",
+        "year": 2025,
+        "low": 4630000000,
+        "high": 4640000000,
+        "reason": "Full Fiscal Year 2025: Total revenue is expected to be between $4.630 billion and $4.640 billion",
+        "prior_doc": "zm20240520"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552124000178/zm-20240731ex991.htm"
+    },
+    {
+      "id": "box20240827",
+      "issuer": "BOX",
+      "expected": {
+        "id": "box20240827",
+        "issuer": "BOX",
+        "status": "up",
+        "year": 2025,
+        "low": 1086000000,
+        "high": 1090000000,
+        "reason": "Full Year FY25 Guidance • Revenue is expected to be in the range of $1.086 billion to $1.09 billion",
+        "prior_doc": "box20240528"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1372612/000095017024100997/box-ex99_1.htm"
+    },
+    {
+      "id": "okta20240828",
+      "issuer": "OKTA",
+      "expected": {
+        "id": "okta20240828",
+        "issuer": "OKTA",
+        "status": "up",
+        "year": 2025,
+        "low": 2555000000,
+        "high": 2565000000,
+        "reason": "For the full year fiscal 2025, the Company now expects: •Total revenue of $2.555 billion to $2.565 billion",
+        "prior_doc": "okta20240529"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        2530000000,
+        2540000000
+      ],
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 2555000000.0,
+          "high": 2565000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year fiscal 2025, the Company now expects: | •Total revenue of $2.555 billion to $2.565 billion, representing a growth rate of 13% year-over-year;"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013424000134/okta-7312024_ex991.htm"
+    },
+    {
+      "id": "crm20240828",
+      "issuer": "CRM",
+      "expected": {
+        "id": "crm20240828",
+        "issuer": "CRM",
+        "status": "unchanged",
+        "year": 2025,
+        "low": 37700000000,
+        "high": 38000000000,
+        "reason": "Maintains Full Year FY25 Revenue Guidance of $37.7 Billion to $38.0 Billion",
+        "prior_doc": "crm20240529"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        37700000000,
+        38000000000
+      ],
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 37700000000.0,
+          "high": 38000000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Maintains Full Year FY25 Revenue Guidance of $37.7 Billion to $38.0 Billion, up 8% - 9% Y/Y and Maintains Full Year FY25 Subscription & Support Revenue Growth Guidance of Slightly Below 10% Y/Y & Approximately 10% in CC"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000020/crm-q2fy25xexhibit991.htm"
+    },
+    {
+      "id": "mdb20240829",
+      "issuer": "MDB",
+      "expected": {
+        "id": "mdb20240829",
+        "issuer": "MDB",
+        "status": "up",
+        "year": 2025,
+        "low": 1920000000,
+        "high": 1930000000,
+        "reason": "Third Quarter Fiscal 2025 Full Year Fiscal 2025 Revenue $493.0 million to $497.0 million $1.92 billion to $1.93 billion",
+        "prior_doc": "mdb20240530"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181624000185/mdb-73124xex991xrelease.htm"
+    },
+    {
+      "id": "docu20240905",
+      "issuer": "DOCU",
+      "expected": {
+        "id": "docu20240905",
+        "issuer": "DOCU",
+        "status": "up",
+        "year": 2025,
+        "low": 2940000000,
+        "high": 2952000000,
+        "reason": "Table units: USD millions. Year ending January 31, 2025 (in millions, except percentages): Total revenue $2,940 to $2,952",
+        "prior_doc": "docu20240606"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133324000118/q225ex-991er.htm"
+    },
+    {
+      "id": "asgn20241023",
+      "issuer": "ASGN",
+      "expected": {
+        "id": "asgn20241023",
+        "issuer": "ASGN",
+        "status": "skip",
+        "reason": "Only next-quarter estimates in forward revenue table. Fourth Quarter 2024 Financial Estimates: Low High Revenues $ 990.0 $ 1,010.0"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/890564/000089056424000021/earningsrelease-q324.htm"
+    },
+    {
+      "id": "ddog20241107",
+      "issuer": "DDOG",
+      "expected": {
+        "id": "ddog20241107",
+        "issuer": "DDOG",
+        "status": "up",
+        "year": 2024,
+        "low": 2656000000,
+        "high": 2660000000,
+        "reason": "Full Year 2024 Outlook: ◦Revenue between $2.656 billion and $2.660 billion",
+        "prior_doc": "ddog20240808"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        2620000000,
+        2630000000
+      ],
+      "predictions": [
+        {
+          "year": 2024,
+          "low": 2656000000.0,
+          "high": 2660000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Full Year 2024 Outlook: | ◦Revenue between $2.656 billion and $2.660 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000171/ex-991x20240930x8k.htm"
+    },
+    {
+      "id": "zm20241125",
+      "issuer": "ZM",
+      "expected": {
+        "id": "zm20241125",
+        "issuer": "ZM",
+        "status": "up",
+        "year": 2025,
+        "low": 4656000000,
+        "high": 4661000000,
+        "reason": "Full Fiscal Year 2025: Total revenue is expected to be between $4.656 billion and $4.661 billion",
+        "prior_doc": "zm20240821"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552124000257/zm-20241031ex991.htm"
+    },
+    {
+      "id": "okta20241203",
+      "issuer": "OKTA",
+      "expected": {
+        "id": "okta20241203",
+        "issuer": "OKTA",
+        "status": "up",
+        "year": 2025,
+        "low": 2595000000,
+        "high": 2597000000,
+        "reason": "For the full year fiscal 2025, the Company now expects: •Total revenue of $2.595 billion to $2.597 billion",
+        "prior_doc": "okta20240828"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        2555000000,
+        2565000000
+      ],
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 2595000000.0,
+          "high": 2597000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year fiscal 2025, the Company now expects: | •Total revenue of $2.595 billion to $2.597 billion, representing a growth rate of 15% year-over-year;"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013424000165/okta-10312024_ex991.htm"
+    },
+    {
+      "id": "crm20241203",
+      "issuer": "CRM",
+      "expected": {
+        "id": "crm20241203",
+        "issuer": "CRM",
+        "status": "up",
+        "year": 2025,
+        "low": 37800000000,
+        "high": 38000000000,
+        "reason": "Raises Low End of Full Year FY25 Revenue Guidance to $37.8 Billion to $38.0 Billion",
+        "prior_doc": "crm20240828"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        37700000000,
+        38000000000
+      ],
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 37800000000.0,
+          "high": 38000000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Raises Low End of Full Year FY25 Revenue Guidance to $37.8 Billion to $38.0 Billion, up 8% - 9% Y/Y and Maintains Full Year FY25 Subscription & Support Revenue Growth Guidance of Slightly Below 10% Y/Y & Approximately 10% in CC"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000033/crm-q3fy25xexhibit991.htm"
+    },
+    {
+      "id": "box20241203",
+      "issuer": "BOX",
+      "expected": {
+        "id": "box20241203",
+        "issuer": "BOX",
+        "status": "skip",
+        "reason": "Annual reported-currency guidance is a point estimate, outside the closed-range target. Full Year FY25 Guidance • Revenue is expected to be approximately $1.090 billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1372612/000095017024132766/box-ex99_1.htm"
+    },
+    {
+      "id": "docu20241205",
+      "issuer": "DOCU",
+      "expected": {
+        "id": "docu20241205",
+        "issuer": "DOCU",
+        "status": "up",
+        "year": 2025,
+        "low": 2959000000,
+        "high": 2963000000,
+        "reason": "Table units: USD millions. Year ending January 31, 2025 (in millions, except percentages): Total revenue $2,959 to $2,963",
+        "prior_doc": "docu20240905"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133324000148/q325ex-991er.htm"
+    },
+    {
+      "id": "mdb20241209",
+      "issuer": "MDB",
+      "expected": {
+        "id": "mdb20241209",
+        "issuer": "MDB",
+        "status": "up",
+        "year": 2025,
+        "low": 1973000000,
+        "high": 1977000000,
+        "reason": "Fourth Quarter Fiscal 2025 Full Year Fiscal 2025 Revenue $515.0 million to $519.0 million $1.973 billion to $1.977 billion",
+        "prior_doc": "mdb20240829"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181624000257/mdb-103124xex991xrelease.htm"
+    },
+    {
+      "id": "asgn20250205",
+      "issuer": "ASGN",
+      "expected": {
+        "id": "asgn20250205",
+        "issuer": "ASGN",
+        "status": "skip",
+        "reason": "Only next-quarter estimates in forward revenue table. First Quarter 2025 Financial Estimates: Low High Revenues $ 950.0 $ 970.0"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/890564/000089056425000006/earningsrelease-q424.htm"
+    },
+    {
+      "id": "ddog20250213",
+      "issuer": "DDOG",
+      "expected": {
+        "id": "ddog20250213",
+        "issuer": "DDOG",
+        "status": "snapshot",
+        "year": 2025,
+        "low": 3175000000,
+        "high": 3195000000,
+        "reason": "Fiscal Year 2025 Outlook: ◦Revenue between $3.175 billion and $3.195 billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 3175000000.0,
+          "high": 3195000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Fiscal Year 2025 Outlook: | ◦Revenue between $3.175 billion and $3.195 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000017/ex-991x20241231x8k.htm"
+    },
+    {
+      "id": "zm20250224",
+      "issuer": "ZM",
+      "expected": {
+        "id": "zm20250224",
+        "issuer": "ZM",
+        "status": "snapshot",
+        "year": 2026,
+        "low": 4785000000,
+        "high": 4795000000,
+        "reason": "Full Fiscal Year 2026: Total revenue is expected to be between $4.785 billion and $4.795 billion"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552125000027/zm-20250224ex991.htm"
+    },
+    {
+      "id": "crm20250226",
+      "issuer": "CRM",
+      "expected": {
+        "id": "crm20250226",
+        "issuer": "CRM",
+        "status": "initial",
+        "year": 2026,
+        "low": 40500000000,
+        "high": 40900000000,
+        "reason": "Full Year FY26 Guidance •Initiates revenue guidance of $40.5 billion to $40.9 billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2026,
+          "low": 40500000000.0,
+          "high": 40900000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Q1 FY26 Guidance | | Full Year FY26 Guidance | Total revenue | $9.71 - $9.76 billion | | $40.5 - $40.9 billion"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000002/crm-q4fy25xexhibit991.htm"
+    },
+    {
+      "id": "okta20250303",
+      "issuer": "OKTA",
+      "expected": {
+        "id": "okta20250303",
+        "issuer": "OKTA",
+        "status": "snapshot",
+        "year": 2026,
+        "low": 2850000000,
+        "high": 2860000000,
+        "reason": "For the full year fiscal 2026, the Company now expects: •Total revenue of $2.850 billion to $2.860 billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2026,
+          "low": 2850000000.0,
+          "high": 2860000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year fiscal 2026, the Company now expects: | •Total revenue of $2.850 billion to $2.860 billion, representing a growth rate of 9% to 10% year-over-year;"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013425000043/okta-1312025_ex991.htm"
+    },
+    {
+      "id": "box20250304",
+      "issuer": "BOX",
+      "expected": {
+        "id": "box20250304",
+        "issuer": "BOX",
+        "status": "snapshot",
+        "year": 2026,
+        "low": 1155000000,
+        "high": 1160000000,
+        "reason": "Full Year FY26 Guidance Full year FY26 guidance below assumes a neutral impact from foreign exchange rates, assuming present foreign currency exchange rates. • Revenue is expected to be in the range of $1.155 billion to $1.160 billion"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "observation",
+      "estimated_prior": null,
+      "predictions": [
+        {
+          "year": 2026,
+          "low": 1155000000.0,
+          "high": 1160000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Full year FY26 guidance below assumes a neutral impact from foreign exchange rates, assuming present foreign currency exchange rates. • | Revenue is expected to be in the range of $1.155 billion to $1.160 billion, up 6% year-over-year."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1372612/000095017025031977/box-ex99_1.htm"
+    },
+    {
+      "id": "mdb20250305",
+      "issuer": "MDB",
+      "expected": {
+        "id": "mdb20250305",
+        "issuer": "MDB",
+        "status": "snapshot",
+        "year": 2026,
+        "low": 2240000000,
+        "high": 2280000000,
+        "reason": "First Quarter Fiscal 2026 Full Year Fiscal 2026 Revenue $524.0 million to $529.0 million $2.240 billion to $2.280 billion"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181625000046/mdb-13125xex991xrelease.htm"
+    },
+    {
+      "id": "docu20250313",
+      "issuer": "DOCU",
+      "expected": {
+        "id": "docu20250313",
+        "issuer": "DOCU",
+        "status": "snapshot",
+        "year": 2026,
+        "low": 3129000000,
+        "high": 3141000000,
+        "reason": "Table units: USD millions. year ending January 31, 2026 (in millions, except percentages): Total revenue [1] $3,129 to $3,141"
+      },
+      "checks": {
+        "current": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133325000016/q425ex-991er.htm"
+    },
+    {
+      "id": "asgn20250423",
+      "issuer": "ASGN",
+      "expected": {
+        "id": "asgn20250423",
+        "issuer": "ASGN",
+        "status": "skip",
+        "reason": "Only next-quarter estimates in forward revenue table. Second Quarter 2025 Financial Estimates: Low High Revenues $ 985.0 $ 1,015.0"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/890564/000089056425000019/earningsrelease-q125.htm"
+    },
+    {
+      "id": "ddog20250506",
+      "issuer": "DDOG",
+      "expected": {
+        "id": "ddog20250506",
+        "issuer": "DDOG",
+        "status": "up",
+        "year": 2025,
+        "low": 3215000000,
+        "high": 3235000000,
+        "reason": "Full Year 2025 Outlook: ◦Revenue between $3.215 billion and $3.235 billion",
+        "prior_doc": "ddog20250213"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        3175000000,
+        3195000000
+      ],
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 3215000000.0,
+          "high": 3235000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Full Year 2025 Outlook: | ◦Revenue between $3.215 billion and $3.235 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000118/ex-991x20250331x8k.htm"
+    },
+    {
+      "id": "zm20250521",
+      "issuer": "ZM",
+      "expected": {
+        "id": "zm20250521",
+        "issuer": "ZM",
+        "status": "up",
+        "year": 2026,
+        "low": 4800000000,
+        "high": 4810000000,
+        "reason": "Full Fiscal Year 2026: Total revenue is expected to be between $4.800 billion and $4.810 billion",
+        "prior_doc": "zm20250224"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552125000087/zm-20250430ex991.htm"
+    },
+    {
+      "id": "box20250527",
+      "issuer": "BOX",
+      "expected": {
+        "id": "box20250527",
+        "issuer": "BOX",
+        "status": "up",
+        "year": 2026,
+        "low": 1165000000,
+        "high": 1170000000,
+        "reason": "Full Year FY26 Guidance Full year FY26 guidance below assumes a neutral impact from foreign exchange rates, assuming present foreign currency exchange rates. • Revenue is expected to be in the range of $1.165 billion to $1.170 billion",
+        "prior_doc": "box20250304"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        1155000000,
+        1160000000
+      ],
+      "predictions": [
+        {
+          "year": 2026,
+          "low": 1165000000.0,
+          "high": 1170000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Full year FY26 guidance below assumes a neutral impact from foreign exchange rates, assuming present foreign currency exchange rates. • | Revenue is expected to be in the range of $1.165 billion to $1.170 billion, up 7% year-over-year."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1372612/000095017025077683/box-ex99_1.htm"
+    },
+    {
+      "id": "okta20250527",
+      "issuer": "OKTA",
+      "expected": {
+        "id": "okta20250527",
+        "issuer": "OKTA",
+        "status": "unchanged",
+        "year": 2026,
+        "low": 2850000000,
+        "high": 2860000000,
+        "reason": "For the full year fiscal 2026, the Company expects: •Total revenue of $2.850 billion to $2.860 billion",
+        "prior_doc": "okta20250303"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "unchanged",
+      "estimated_prior": [
+        2850000000,
+        2860000000
+      ],
+      "predictions": [
+        {
+          "year": 2026,
+          "low": 2850000000.0,
+          "high": 2860000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year fiscal 2026, the Company expects: | •Total revenue of $2.850 billion to $2.860 billion, representing a growth rate of 9% to 10% year-over-year;"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013425000091/okta-4302025_ex991.htm"
+    },
+    {
+      "id": "crm20250528",
+      "issuer": "CRM",
+      "expected": {
+        "id": "crm20250528",
+        "issuer": "CRM",
+        "status": "up",
+        "year": 2026,
+        "low": 41000000000,
+        "high": 41300000000,
+        "reason": "Raises full year FY26 revenue guidance to $41.0 billion to $41.3 billion",
+        "prior_doc": "crm20250226"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        40500000000,
+        40900000000
+      ],
+      "predictions": [
+        {
+          "year": 2026,
+          "low": 41000000000.0,
+          "high": 41300000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Raises full year FY26 revenue guidance to $41.0 billion to $41.3 billion, up 8% - 9% Y/Y and 8% in CC"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000027/crm-q1fy26xexhibit991.htm"
+    },
+    {
+      "id": "mdb20250604",
+      "issuer": "MDB",
+      "expected": {
+        "id": "mdb20250604",
+        "issuer": "MDB",
+        "status": "up",
+        "year": 2026,
+        "low": 2250000000,
+        "high": 2290000000,
+        "reason": "Second Quarter Fiscal 2026 Full Year Fiscal 2026 Revenue $548.0 million to $553.0 million $2.250 billion to $2.290 billion",
+        "prior_doc": "mdb20250305"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181625000116/mdb-43025xex991xrelease.htm"
+    },
+    {
+      "id": "docu20250605",
+      "issuer": "DOCU",
+      "expected": {
+        "id": "docu20250605",
+        "issuer": "DOCU",
+        "status": "up",
+        "year": 2026,
+        "low": 3151000000,
+        "high": 3163000000,
+        "reason": "Table units: USD millions. Year ending January 31, 2026 (in millions, except percentages): Total revenue [1] $3,151 to $3,163",
+        "prior_doc": "docu20250313"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133325000073/q126ex-991er.htm"
+    },
+    {
+      "id": "asgn20250723",
+      "issuer": "ASGN",
+      "expected": {
+        "id": "asgn20250723",
+        "issuer": "ASGN",
+        "status": "skip",
+        "reason": "Only next-quarter estimates in forward revenue table. Third Quarter 2025 Financial Estimates: Low High Revenues $ 992.0 $ 1,012.0"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/890564/000089056425000036/earningsrelease-q225.htm"
+    },
+    {
+      "id": "ddog20250807",
+      "issuer": "DDOG",
+      "expected": {
+        "id": "ddog20250807",
+        "issuer": "DDOG",
+        "status": "up",
+        "year": 2025,
+        "low": 3312000000,
+        "high": 3322000000,
+        "reason": "Full Year 2025 Outlook: ◦Revenue between $3.312 billion and $3.322 billion",
+        "prior_doc": "ddog20250506"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        3215000000,
+        3235000000
+      ],
+      "predictions": [
+        {
+          "year": 2025,
+          "low": 3312000000.0,
+          "high": 3322000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Full Year 2025 Outlook: | ◦Revenue between $3.312 billion and $3.322 billion."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000216/ex-991x20250630x8k.htm"
+    },
+    {
+      "id": "zm20250821",
+      "issuer": "ZM",
+      "expected": {
+        "id": "zm20250821",
+        "issuer": "ZM",
+        "status": "up",
+        "year": 2026,
+        "low": 4825000000,
+        "high": 4835000000,
+        "reason": "Full Fiscal Year 2026: Total revenue is expected to be between $4.825 billion and $4.835 billion",
+        "prior_doc": "zm20250521"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552125000138/zm-20250731ex991.htm"
+    },
+    {
+      "id": "okta20250826",
+      "issuer": "OKTA",
+      "expected": {
+        "id": "okta20250826",
+        "issuer": "OKTA",
+        "status": "up",
+        "year": 2026,
+        "low": 2875000000,
+        "high": 2885000000,
+        "reason": "For the full year fiscal 2026, the Company now expects: •Total revenue of $2.875 billion to $2.885 billion",
+        "prior_doc": "okta20250527"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        2850000000,
+        2860000000
+      ],
+      "predictions": [
+        {
+          "year": 2026,
+          "low": 2875000000.0,
+          "high": 2885000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "For the full year fiscal 2026, the Company now expects: | •Total revenue of $2.875 billion to $2.885 billion, representing a growth rate of 10% to 11% year-over-year;"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013425000156/okta-7312025_ex991.htm"
+    },
+    {
+      "id": "box20250826",
+      "issuer": "BOX",
+      "expected": {
+        "id": "box20250826",
+        "issuer": "BOX",
+        "status": "up",
+        "year": 2026,
+        "low": 1170000000,
+        "high": 1175000000,
+        "reason": "Full Year FY26 Guidance Full year FY26 guidance below assumes a neutral impact from foreign exchange rates, assuming present foreign currency exchange rates. • Revenue is expected to be in the range of $1.170 billion to $1.175 billion",
+        "prior_doc": "box20250527"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        1165000000,
+        1170000000
+      ],
+      "predictions": [
+        {
+          "year": 2026,
+          "low": 1170000000.0,
+          "high": 1175000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "Full year FY26 guidance below assumes a neutral impact from foreign exchange rates, assuming present foreign currency exchange rates. • | Revenue is expected to be in the range of $1.170 billion to $1.175 billion, up 8% year-over-year."
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1372612/000095017025111447/box-ex99_1.htm"
+    },
+    {
+      "id": "mdb20250826",
+      "issuer": "MDB",
+      "expected": {
+        "id": "mdb20250826",
+        "issuer": "MDB",
+        "status": "up",
+        "year": 2026,
+        "low": 2340000000,
+        "high": 2360000000,
+        "reason": "Third Quarter Fiscal 2026 Full Year Fiscal 2026 Revenue $587.0 million to $592.0 million $2.34 billion to $2.36 billion",
+        "prior_doc": "mdb20250604"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1441816/000144181625000176/mdb-73125xex991xrelease.htm"
+    },
+    {
+      "id": "crm20250903",
+      "issuer": "CRM",
+      "expected": {
+        "id": "crm20250903",
+        "issuer": "CRM",
+        "status": "up",
+        "year": 2026,
+        "low": 41100000000,
+        "high": 41300000000,
+        "reason": "Raises low end of full year FY26 revenue guidance to $41.1 billion to $41.3 billion",
+        "prior_doc": "crm20250528"
+      },
+      "checks": {
+        "current": true,
+        "paired": true,
+        "change": true
+      },
+      "observed_status": "up",
+      "estimated_prior": [
+        41000000000,
+        41300000000
+      ],
+      "predictions": [
+        {
+          "year": 2026,
+          "low": 41100000000.0,
+          "high": 41300000000.0,
+          "prior_low": null,
+          "prior_high": null,
+          "evidence": "•Raises low end of full year FY26 revenue guidance to $41.1 billion to $41.3 billion, up 8.5% - 9% Y/Y and 8% in CC"
+        }
+      ],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000083/crm-q2fy26xexhibit991.htm"
+    },
+    {
+      "id": "docu20250904",
+      "issuer": "DOCU",
+      "expected": {
+        "id": "docu20250904",
+        "issuer": "DOCU",
+        "status": "up",
+        "year": 2026,
+        "low": 3189000000,
+        "high": 3201000000,
+        "reason": "Table units: USD millions. Year Ended January 31, 2026 YoY Midpoint Change Total revenue [1] $3,189 to $3,201",
+        "prior_doc": "docu20250605"
+      },
+      "checks": {
+        "current": false,
+        "paired": false,
+        "change": false
+      },
+      "observed_status": "miss",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133325000129/q226ex-991er.htm"
+    },
+    {
+      "id": "asgn20251022",
+      "issuer": "ASGN",
+      "expected": {
+        "id": "asgn20251022",
+        "issuer": "ASGN",
+        "status": "skip",
+        "reason": "Only next-quarter estimates in forward revenue table. Fourth Quarter 2025 Financial Estimates: Low High Revenues $ 960.0 $ 980.0"
+      },
+      "checks": {
+        "current": true
+      },
+      "observed_status": "skip",
+      "estimated_prior": null,
+      "predictions": [],
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/890564/000089056425000058/earningsrelease-q325.htm"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.sqlite*
+*.db
+*.log
+.env
+.env.*
+.venv/
+validation/**/raw/
+validation/raw/

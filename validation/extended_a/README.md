@@ -1,0 +1,9 @@
+# Consecutive software and IT-service earnings exhibits
+
+This challenge set contains 64 distinct SEC accessions from eight US issuers. We selected filings accepted between November 1, 2023 and October 31, 2025 with Item 2.02 and an HTML earnings exhibit. Each issuer contributed eight quarterly releases. Okta had two additional Item 2.02 filings without an HTML earnings exhibit and those filings are outside this sample. Original exhibit bytes, accession, SEC index URL, acceptance time, retrieval time and SHA-256 are recorded in sources.json.
+
+The annual USD range endpoints in gold.json were transcribed from the original filings before running the project extractor on this set. Each label includes source evidence. Values use absolute reported US dollars. Quarter ranges, subscription-only revenue, constant-currency alternatives and point estimates do not satisfy the range target. ASGN supplies quarter-only controls. In its November 2023 release Okta disclosed overlapping outlooks for two fiscal years; the preliminary second-year range is recorded under additional_ranges. The March 2025 Okta and MongoDB releases, for example, start a newly observed period in this collection and are labeled snapshots unless an explicit initiation is quoted.
+
+Comparison directions refer to the midpoint of the successive labeled same-fiscal-year ranges linked in prior_doc. They test comparison of public documents and do not establish exhaustive coverage of all channels between earnings releases. Cases without a known comparable earlier range are snapshots, including Zoom's May 2024 range after a prior point estimate. The two Salesforce releases explicitly announcing initiation carry the initial label.
+
+This deliberately issuer-clustered sample tests repeated filing layouts, fiscal rollover and confusing adjacent metrics. Its success rate measures performance on these eight issuers and does not estimate accuracy across the stock market.

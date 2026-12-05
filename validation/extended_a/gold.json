@@ -1,0 +1,589 @@
+[
+  {
+    "id": "okta20231129",
+    "issuer": "OKTA",
+    "status": "snapshot",
+    "year": 2024,
+    "low": 2243000000,
+    "high": 2245000000,
+    "reason": "For the full year fiscal 2024, the Company now expects: •Total revenue of $2.243 billion to $2.245 billion Separate preliminary FY2025 range: Preliminary outlook for fiscal 2025: •Total revenue of $2.460 billion to $2.470 billion",
+    "additional_ranges": [
+      {
+        "year": 2025,
+        "low": 2460000000,
+        "high": 2470000000
+      }
+    ]
+  },
+  {
+    "id": "okta20240228",
+    "issuer": "OKTA",
+    "status": "up",
+    "year": 2025,
+    "low": 2495000000,
+    "high": 2505000000,
+    "reason": "For the full year fiscal 2025, the Company now expects: •Total revenue of $2.495 billion to $2.505 billion",
+    "prior_doc": "okta20231129"
+  },
+  {
+    "id": "okta20240529",
+    "issuer": "OKTA",
+    "status": "up",
+    "year": 2025,
+    "low": 2530000000,
+    "high": 2540000000,
+    "reason": "For the full year fiscal 2025, the Company now expects: •Total revenue of $2.530 billion to $2.540 billion",
+    "prior_doc": "okta20240228"
+  },
+  {
+    "id": "okta20240828",
+    "issuer": "OKTA",
+    "status": "up",
+    "year": 2025,
+    "low": 2555000000,
+    "high": 2565000000,
+    "reason": "For the full year fiscal 2025, the Company now expects: •Total revenue of $2.555 billion to $2.565 billion",
+    "prior_doc": "okta20240529"
+  },
+  {
+    "id": "okta20241203",
+    "issuer": "OKTA",
+    "status": "up",
+    "year": 2025,
+    "low": 2595000000,
+    "high": 2597000000,
+    "reason": "For the full year fiscal 2025, the Company now expects: •Total revenue of $2.595 billion to $2.597 billion",
+    "prior_doc": "okta20240828"
+  },
+  {
+    "id": "okta20250303",
+    "issuer": "OKTA",
+    "status": "snapshot",
+    "year": 2026,
+    "low": 2850000000,
+    "high": 2860000000,
+    "reason": "For the full year fiscal 2026, the Company now expects: •Total revenue of $2.850 billion to $2.860 billion"
+  },
+  {
+    "id": "okta20250527",
+    "issuer": "OKTA",
+    "status": "unchanged",
+    "year": 2026,
+    "low": 2850000000,
+    "high": 2860000000,
+    "reason": "For the full year fiscal 2026, the Company expects: •Total revenue of $2.850 billion to $2.860 billion",
+    "prior_doc": "okta20250303"
+  },
+  {
+    "id": "okta20250826",
+    "issuer": "OKTA",
+    "status": "up",
+    "year": 2026,
+    "low": 2875000000,
+    "high": 2885000000,
+    "reason": "For the full year fiscal 2026, the Company now expects: •Total revenue of $2.875 billion to $2.885 billion",
+    "prior_doc": "okta20250527"
+  },
+  {
+    "id": "box20231205",
+    "issuer": "BOX",
+    "status": "snapshot",
+    "year": 2024,
+    "low": 1037000000,
+    "high": 1039000000,
+    "reason": "Full Year FY24 Guidance • Revenue is expected to be in the range of $1.037 billion to $1.039 billion"
+  },
+  {
+    "id": "box20240305",
+    "issuer": "BOX",
+    "status": "snapshot",
+    "year": 2025,
+    "low": 1080000000,
+    "high": 1085000000,
+    "reason": "Full Year FY25 Guidance • Revenue is expected to be in the range of $1.08 billion to $1.085 billion"
+  },
+  {
+    "id": "box20240528",
+    "issuer": "BOX",
+    "status": "down",
+    "year": 2025,
+    "low": 1075000000,
+    "high": 1080000000,
+    "reason": "Full Year FY25 Guidance • Revenue is expected to be in the range of $1.075 billion to $1.08 billion",
+    "prior_doc": "box20240305"
+  },
+  {
+    "id": "box20240827",
+    "issuer": "BOX",
+    "status": "up",
+    "year": 2025,
+    "low": 1086000000,
+    "high": 1090000000,
+    "reason": "Full Year FY25 Guidance • Revenue is expected to be in the range of $1.086 billion to $1.09 billion",
+    "prior_doc": "box20240528"
+  },
+  {
+    "id": "box20241203",
+    "issuer": "BOX",
+    "status": "skip",
+    "reason": "Annual reported-currency guidance is a point estimate, outside the closed-range target. Full Year FY25 Guidance • Revenue is expected to be approximately $1.090 billion"
+  },
+  {
+    "id": "box20250304",
+    "issuer": "BOX",
+    "status": "snapshot",
+    "year": 2026,
+    "low": 1155000000,
+    "high": 1160000000,
+    "reason": "Full Year FY26 Guidance Full year FY26 guidance below assumes a neutral impact from foreign exchange rates, assuming present foreign currency exchange rates. • Revenue is expected to be in the range of $1.155 billion to $1.160 billion"
+  },
+  {
+    "id": "box20250527",
+    "issuer": "BOX",
+    "status": "up",
+    "year": 2026,
+    "low": 1165000000,
+    "high": 1170000000,
+    "reason": "Full Year FY26 Guidance Full year FY26 guidance below assumes a neutral impact from foreign exchange rates, assuming present foreign currency exchange rates. • Revenue is expected to be in the range of $1.165 billion to $1.170 billion",
+    "prior_doc": "box20250304"
+  },
+  {
+    "id": "box20250826",
+    "issuer": "BOX",
+    "status": "up",
+    "year": 2026,
+    "low": 1170000000,
+    "high": 1175000000,
+    "reason": "Full Year FY26 Guidance Full year FY26 guidance below assumes a neutral impact from foreign exchange rates, assuming present foreign currency exchange rates. • Revenue is expected to be in the range of $1.170 billion to $1.175 billion",
+    "prior_doc": "box20250527"
+  },
+  {
+    "id": "zm20231120",
+    "issuer": "ZM",
+    "status": "snapshot",
+    "year": 2024,
+    "low": 4506000000,
+    "high": 4511000000,
+    "reason": "Full Fiscal Year 2024: Total revenue is expected to be between $4.506 billion and $4.511 billion"
+  },
+  {
+    "id": "zm20240226",
+    "issuer": "ZM",
+    "status": "skip",
+    "reason": "Annual reported-currency guidance is a point estimate, outside the closed-range target. Full Fiscal Year 2025: Total revenue is expected to be approximately $4.600 billion"
+  },
+  {
+    "id": "zm20240520",
+    "issuer": "ZM",
+    "status": "snapshot",
+    "year": 2025,
+    "low": 4610000000,
+    "high": 4620000000,
+    "reason": "Full Fiscal Year 2025: Total revenue is expected to be between $4.610 billion and $4.620 billion"
+  },
+  {
+    "id": "zm20240821",
+    "issuer": "ZM",
+    "status": "up",
+    "year": 2025,
+    "low": 4630000000,
+    "high": 4640000000,
+    "reason": "Full Fiscal Year 2025: Total revenue is expected to be between $4.630 billion and $4.640 billion",
+    "prior_doc": "zm20240520"
+  },
+  {
+    "id": "zm20241125",
+    "issuer": "ZM",
+    "status": "up",
+    "year": 2025,
+    "low": 4656000000,
+    "high": 4661000000,
+    "reason": "Full Fiscal Year 2025: Total revenue is expected to be between $4.656 billion and $4.661 billion",
+    "prior_doc": "zm20240821"
+  },
+  {
+    "id": "zm20250224",
+    "issuer": "ZM",
+    "status": "snapshot",
+    "year": 2026,
+    "low": 4785000000,
+    "high": 4795000000,
+    "reason": "Full Fiscal Year 2026: Total revenue is expected to be between $4.785 billion and $4.795 billion"
+  },
+  {
+    "id": "zm20250521",
+    "issuer": "ZM",
+    "status": "up",
+    "year": 2026,
+    "low": 4800000000,
+    "high": 4810000000,
+    "reason": "Full Fiscal Year 2026: Total revenue is expected to be between $4.800 billion and $4.810 billion",
+    "prior_doc": "zm20250224"
+  },
+  {
+    "id": "zm20250821",
+    "issuer": "ZM",
+    "status": "up",
+    "year": 2026,
+    "low": 4825000000,
+    "high": 4835000000,
+    "reason": "Full Fiscal Year 2026: Total revenue is expected to be between $4.825 billion and $4.835 billion",
+    "prior_doc": "zm20250521"
+  },
+  {
+    "id": "mdb20231205",
+    "issuer": "MDB",
+    "status": "snapshot",
+    "year": 2024,
+    "low": 1654000000,
+    "high": 1658000000,
+    "reason": "Fourth Quarter Fiscal 2024 Full Year Fiscal 2024 Revenue $429.0 million to $433.0 million $1.654 billion to $1.658 billion"
+  },
+  {
+    "id": "mdb20240307",
+    "issuer": "MDB",
+    "status": "snapshot",
+    "year": 2025,
+    "low": 1900000000,
+    "high": 1930000000,
+    "reason": "First Quarter Fiscal 2025 Full Year Fiscal 2025 Revenue $436.0 million to $440.0 million $1.90 billion to $1.93 billion"
+  },
+  {
+    "id": "mdb20240530",
+    "issuer": "MDB",
+    "status": "down",
+    "year": 2025,
+    "low": 1880000000,
+    "high": 1900000000,
+    "reason": "Second Quarter Fiscal 2025 Full Year Fiscal 2025 Revenue $460.0 million to $464.0 million $1.88 billion to $1.90 billion",
+    "prior_doc": "mdb20240307"
+  },
+  {
+    "id": "mdb20240829",
+    "issuer": "MDB",
+    "status": "up",
+    "year": 2025,
+    "low": 1920000000,
+    "high": 1930000000,
+    "reason": "Third Quarter Fiscal 2025 Full Year Fiscal 2025 Revenue $493.0 million to $497.0 million $1.92 billion to $1.93 billion",
+    "prior_doc": "mdb20240530"
+  },
+  {
+    "id": "mdb20241209",
+    "issuer": "MDB",
+    "status": "up",
+    "year": 2025,
+    "low": 1973000000,
+    "high": 1977000000,
+    "reason": "Fourth Quarter Fiscal 2025 Full Year Fiscal 2025 Revenue $515.0 million to $519.0 million $1.973 billion to $1.977 billion",
+    "prior_doc": "mdb20240829"
+  },
+  {
+    "id": "mdb20250305",
+    "issuer": "MDB",
+    "status": "snapshot",
+    "year": 2026,
+    "low": 2240000000,
+    "high": 2280000000,
+    "reason": "First Quarter Fiscal 2026 Full Year Fiscal 2026 Revenue $524.0 million to $529.0 million $2.240 billion to $2.280 billion"
+  },
+  {
+    "id": "mdb20250604",
+    "issuer": "MDB",
+    "status": "up",
+    "year": 2026,
+    "low": 2250000000,
+    "high": 2290000000,
+    "reason": "Second Quarter Fiscal 2026 Full Year Fiscal 2026 Revenue $548.0 million to $553.0 million $2.250 billion to $2.290 billion",
+    "prior_doc": "mdb20250305"
+  },
+  {
+    "id": "mdb20250826",
+    "issuer": "MDB",
+    "status": "up",
+    "year": 2026,
+    "low": 2340000000,
+    "high": 2360000000,
+    "reason": "Third Quarter Fiscal 2026 Full Year Fiscal 2026 Revenue $587.0 million to $592.0 million $2.34 billion to $2.36 billion",
+    "prior_doc": "mdb20250604"
+  },
+  {
+    "id": "docu20231207",
+    "issuer": "DOCU",
+    "status": "snapshot",
+    "year": 2024,
+    "low": 2746000000,
+    "high": 2750000000,
+    "reason": "Table units: USD millions. Year ending January 31, 2024 (in millions, except percentages): Total revenue $2,746 to $2,750"
+  },
+  {
+    "id": "docu20240307",
+    "issuer": "DOCU",
+    "status": "snapshot",
+    "year": 2025,
+    "low": 2915000000,
+    "high": 2927000000,
+    "reason": "Table units: USD millions. year ending January 31, 2025 (in millions, except percentages): Total revenue $2,915 to $2,927"
+  },
+  {
+    "id": "docu20240606",
+    "issuer": "DOCU",
+    "status": "up",
+    "year": 2025,
+    "low": 2920000000,
+    "high": 2932000000,
+    "reason": "Table units: USD millions. Year ending January 31, 2025 (in millions, except percentages): Total revenue $2,920 to $2,932",
+    "prior_doc": "docu20240307"
+  },
+  {
+    "id": "docu20240905",
+    "issuer": "DOCU",
+    "status": "up",
+    "year": 2025,
+    "low": 2940000000,
+    "high": 2952000000,
+    "reason": "Table units: USD millions. Year ending January 31, 2025 (in millions, except percentages): Total revenue $2,940 to $2,952",
+    "prior_doc": "docu20240606"
+  },
+  {
+    "id": "docu20241205",
+    "issuer": "DOCU",
+    "status": "up",
+    "year": 2025,
+    "low": 2959000000,
+    "high": 2963000000,
+    "reason": "Table units: USD millions. Year ending January 31, 2025 (in millions, except percentages): Total revenue $2,959 to $2,963",
+    "prior_doc": "docu20240905"
+  },
+  {
+    "id": "docu20250313",
+    "issuer": "DOCU",
+    "status": "snapshot",
+    "year": 2026,
+    "low": 3129000000,
+    "high": 3141000000,
+    "reason": "Table units: USD millions. year ending January 31, 2026 (in millions, except percentages): Total revenue [1] $3,129 to $3,141"
+  },
+  {
+    "id": "docu20250605",
+    "issuer": "DOCU",
+    "status": "up",
+    "year": 2026,
+    "low": 3151000000,
+    "high": 3163000000,
+    "reason": "Table units: USD millions. Year ending January 31, 2026 (in millions, except percentages): Total revenue [1] $3,151 to $3,163",
+    "prior_doc": "docu20250313"
+  },
+  {
+    "id": "docu20250904",
+    "issuer": "DOCU",
+    "status": "up",
+    "year": 2026,
+    "low": 3189000000,
+    "high": 3201000000,
+    "reason": "Table units: USD millions. Year Ended January 31, 2026 YoY Midpoint Change Total revenue [1] $3,189 to $3,201",
+    "prior_doc": "docu20250605"
+  },
+  {
+    "id": "ddog20231107",
+    "issuer": "DDOG",
+    "status": "snapshot",
+    "year": 2023,
+    "low": 2103000000,
+    "high": 2107000000,
+    "reason": "Full Year 2023 Outlook: ◦Revenue between $2.103 billion and $2.107 billion"
+  },
+  {
+    "id": "ddog20240213",
+    "issuer": "DDOG",
+    "status": "snapshot",
+    "year": 2024,
+    "low": 2555000000,
+    "high": 2575000000,
+    "reason": "Fiscal Year 2024 Outlook: ◦Revenue between $2.555 billion and $2.575 billion"
+  },
+  {
+    "id": "ddog20240507",
+    "issuer": "DDOG",
+    "status": "up",
+    "year": 2024,
+    "low": 2590000000,
+    "high": 2610000000,
+    "reason": "Full Year 2024 Outlook: ◦Revenue between $2.59 billion and $2.61 billion",
+    "prior_doc": "ddog20240213"
+  },
+  {
+    "id": "ddog20240808",
+    "issuer": "DDOG",
+    "status": "up",
+    "year": 2024,
+    "low": 2620000000,
+    "high": 2630000000,
+    "reason": "Full Year 2024 Outlook: ◦Revenue between $2.62 billion and $2.63 billion",
+    "prior_doc": "ddog20240507"
+  },
+  {
+    "id": "ddog20241107",
+    "issuer": "DDOG",
+    "status": "up",
+    "year": 2024,
+    "low": 2656000000,
+    "high": 2660000000,
+    "reason": "Full Year 2024 Outlook: ◦Revenue between $2.656 billion and $2.660 billion",
+    "prior_doc": "ddog20240808"
+  },
+  {
+    "id": "ddog20250213",
+    "issuer": "DDOG",
+    "status": "snapshot",
+    "year": 2025,
+    "low": 3175000000,
+    "high": 3195000000,
+    "reason": "Fiscal Year 2025 Outlook: ◦Revenue between $3.175 billion and $3.195 billion"
+  },
+  {
+    "id": "ddog20250506",
+    "issuer": "DDOG",
+    "status": "up",
+    "year": 2025,
+    "low": 3215000000,
+    "high": 3235000000,
+    "reason": "Full Year 2025 Outlook: ◦Revenue between $3.215 billion and $3.235 billion",
+    "prior_doc": "ddog20250213"
+  },
+  {
+    "id": "ddog20250807",
+    "issuer": "DDOG",
+    "status": "up",
+    "year": 2025,
+    "low": 3312000000,
+    "high": 3322000000,
+    "reason": "Full Year 2025 Outlook: ◦Revenue between $3.312 billion and $3.322 billion",
+    "prior_doc": "ddog20250506"
+  },
+  {
+    "id": "crm20231129",
+    "issuer": "CRM",
+    "status": "snapshot",
+    "year": 2024,
+    "low": 34750000000,
+    "high": 34800000000,
+    "reason": "Narrows Full Year FY24 Revenue Guidance to $34.75 Billion to $34.8 Billion"
+  },
+  {
+    "id": "crm20240228",
+    "issuer": "CRM",
+    "status": "initial",
+    "year": 2025,
+    "low": 37700000000,
+    "high": 38000000000,
+    "reason": "Initiates Full Year FY25 Revenue Guidance of $37.7 Billion to $38.0 Billion"
+  },
+  {
+    "id": "crm20240529",
+    "issuer": "CRM",
+    "status": "unchanged",
+    "year": 2025,
+    "low": 37700000000,
+    "high": 38000000000,
+    "reason": "Maintains Full Year FY25 Revenue Guidance of $37.7 Billion to $38.0 Billion",
+    "prior_doc": "crm20240228"
+  },
+  {
+    "id": "crm20240828",
+    "issuer": "CRM",
+    "status": "unchanged",
+    "year": 2025,
+    "low": 37700000000,
+    "high": 38000000000,
+    "reason": "Maintains Full Year FY25 Revenue Guidance of $37.7 Billion to $38.0 Billion",
+    "prior_doc": "crm20240529"
+  },
+  {
+    "id": "crm20241203",
+    "issuer": "CRM",
+    "status": "up",
+    "year": 2025,
+    "low": 37800000000,
+    "high": 38000000000,
+    "reason": "Raises Low End of Full Year FY25 Revenue Guidance to $37.8 Billion to $38.0 Billion",
+    "prior_doc": "crm20240828"
+  },
+  {
+    "id": "crm20250226",
+    "issuer": "CRM",
+    "status": "initial",
+    "year": 2026,
+    "low": 40500000000,
+    "high": 40900000000,
+    "reason": "Full Year FY26 Guidance •Initiates revenue guidance of $40.5 billion to $40.9 billion"
+  },
+  {
+    "id": "crm20250528",
+    "issuer": "CRM",
+    "status": "up",
+    "year": 2026,
+    "low": 41000000000,
+    "high": 41300000000,
+    "reason": "Raises full year FY26 revenue guidance to $41.0 billion to $41.3 billion",
+    "prior_doc": "crm20250226"
+  },
+  {
+    "id": "crm20250903",
+    "issuer": "CRM",
+    "status": "up",
+    "year": 2026,
+    "low": 41100000000,
+    "high": 41300000000,
+    "reason": "Raises low end of full year FY26 revenue guidance to $41.1 billion to $41.3 billion",
+    "prior_doc": "crm20250528"
+  },
+  {
+    "id": "asgn20240207",
+    "issuer": "ASGN",
+    "status": "skip",
+    "reason": "Only next-quarter estimates in forward revenue table. First Quarter 2024 Financial Estimates: Low High Revenues $ 1,032.0 $ 1,052.0"
+  },
+  {
+    "id": "asgn20240424",
+    "issuer": "ASGN",
+    "status": "skip",
+    "reason": "Only next-quarter estimates in forward revenue table. Second Quarter 2024 Financial Estimates: Low High Revenues $ 1,034.5 $ 1,054.5"
+  },
+  {
+    "id": "asgn20240724",
+    "issuer": "ASGN",
+    "status": "skip",
+    "reason": "Only next-quarter estimates in forward revenue table. Third Quarter 2024 Financial Estimates: Low High Revenues $ 1,024.0 $ 1,044.0"
+  },
+  {
+    "id": "asgn20241023",
+    "issuer": "ASGN",
+    "status": "skip",
+    "reason": "Only next-quarter estimates in forward revenue table. Fourth Quarter 2024 Financial Estimates: Low High Revenues $ 990.0 $ 1,010.0"
+  },
+  {
+    "id": "asgn20250205",
+    "issuer": "ASGN",
+    "status": "skip",
+    "reason": "Only next-quarter estimates in forward revenue table. First Quarter 2025 Financial Estimates: Low High Revenues $ 950.0 $ 970.0"
+  },
+  {
+    "id": "asgn20250423",
+    "issuer": "ASGN",
+    "status": "skip",
+    "reason": "Only next-quarter estimates in forward revenue table. Second Quarter 2025 Financial Estimates: Low High Revenues $ 985.0 $ 1,015.0"
+  },
+  {
+    "id": "asgn20250723",
+    "issuer": "ASGN",
+    "status": "skip",
+    "reason": "Only next-quarter estimates in forward revenue table. Third Quarter 2025 Financial Estimates: Low High Revenues $ 992.0 $ 1,012.0"
+  },
+  {
+    "id": "asgn20251022",
+    "issuer": "ASGN",
+    "status": "skip",
+    "reason": "Only next-quarter estimates in forward revenue table. Fourth Quarter 2025 Financial Estimates: Low High Revenues $ 960.0 $ 980.0"
+  }
+]
