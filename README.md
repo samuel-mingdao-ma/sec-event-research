@@ -1,12 +1,12 @@
 # Filing Desk
 
-[Open the research desk](https://samuel-mingdao-ma.github.io/sec-event-research/) · [Search US stocks](https://samuel-mingdao-ma.github.io/sec-event-research/stocks.html) · [View the public JSON snapshot](https://samuel-mingdao-ma.github.io/sec-event-research/data/v1/snapshot.json)
+[Open the research desk](https://samuel-mingdao-ma.github.io/sec-event-research/) · [Search US stocks](https://samuel-mingdao-ma.github.io/sec-event-research/stocks.html) · [Top-ten backtest](https://samuel-mingdao-ma.github.io/sec-event-research/backtest.html) · [View the public JSON snapshot](https://samuel-mingdao-ma.github.io/sec-event-research/data/v1/snapshot.json)
 
 Filing Desk ranks US-listed stocks using recent SEC filings and company press releases. Open a ranking to see its score, the events behind it, the time each source was available and links to the original disclosures. The filing monitor also tracks changes in full-year revenue guidance.
 
 The public site runs on GitHub Pages and works on desktop and mobile browsers without a login. The collector runs on the publisher's Mac. Every 15 minutes, the publisher checks for changes and updates the public JSON snapshot when the data changes. The site displays the snapshot time. A future mobile app can read the same versioned data.
 
-The collector archives original EDGAR documents and extracts evidence for comparable full-year consolidated revenue ranges in US dollars. The event ranking uses fixed research weights. Strategy returns and transaction costs have yet to be tested.
+The collector archives original EDGAR documents and extracts evidence for comparable full-year consolidated revenue ranges in US dollars. The event ranking uses fixed research weights. The backtest follows equally weighted daily top-ten baskets against SPY after modeled trading costs.
 
 ## Run the collector
 
@@ -69,6 +69,14 @@ The SEC rules read the collector’s single-issuer 8-K and 6-K filings and their
 The publisher checks every 15 minutes while running. New contributing evidence, coverage-status changes and expiring events can trigger immediate publication on that check. With unchanged evidence, decay is republished hourly. The JSON records the cutoff, source status, original dates, first availability, component points, related reports and coverage. A failed press feed can use the prior local observations and marks the source as cached. Every public snapshot is dated so a visitor can see when updates paused.
 
 Run `python3 stock_rankings.py` to build the ranking against your local collector and stock directory. The default news cache lives alongside the local filing database. Each run records source observations at their actual discovery time. Historical filings downloaded during startup become eligible when collected. A forward evaluation must also allow for score publication and trading delays.
+
+## Top-ten backtest
+
+The published-ranking study freezes the most recent ranking successfully deployed to GitHub Pages by 9:15 a.m. New York time on each NYSE session. The score and its deployment must both fall after the previous session’s decision cutoff. A missing update or fewer than ten issuers leaves that session ineligible. Each entry links to its exact ranking and deployment receipt. Re-publishing the same file does not restart its clock. [Public backtest and cohort history](https://samuel-mingdao-ma.github.io/sec-event-research/backtest.html)
+
+Ten equal-dollar positions enter at the regular-session open. Exit at the close of session 1, 5 or 20, counting entry day as session 1. Each basket pays 10 basis points on purchase and sale. The primary comparison is gross SPY from the same open to the same close. The report also provides SPY after the same costs. Returns include the vendor's recorded splits and cash distributions reinvested at the ex-date close. Unavailable required prices leave the entire observation unresolved. A daily basket with a missing delisting payment can affect the measured average, so the report lists incomplete observations. Means and win rates are calculated across completed entry dates, with all dates equally weighted. Longer holding periods overlap and do not represent independent bets or a compounded trading account. [NYSE hours and calendar](https://www.nyse.com/trade/hours-calendars)
+
+The deployment archive and market-data cache live under `~/Library/Application Support/SECEventResearch/data/backtest/`. To rebuild the published-ranking study in a checkout, run `python3 backtest_report.py` with an authenticated GitHub CLI. The publisher rechecks matured windows on its regular 15-minute cycle. Market bars and corporate actions come from **post-no-preference/stocks** under CC BY-SA 4.0. The report records the source revision and publishes the adjusted, aggregated performance under the same license. Use the stored revision with `FILINGDESK_PRICE_REVISION` to reproduce a study. [Price database](https://www.dolthub.com/repositories/post-no-preference/stocks) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Stock search
 

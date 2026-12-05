@@ -1,0 +1,226 @@
+(() => {
+  "use strict";
+
+  const byId = id => document.getElementById(id);
+  const empty = "—";
+  const zone = "America/New_York";
+  const timestamp = new Intl.DateTimeFormat("en-US", {
+    timeZone: zone, month: "short", day: "numeric", year: "numeric",
+    hour: "numeric", minute: "2-digit", timeZoneName: "short"
+  });
+  const entryStatus = {
+    formed: "Selected", provisional: "Provisional", no_snapshot: "No eligible ranking",
+    insufficient_names: "Fewer than ten names"
+  };
+  const exitStatus = {
+    complete: "Complete", pending: "Pending", missing_prices: "Missing prices", ineligible: "Ineligible"
+  };
+
+  function el(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text != null) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  function link(label, href) {
+    if (typeof href !== "string" || !href) return null;
+    const url = new URL(href, document.baseURI);
+    if (url.protocol !== "https:" && url.origin !== location.origin) return null;
+    const node = el("a", label);
+    node.href = url.href;
+    return node;
+  }
+
+  function returns(value, unit = "%") {
+    if (!Number.isFinite(value)) return empty;
+    const display = (value * 100).toFixed(2);
+    return (display.startsWith("-") ? "−" + display.slice(1) : display) + unit;
+  }
+
+  function matrix(captionText, horizons, rows, className = "") {
+    const table = el("table", null, "bt-table " + className);
+    table.append(el("caption", captionText, "sr-only"));
+    const header = table.createTHead().insertRow();
+    for (const label of ["Holding period", ...horizons.map(h => h + (h === 1 ? " day" : " days"))]) {
+      const th = el("th", label);
+      th.scope = "col";
+      header.append(th);
+    }
+    const body = table.createTBody();
+    for (const [label, values, style] of rows) {
+      const row = body.insertRow();
+      row.className = style || "";
+      const th = el("th", label);
+      th.scope = "row";
+      row.append(th);
+      for (const value of values) row.append(el("td", value));
+    }
+    return table;
+  }
+
+  function disclosure(title, className) {
+    const detail = el("details", null, className);
+    detail.append(el("summary", title));
+    return detail;
+  }
+
+  function overview(study, title) {
+    const panel = el("div", null, "bt-panel");
+    const data = study.horizons;
+    const horizons = data.map(h => h.sessions);
+    const values = (key, unit) => data.map(h => returns(h[key], unit));
+    panel.append(el("h3", "Mean return per entry"), matrix(title + " mean returns", horizons, [
+      ["Top 10 after costs", values("mean_net_return")],
+      ["SPY before costs", values("mean_spy_return")],
+      ["Excess vs. SPY", values("mean_excess", " pp"), "bt-emphasis"],
+      ["Beat rate", values("win_rate")],
+      ["SPY after costs", values("mean_spy_net_return")],
+      ["Completed entries", data.map(h => h.completed)]
+    ]));
+    if (data.every(h => h.completed === 0)) {
+      panel.append(el("p", "No completed entries are available to measure outperformance.", "bt-note"));
+    }
+    const coverage = disclosure("Entry counts by status", "bt-coverage");
+    coverage.append(matrix(title + " entry counts", horizons, [
+      ["Completed", data.map(h => h.completed)], ["Pending", data.map(h => h.pending)],
+      ["Missing prices", data.map(h => h.missing_prices)], ["Ineligible", data.map(h => h.ineligible)]
+    ]));
+    panel.append(coverage);
+    return panel;
+  }
+
+  function cohortDetail(cohort, horizons, historical) {
+    const view = document.createDocumentFragment();
+    const reasons = {
+      provisional: "The selection can change until the entry cutoff.",
+      no_snapshot: "No fresh ranking qualified by this session’s cutoff.",
+      insufficient_names: "Only " + cohort.holdings.length + " names qualified. This entry was skipped."
+    };
+    if (reasons[cohort.status]) view.append(el("p", reasons[cohort.status], "bt-cohort-note"));
+    if (cohort.holdings.length) {
+      const holdings = el("p", null, "bt-holdings");
+      holdings.append(el("strong", "Rank order  "), cohort.holdings.map(h => h.symbol).join(" · "));
+      view.append(holdings);
+    }
+    const clocks = [];
+    if (cohort.ranking_as_of) clocks.push((historical ? "Signals as of " : "Scored ") + timestamp.format(new Date(cohort.ranking_as_of)));
+    if (!historical && cohort.published_at) clocks.push("published " + timestamp.format(new Date(cohort.published_at)));
+    clocks.push("cutoff " + timestamp.format(new Date(cohort.cutoff_at)));
+    view.append(el("p", clocks.join(" · "), "bt-clock"));
+    const refs = el("div", null, "bt-links");
+    const evidence = link(historical ? "Reconstruction source" : "Archived ranking", cohort.source_url);
+    const receipt = link("Publication receipt", cohort.proof_url);
+    if (evidence) refs.append(evidence);
+    if (receipt) refs.append(receipt);
+    if (refs.childElementCount) view.append(refs);
+
+    const outcomes = horizons.map(h => cohort.outcomes[h]);
+    const rows = [
+      ["Status", outcomes.map(o => exitStatus[o.status]), "bt-status-row"],
+      ["Exit session", outcomes.map(o => o.status === "ineligible" ? empty : o.exit_date || empty)],
+      ["Top 10 after costs", outcomes.map(o => returns(o.net_return))],
+      ["SPY before costs", outcomes.map(o => returns(o.spy_return))],
+      ["Excess vs. SPY", outcomes.map(o => returns(o.excess, " pp"))]
+    ];
+    if (outcomes.some(o => o.missing_symbols.length)) {
+      rows.push(["Missing prices", outcomes.map(o => o.missing_symbols.join(", ") || empty)]);
+    }
+    view.append(matrix("Results for the " + cohort.entry_date + " entry", horizons, rows, "bt-cohort-table"));
+    return view;
+  }
+
+  function history(study, id, historical) {
+    const panel = el("div", null, "bt-panel");
+    panel.append(el("h3", "Entry history"));
+    if (!study.cohorts.length) {
+      panel.append(el("p", "No entry dates are available.", "bt-note"));
+      return panel;
+    }
+    const cohorts = [...study.cohorts].reverse();
+    const horizons = study.horizons.map(h => h.sessions);
+    const control = el("div", null, "bt-control");
+    const label = el("label", "Entry session");
+    const select = el("select");
+    select.id = id + "-session";
+    label.htmlFor = select.id;
+    for (const [i, cohort] of cohorts.entries()) {
+      const option = el("option", cohort.entry_date + " · " + entryStatus[cohort.status]);
+      option.value = String(i);
+      select.append(option);
+    }
+    control.append(label, select);
+    const detail = el("div");
+    detail.setAttribute("aria-live", "polite");
+    const show = () => detail.replaceChildren(cohortDetail(cohorts[Number(select.value)], horizons, historical));
+    select.addEventListener("change", show);
+    show();
+    panel.append(control, detail);
+    return panel;
+  }
+
+  function provenance(study, priceSource) {
+    const detail = disclosure("Data sources", "bt-source-details");
+    const refs = el("div", null, "bt-links");
+    for (const source of study.sources || []) {
+      const a = link(source.label, source.url);
+      if (a) refs.append(a);
+    }
+    if (priceSource) {
+      if (priceSource.source_through) {
+        detail.append(el("p", "Price source coverage through " + priceSource.source_through + ".", "bt-source"));
+      }
+      const a = link("Price source", priceSource.source_url);
+      if (a) refs.append(a);
+      if (priceSource.revision) detail.append(el("p", "Price data revision " + priceSource.revision, "bt-source"));
+    }
+    if (refs.childElementCount) detail.append(refs);
+    return detail.childElementCount > 1 ? detail : null;
+  }
+
+  function renderStudy(id, study, priceSource) {
+    const root = byId(id + "-results");
+    const historical = id === "historical";
+    const title = historical ? "Historical reconstruction" : "Published rankings";
+    if (!study) {
+      root.replaceChildren(el("p", "Results for this study are currently unavailable.", "bt-note"));
+      return;
+    }
+    const fragment = document.createDocumentFragment();
+    if (historical && study.scope) fragment.append(el("p", study.scope, "bt-scope"));
+    if (historical && study.universe) fragment.append(el("p", study.universe, "bt-scope"));
+    if (study.cohorts.length || (study.first_session && study.last_session)) {
+      const first = study.first_session || study.cohorts[0].entry_date;
+      const last = study.last_session || study.cohorts[study.cohorts.length - 1].entry_date;
+      const dates = first === last ? "Entry session " + first : "Entry sessions " + first + " – " + last;
+      fragment.append(el("p", dates, "bt-period"));
+    }
+    const grid = el("div", null, "bt-study-grid");
+    grid.append(overview(study, title), history(study, id, historical));
+    fragment.append(grid);
+    const sourceInfo = provenance(study, priceSource);
+    if (sourceInfo) fragment.append(sourceInfo);
+    root.replaceChildren(fragment);
+  }
+
+  async function loadReport() {
+    const status = byId("report-status");
+    try {
+      const response = await fetch("./data/v1/backtest.json", {cache: "no-cache"});
+      if (!response.ok) throw new Error("Report unavailable");
+      const report = await response.json();
+      if (report.schema_version !== 1 || !report.live) throw new Error("Unsupported report");
+      const clock = byId("report-time");
+      clock.dateTime = report.as_of;
+      clock.textContent = timestamp.format(new Date(report.as_of));
+      byId("cost-bps").textContent = report.live.method.cost_bps_per_side;
+      renderStudy("live", report.live, report.price_source);
+      renderStudy("historical", report.historical, report.historical?.price_source);
+      status.hidden = true;
+    } catch {
+      status.textContent = "The backtest report could not be loaded. Reload the page to try again.";
+    }
+  }
+
+  loadReport();
+})();

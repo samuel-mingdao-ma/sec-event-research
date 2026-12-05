@@ -24,6 +24,7 @@ DATABASE = SUPPORT / "data/filings.sqlite3"
 PUBLIC_FILE = "docs/data/v1/snapshot.json"
 DIRECTORY_FILE = "docs/data/v1/stocks.json"
 RANKINGS_FILE = "docs/data/v1/rankings.json"
+BACKTEST_FILE = "docs/data/v1/backtest.json"
 LABEL = "local.sec-event-research.publisher"
 PLIST = Path.home() / "Library/LaunchAgents" / f"{LABEL}.plist"
 DOMAIN = f"gui/{os.getuid()}"
@@ -275,6 +276,28 @@ def scheduled_directory(repo, branch, gh, check_only=False, *, state_dir=RUNTIME
     return message
 
 
+def publish_backtest(repo, branch, gh, check_only):
+    from backtest_report import CACHE, build_report, changed, encode
+    check_repository(repo, branch, gh)
+    endpoint = f"repos/{repo}/contents/{BACKTEST_FILE}"
+    file = gh_api(gh, f"{endpoint}?ref={quote(branch, safe='')}")
+    if file.get("type") != "file" or file.get("path") != BACKTEST_FILE:
+        raise PublishError("Expected the existing public backtest report.")
+    old = json.loads(asset_bytes(repo, gh, file))
+    if old.get("schema_version") != 1 or old["live"]["method"]["model_version"] != "event-score-v1":
+        raise PublishError("Incompatible public backtest.")
+    report = build_report(repo, gh, CACHE, previous=old)
+    if timestamp(report["as_of"]) < timestamp(old["as_of"]):
+        raise PublishError("A newer public backtest exists.")
+    if not changed(old, report):
+        return "Backtest is current."
+    if check_only:
+        return "Backtest update available (checked without publishing)."
+    sha = write_asset(gh, endpoint, branch, file["sha"], encode(report),
+                      "Update top-ten backtest using public ranking releases")
+    return f"Published backtest {sha}."
+
+
 def run(repo, branch, gh, db, check_only):
     errors = []
     try:
@@ -291,6 +314,10 @@ def run(repo, branch, gh, db, check_only):
         print(publish_rankings(repo, branch, gh, db, check_only))
     except (PublishError, OSError, ValueError, sqlite3.Error, subprocess.SubprocessError) as error:
         errors.append(f"Stock rankings: {error}")
+    try:
+        print(publish_backtest(repo, branch, gh, check_only))
+    except (PublishError, OSError, ValueError, sqlite3.Error, subprocess.SubprocessError, RuntimeError) as error:
+        errors.append(f"Backtest: {error}")
     if errors:
         raise PublishError("\n".join(errors))
 
@@ -320,7 +347,8 @@ def install(repo, branch, gh, database):
     logs.mkdir(parents=True, exist_ok=True)
     PLIST.parent.mkdir(parents=True, exist_ok=True)
     for filename in ("publish_snapshot.py", "public_snapshot.py", "store.py", "stock_directory.py", "secsource.py",
-                     "stock_rankings.py", "rank_rules.py", "rank_sec.py", "rank_news.py", "extractor.py"):
+                     "stock_rankings.py", "rank_rules.py", "rank_sec.py", "rank_news.py", "extractor.py",
+                     "backtest_engine.py", "backtest_report.py", "backtest_prices.py"):
         destination = RUNTIME / filename
         temporary = destination.with_suffix(".tmp")
         shutil.copyfile(SOURCE / filename, temporary)

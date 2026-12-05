@@ -215,8 +215,7 @@
       snapshot.lookback_days + " days. Positive points reflect favorable developments and negative points reflect adverse ones. " +
       "Each topic contributes once, using its latest clear direction. Age runs from the first report in that direction within the window. " +
       "Points = base weight × 2^(−age in days / " + snapshot.half_life_days + "). Weight halves every " + snapshot.half_life_days +
-      " days. The score adds the displayed contributions. " +
-      "The relationship between these scores and future returns has yet to be tested.";
+      " days. The score adds the displayed contributions.";
     const coverage = snapshot.coverage;
     const sourceInfo = find("rank-source-info");
     sourceInfo.replaceChildren();

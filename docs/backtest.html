@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta name="description" content="Track how Filing Desk’s daily top ten performed against SPY over one, five and twenty trading sessions, after trading costs.">
+  <title>Top-10 backtest · Filing Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./backtest.css">
+  <script src="./backtest.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to backtest results</a>
+  <header class="header"><div class="frame header-inner">
+    <a class="brand" href="./" aria-label="Filing Desk home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Filing Desk</a>
+    <nav class="site-nav" aria-label="Site navigation"><a href="./#rankings">Rankings</a><a href="./stocks.html">Stock search</a><a href="./backtest.html" aria-current="page">Backtest</a></nav>
+  </div></header>
+  <main class="frame bt-main" id="results">
+    <header class="bt-intro">
+      <h1>Top-10 backtest</h1>
+      <p>How did the ten highest-ranked stocks perform against SPY after trading costs?</p>
+      <div class="bt-meta"><span>Report as of <time id="report-time">…</time></span><a href="./data/v1/backtest.json">Download results (JSON)</a></div>
+    </header>
+    <nav class="bt-jumps" aria-label="Report sections"><a href="#published">Published rankings</a><a href="#historical">Historical reconstruction</a><a href="#methodology">Method</a></nav>
+    <p id="report-status" role="status">Loading results…</p>
+    <section class="bt-study" id="published" aria-labelledby="published-title">
+      <h2 id="published-title">Published rankings</h2>
+      <p class="bt-description">Each entry uses the latest ranking that was publicly available on this site by 9:15 a.m. Eastern.</p>
+      <div id="live-results"></div>
+    </section>
+    <section class="bt-study" id="historical" aria-labelledby="historical-title">
+      <h2 id="historical-title">Historical reconstruction</h2>
+      <p class="bt-description">These rankings were reconstructed after the study period from dated source records.</p>
+      <div id="historical-results"></div>
+    </section>
+    <section class="bt-study" id="methodology" aria-labelledby="method-title">
+      <h2 id="method-title">How returns are measured</h2>
+      <dl class="bt-method">
+        <div><dt>Selection</dt><dd>At each 9:15 a.m. Eastern cutoff, take up to ten names in rank order from the latest eligible ranking since the prior session’s cutoff. An entry requires all ten names. A weekend release can qualify for Monday.</dd></div>
+        <div><dt>Entry and exit</dt><dd>Allocate 10% to each stock at the 9:30 a.m. opening price. Hold those shares until the close of the first, fifth, or twentieth trading session, counting the entry session as day one. Each horizon has its own exit. <a href="https://www.nyse.com/markets/hours-calendars">NYSE trading calendar</a></dd></div>
+        <div><dt>Trading costs</dt><dd>Each round trip assumes <span id="cost-bps">10</span> basis points per side. The purchase price includes the entry cost and sale proceeds are reduced by the exit cost. Price returns incorporate the source’s recorded splits and cash distributions.</dd></div>
+        <div><dt>Benchmark</dt><dd>SPY uses the same opening and closing times. Excess is the basket’s net return minus SPY’s gross return, in percentage points. Beat rate is the share of completed baskets with positive excess. The tables also show SPY after the same costs.</dd></div>
+        <div><dt>Sample</dt><dd>Each mean weights completed entry dates equally. A missing stock or SPY price leaves the entire basket unmeasured. The 5- and 20-session holdings can overlap, so these means describe individual trades and cannot be compounded into a portfolio return.</dd></div>
+        <div><dt>Price data</dt><dd>Prices and corporate actions come from <a href="https://www.dolthub.com/repositories/post-no-preference/stocks">post-no-preference/stocks</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Filing Desk adjusted the price series and calculated the reported returns.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer><div class="frame footer-inner"><span>Filing Desk</span><a href="./#rankings">Back to stock rankings ↑</a></div></footer>
+  <noscript><p class="frame">Enable JavaScript to inspect returns, or download the results file above.</p></noscript>
+</body>
+</html>
