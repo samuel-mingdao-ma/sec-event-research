@@ -177,7 +177,10 @@ def release_reference():
 
 def reference_from(path):
     if path is None:
-        return release_reference()
+        if (ROOT / "validation/extended_a/results.json").is_file():
+            return release_reference()
+        # Public checkouts ship the allowlisted, frozen reference inside the snapshot.
+        path = DEFAULT_OUTPUT
     data = json.loads(Path(path).read_bytes())
     if data.get("schema_version") != 1:
         raise ValueError("Expected version 1 reference snapshot")

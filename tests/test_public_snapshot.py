@@ -3,6 +3,7 @@ from pathlib import Path
 import sqlite3
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import public_snapshot
 import store
@@ -78,6 +79,12 @@ class PublicSnapshotTests(unittest.TestCase):
         with self.assertRaises(sqlite3.OperationalError):
             public_snapshot.export(missing,self.output,self.reference)
         self.assertFalse(missing.exists())
+
+    def test_public_checkout_uses_its_packaged_snapshot_reference(self):
+        root = self.database.parent
+        with patch.object(public_snapshot, "ROOT", root), patch.object(public_snapshot, "DEFAULT_OUTPUT", self.reference):
+            self.assertTrue(public_snapshot.export(self.database, self.output))
+        self.assertEqual(json.loads(self.output.read_bytes())["examples"][0]["id"],"reviewed")
 
     def test_frozen_reference_contains_verified_both_directions(self):
         inputs = public_snapshot.ROOT / "validation/extended_a/results.json"
