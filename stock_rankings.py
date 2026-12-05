@@ -31,7 +31,7 @@ def stamp(value):
     return value.astimezone(timezone.utc).isoformat(timespec="microseconds").replace("+00:00", "Z")
 
 
-def public_event(raw, as_of, since):
+def public_event(raw, as_of, since, *, verified_news_urls=frozenset()):
     rule = RULES.get(raw["category"])
     if raw["base_points"] == 0:
         return None
@@ -43,7 +43,9 @@ def public_event(raw, as_of, since):
     link = urlsplit(raw["url"])
     if raw["kind"] == "sec":
         sec_link(raw["url"])
-    elif raw["kind"] != "news" or (link.scheme, link.netloc) != ("https", "pressreleasefeed.org") or not link.path.startswith("/releases/"):
+    elif (raw["kind"] != "news" or link.scheme != "https" or not link.hostname or link.username or link.password or
+          (raw["url"] not in verified_news_urls and
+           (link.netloc != "pressreleasefeed.org" or not link.path.startswith("/releases/")))):
         raise ValueError("Unexpected ranking evidence source.")
     fields = ("event_id", "kind", "category", "title", "reason", "url", "publisher", "base_points")
     event = {key: raw[key] for key in fields}
@@ -86,7 +88,7 @@ def topic_contribution(events, as_of):
     return first
 
 
-def rank_events(stocks, raw_events, as_of):
+def rank_events(stocks, raw_events, as_of, *, verified_news_urls=frozenset()):
     if as_of.utcoffset() is None:
         raise ValueError("Ranking cutoff must be timezone-aware.")
     since = as_of - timedelta(days=LOOKBACK_DAYS)
@@ -106,7 +108,7 @@ def rank_events(stocks, raw_events, as_of):
         issuer = cik or (stock and (stock["cik"] or symbol))
         if issuer not in by_issuer:
             continue
-        event = public_event(raw, as_of, since)
+        event = public_event(raw, as_of, since, verified_news_urls=verified_news_urls)
         if event is None:
             continue
         key = (issuer, event["event_id"], event["category"], event["url"])

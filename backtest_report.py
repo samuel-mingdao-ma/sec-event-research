@@ -140,11 +140,30 @@ def build_report(repo, gh, cache_dir, *, historical_inputs=None, previous=None, 
         cohort["proof_url"] = receipts.get(cohort["source_url"])
     historical = previous.get("historical") if previous else None
     if historical_inputs is not None:
-        inputs = json.loads(Path(historical_inputs).read_bytes())
+        raw_inputs = Path(historical_inputs).read_bytes()
+        inputs = json.loads(raw_inputs)
         historical, historical_prices = study(inputs["snapshots"], now, cache_dir,
                                              first_session=date.fromisoformat(inputs["first_session"]),
                                              last_session=date.fromisoformat(inputs["last_session"]))
+        # These decisions were calculated retrospectively. Never label their cutoffs as a public release.
+        historical.update(first_public_at=None, study_type="historical_reconstruction")
+        rows_at = {instant(s["as_of"]): {r["symbol"]: r for r in s["rows"]} for s in inputs["snapshots"]}
+        for cohort in historical["cohorts"]:
+            cohort["published_at"] = None
+            if cohort["ranking_as_of"]:
+                rows = rows_at[instant(cohort["ranking_as_of"])]
+                for holding in cohort["holdings"]:
+                    holding["evidence"] = [{k: event[k] for k in ("title", "url", "available_at")}
+                                           for event in rows[holding["symbol"]].get("events", [])]
+        audit = inputs["audit"]
+        filing_count = sum(audit["coverage"][k] for k in (
+            "fixed_panel_filings", "additional_headline_matched_filings", "additional_text_screened_filings"))
+        historical["coverage_summary"] = (
+            f"The reconstruction reviewed {filing_count:,} original SEC filings and used "
+            f"{len(audit['external_news']['events'])} archived issuer news signals. "
+            "Historical news coverage is partial. Every selection uses a listing and issuer match available before the open.")
         historical.update(scope=inputs["scope"], universe=inputs["universe"], sources=inputs["sources"],
+                          input_sha256=hashlib.sha256(raw_inputs).hexdigest(),
                           price_source=historical_prices, first_session=inputs["first_session"],
                           last_session=inputs["last_session"])
     return {"schema_version": 1, "as_of": utc_text(now), "live": live, "historical": historical,

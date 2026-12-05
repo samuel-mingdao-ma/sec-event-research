@@ -65,6 +65,28 @@ class BacktestPriceTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Unexpected symbol"):
                 load_bars(["SPY"], "2026-11-25", "2026-11-25", Path(tmp) / "p.sqlite3", revision=REV)
 
+    def test_deadline_retries_narrower_exact_keys_at_same_revision(self):
+        def feed(sql):
+            if "ORDER BY date DESC" in sql:
+                return [{"date": "2026-11-27"}]
+            self.assertIn(REV, sql)
+            self.assertNotIn(" BETWEEN ", sql)
+            if "FROM ohlcv" not in sql:
+                self.assertIn("ex_date IN", sql)
+                return []
+            if "date IN ('2026-11-25','" in sql or "date IN ('2026-11-26','" in sql:
+                raise RuntimeError("DoltHub query failed: context deadline exceeded")
+            day = next(d for d in ("2026-11-25", "2026-11-26", "2026-11-27") if d in sql)
+            return [] if day == "2026-11-26" else [dict(raw(day, 10, 11), act_symbol="SPY")]
+        with tempfile.TemporaryDirectory() as tmp:
+            args = (["SPY"], "2026-11-25", "2026-11-27", Path(tmp) / "p.sqlite3")
+            with patch("backtest_prices._query", side_effect=feed):
+                bars, _ = load_bars(*args, revision=REV)
+            with patch("backtest_prices._query", side_effect=AssertionError("unexpected fetch")):
+                replay, _ = load_bars(*args, revision=REV)
+        self.assertEqual(bars, replay)
+        self.assertEqual(list(bars["SPY"]), ["2026-11-25", "2026-11-27"])
+
     def test_total_return_namespace_is_bound_to_revision(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "p.sqlite3"

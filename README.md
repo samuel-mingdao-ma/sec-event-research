@@ -78,6 +78,19 @@ Ten equal-dollar positions enter at the regular-session open. Exit at the close 
 
 The deployment archive and market-data cache live under `~/Library/Application Support/SECEventResearch/data/backtest/`. To rebuild the published-ranking study in a checkout, run `python3 backtest_report.py` with an authenticated GitHub CLI. The publisher rechecks matured windows on its regular 15-minute cycle. Market bars and corporate actions come from **post-no-preference/stocks** under CC BY-SA 4.0. The report records the source revision and publishes the adjusted, aggregated performance under the same license. Use the stored revision with `FILINGDESK_PRICE_REVISION` to reproduce a study. [Price database](https://www.dolthub.com/repositories/post-no-preference/stocks) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
+### Reproduce the historical reconstruction
+
+The historical study applies the December 2026 rules to an October 2026 source sample. It starts with the September 30 Nasdaq/SEC listing directory. Every morning it keeps only ticker and issuer pairs still present in the archived listings available by the cutoff. It uses original SEC filings and dated GDELT news records. The source sample and the live feed have different coverage. Each historical cutoff is simulated, and each included disclosure must already have been public. The downloadable inputs include the scored names, their evidence clocks, SEC document hashes and independently archived news references. [October decision inputs](https://samuel-mingdao-ma.github.io/sec-event-research/data/v1/backtest-replay-inputs.json)
+
+Run the following commands from a checkout to recalculate the historical basket and benchmark returns using the published decisions and the original price vintage.
+
+```sh
+revision=$(python3 -c 'import json; print(json.load(open("docs/data/v1/backtest.json"))["historical"]["price_source"]["revision"])')
+FILINGDESK_PRICE_REVISION="$revision" python3 backtest_report.py --historical-inputs docs/data/v1/backtest-replay-inputs.json
+```
+
+`historical_listing_status.py` reconstructs the daily listing filters. `historical_replay.py` builds the decisions from archived source documents, including originals located with the optional [8-K text screen](validation/screen_historical_8k.py). `historical_news.py` checks candidate headlines against dated GDELT records. To rebuild the evidence and ranked names from the frozen source manifest, run `python3 historical_replay.py --from-study docs/data/v1/backtest-replay-inputs.json`. The source investigation and price measurements are separate steps, so changing a price cannot change the ranked names. [Historical news evidence](validation/historical_news_2026_10.json)
+
 ## Stock search
 
 Search by ticker or company name and select a listing to see its price, absolute and percentage change, a volume chart, and dated news and press releases. Expand the end-of-day trading summary for the closing session’s open, trading range, and reported volume. Each listing has a shareable URL. SEC filing details link back to the issuer’s listings through its CIK. [Example stock profile](https://samuel-mingdao-ma.github.io/sec-event-research/stocks.html?symbol=AAPL)

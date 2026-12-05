@@ -123,27 +123,52 @@ def _blocks(items, size):
         yield items[index:index + size]
 
 
+def _panel_rows(db, revision, table, fields, date_key, group, days):
+    # Exact leading-key probes keep the public SQL engine out of a market-wide
+    # date-range scan. Dolt's primary keys are (date, symbol) for OHLCV and
+    # (symbol, ex_date) for actions. Each date/symbol pair can yield one row.
+    tickers = ",".join("'" + sym + "'" for sym in group)
+    dates = ",".join("'" + day.isoformat() + "'" for day in days)
+    date_filter, ticker_filter = f"{date_key} IN ({dates})", f"act_symbol IN ({tickers})"
+    filters = (date_filter, ticker_filter) if table == "ohlcv" else (ticker_filter, date_filter)
+    sql = (f"SELECT {date_key},act_symbol,{fields} FROM {table} AS OF '{revision}' "
+           f"WHERE {filters[0]} AND {filters[1]} LIMIT {len(group) * len(days) + 1}")
+    try:
+        rows = _cached_query(db, sql)
+    except RuntimeError as exc:
+        if "context deadline exceeded" not in str(exc).lower():
+            raise
+        if len(days) > 1:
+            middle = len(days) // 2
+            parts = [(group, days[:middle]), (group, days[middle:])]
+        elif len(group) > 1:
+            middle = len(group) // 2
+            parts = [(group[:middle], days), (group[middle:], days)]
+        else:
+            raise
+        rows = [row for tickers_part, days_part in parts
+                for row in _panel_rows(db, revision, table, fields, date_key, tickers_part, days_part)]
+        # Persist the successfully recovered full request for offline replay.
+        with db:
+            db.execute("INSERT OR IGNORE INTO price_queries VALUES (?, ?)", (sql, json.dumps(rows)))
+    if len(rows) > len(group) * len(days):
+        raise ValueError("Price response exceeded its requested key set")
+    return rows
+
+
 def _read_panel(db, revision, symbols, start, end):
     bars, dividends, splits = defaultdict(list), defaultdict(dict), defaultdict(dict)
-    # Each table has a unique (date, symbol) pair. Bound every query to <=500
-    # possible rows so an API row limit never drops a trailing ticker or date.
     days = [start + timedelta(days=i) for i in range((end - start).days + 1)]
     for group in _blocks(symbols, 20):
-        tickers = ",".join("'" + ticker + "'" for ticker in group)
-        for block in _blocks(days, MAX_ROWS // len(group)):
+        for block in _blocks(days, 12):
             lower, upper = block[0].isoformat(), block[-1].isoformat()
-            selector = f"AS OF '{revision}' WHERE act_symbol IN ({tickers})"
-            price_sql = (f"SELECT date,act_symbol,open,close,volume FROM ohlcv {selector} "
-                         f"AND date BETWEEN '{lower}' AND '{upper}' LIMIT {MAX_ROWS + 1}")
-            for row in _cached_query(db, price_sql):
+            for row in _panel_rows(db, revision, "ohlcv", "open,close,volume", "date", group, block):
                 if row["act_symbol"] not in group or not lower <= row["date"] <= upper:
                     raise ValueError("Unexpected symbol or date in price response")
                 bars[row["act_symbol"]].append(row)
             for table, fields, values in (("dividend", "amount", dividends),
                                           ("split", "to_factor,for_factor", splits)):
-                sql = (f"SELECT ex_date,act_symbol,{fields} FROM {table} {selector} "
-                       f"AND ex_date BETWEEN '{lower}' AND '{upper}' LIMIT {MAX_ROWS + 1}")
-                for row in _cached_query(db, sql):
+                for row in _panel_rows(db, revision, table, fields, "ex_date", group, block):
                     ticker, day = row["act_symbol"], row["ex_date"]
                     if ticker not in group or not lower <= day <= upper or day in values[ticker]:
                         raise ValueError("Unexpected symbol or date in corporate-action response")

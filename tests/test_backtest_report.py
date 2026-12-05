@@ -71,3 +71,25 @@ class ReportTests(unittest.TestCase):
             fetch.assert_called_once()
         self.assertEqual(frozen["horizons"], live["horizons"])
         self.assertEqual(frozen["cohorts"][0]["outcomes"]["1"]["price_revision"], "v1")
+
+    def test_published_historical_report_matches_its_dated_inputs(self):
+        public = Path(__file__).resolve().parents[1] / "docs/data/v1"
+        inputs = (public / "backtest-replay-inputs.json").read_bytes()
+        historical = json.loads((public / "backtest.json").read_bytes())["historical"]
+        self.assertEqual(historical["input_sha256"], hashlib.sha256(inputs).hexdigest())
+        snapshots = json.loads(inputs)["snapshots"]
+        self.assertEqual(len(historical["cohorts"]), len(snapshots))
+        for cohort, snap in zip(historical["cohorts"], snapshots, strict=True):
+            self.assertEqual(cohort["cutoff_at"], report.utc_text(snap["as_of"]))
+            self.assertIsNone(cohort["published_at"])
+            selected = report.snapshot_holdings(snap, report.instant(snap["as_of"]))
+            self.assertEqual([r["symbol"] for r in selected], [r["symbol"] for r in cohort["holdings"]])
+            for result in cohort["outcomes"].values():
+                if result["status"] == "complete":
+                    self.assertEqual(len(selected), 10)
+                    self.assertAlmostEqual(result["net_return"] - result["spy_return"], result["excess"])
+                    self.assertEqual(result["price_revision"], historical["price_source"]["revision"])
+                else:
+                    self.assertIsNone(result["excess"])
+        for horizon in historical["horizons"]:
+            self.assertEqual(horizon, report.summarize(historical["cohorts"], horizon["sessions"]))

@@ -78,8 +78,20 @@
       ["SPY after costs", values("mean_spy_net_return")],
       ["Completed entries", data.map(h => h.completed)]
     ]));
-    if (data.every(h => h.completed === 0)) {
+    const measured = data.filter(h => h.completed > 0);
+    if (!measured.length) {
       panel.append(el("p", "No completed entries are available to measure outperformance.", "bt-note"));
+    } else {
+      const outcomes = measured.map(h => {
+        const result = h.mean_excess > 0 ? "ahead of SPY" : h.mean_excess < 0 ? "behind SPY" : "level with SPY";
+        return result + " at " + h.sessions + (h.sessions === 1 ? " session" : " sessions");
+      });
+      let result = "After costs, the average basket finished " + outcomes.join(", ") + ".";
+      for (const horizon of measured.filter(h => h.mean_excess > 0 && h.mean_net_return < 0)) {
+        result += " At " + horizon.sessions + (horizon.sessions === 1 ? " session" : " sessions") +
+          ", both the basket and SPY lost value on average.";
+      }
+      panel.append(el("p", result, "bt-note"));
     }
     const coverage = disclosure("Entry counts by status", "bt-coverage");
     coverage.append(matrix(title + " entry counts", horizons, [
@@ -95,13 +107,35 @@
     const reasons = {
       provisional: "The selection can change until the entry cutoff.",
       no_snapshot: "No fresh ranking qualified by this session’s cutoff.",
-      insufficient_names: "Only " + cohort.holdings.length + " names qualified. This entry was skipped."
+      insufficient_names: cohort.holdings.length === 0 ? "No stocks qualified. This entry was skipped." :
+        cohort.holdings.length + (cohort.holdings.length === 1 ? " stock qualified." : " stocks qualified.") + " This entry was skipped."
     };
     if (reasons[cohort.status]) view.append(el("p", reasons[cohort.status], "bt-cohort-note"));
     if (cohort.holdings.length) {
       const holdings = el("p", null, "bt-holdings");
       holdings.append(el("strong", "Rank order  "), cohort.holdings.map(h => h.symbol).join(" · "));
       view.append(holdings);
+    }
+    if (historical && cohort.holdings.some(h => h.evidence?.length)) {
+      const evidence = disclosure("Disclosures behind this ranking", "bt-coverage");
+      const list = el("ol");
+      for (const holding of cohort.holdings) {
+        const row = el("li");
+        row.append(el("strong", holding.symbol + " "));
+        for (const [i, event] of (holding.evidence || []).entries()) {
+          const original = link(event.title, event.url);
+          if (original) {
+            if (i) row.append(" · ");
+            row.append(original);
+            const observed = el("time", " · " + timestamp.format(new Date(event.available_at)), "bt-evidence-time");
+            observed.dateTime = event.available_at;
+            row.append(observed);
+          }
+        }
+        list.append(row);
+      }
+      evidence.append(list);
+      view.append(evidence);
     }
     const clocks = [];
     if (cohort.ranking_as_of) clocks.push((historical ? "Signals as of " : "Scored ") + timestamp.format(new Date(cohort.ranking_as_of)));
@@ -160,7 +194,9 @@
   }
 
   function provenance(study, priceSource) {
-    const detail = disclosure("Data sources", "bt-source-details");
+    const detail = disclosure(study.scope ? "Coverage and data sources" : "Data sources", "bt-source-details");
+    if (study.scope) detail.append(el("p", study.scope, "bt-scope"));
+    if (study.universe) detail.append(el("p", study.universe, "bt-scope"));
     const refs = el("div", null, "bt-links");
     for (const source of study.sources || []) {
       const a = link(source.label, source.url);
@@ -187,13 +223,23 @@
       return;
     }
     const fragment = document.createDocumentFragment();
-    if (historical && study.scope) fragment.append(el("p", study.scope, "bt-scope"));
-    if (historical && study.universe) fragment.append(el("p", study.universe, "bt-scope"));
+    if (historical) fragment.append(el("p", study.coverage_summary || study.scope, "bt-scope"));
     if (study.cohorts.length || (study.first_session && study.last_session)) {
       const first = study.first_session || study.cohorts[0].entry_date;
       const last = study.last_session || study.cohorts[study.cohorts.length - 1].entry_date;
       const dates = first === last ? "Entry session " + first : "Entry sessions " + first + " – " + last;
       fragment.append(el("p", dates, "bt-period"));
+      if (historical) {
+        const formed = study.cohorts.filter(c => c.status === "formed");
+        const unique = new Set(formed.flatMap(c => c.holdings.map(h => h.symbol))).size;
+        let sample = formed.length + " of " + study.cohorts.length + " entry dates produced a full basket.";
+        if (formed.length) {
+          sample += " The baskets held " + unique + " distinct stocks";
+          sample += formed.length > 1 ? " and entered between " + formed[0].entry_date + " and " +
+            formed[formed.length - 1].entry_date + "." : ".";
+        }
+        fragment.append(el("p", sample, "bt-scope"));
+      }
     }
     const grid = el("div", null, "bt-study-grid");
     grid.append(overview(study, title), history(study, id, historical));

@@ -23,17 +23,17 @@
       <p>How did the ten highest-ranked stocks perform against SPY after trading costs?</p>
       <div class="bt-meta"><span>Report as of <time id="report-time">…</time></span><a href="./data/v1/backtest.json">Download results (JSON)</a></div>
     </header>
-    <nav class="bt-jumps" aria-label="Report sections"><a href="#published">Published rankings</a><a href="#historical">Historical reconstruction</a><a href="#methodology">Method</a></nav>
+    <nav class="bt-jumps" aria-label="Report sections"><a href="#historical">Historical reconstruction</a><a href="#published">Published rankings</a><a href="#methodology">Method</a></nav>
     <p id="report-status" role="status">Loading results…</p>
+    <section class="bt-study" id="historical" aria-labelledby="historical-title">
+      <h2 id="historical-title">Historical reconstruction</h2>
+      <p class="bt-description">These rankings apply rules developed in December 2026 to source records available at each historical cutoff.</p>
+      <div id="historical-results"></div>
+    </section>
     <section class="bt-study" id="published" aria-labelledby="published-title">
       <h2 id="published-title">Published rankings</h2>
       <p class="bt-description">Each entry uses the latest ranking that was publicly available on this site by 9:15 a.m. Eastern.</p>
       <div id="live-results"></div>
-    </section>
-    <section class="bt-study" id="historical" aria-labelledby="historical-title">
-      <h2 id="historical-title">Historical reconstruction</h2>
-      <p class="bt-description">These rankings were reconstructed after the study period from dated source records.</p>
-      <div id="historical-results"></div>
     </section>
     <section class="bt-study" id="methodology" aria-labelledby="method-title">
       <h2 id="method-title">How returns are measured</h2>
