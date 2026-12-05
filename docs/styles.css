@@ -126,3 +126,5 @@ footer{border-top:1px solid var(--rule);font-size:.76rem;color:var(--muted)}
   .inspector dt{max-width:46%}
   .metrics dt{line-height:1.35}
 }
+
+.home-lookup{display:flex;gap:7px;max-width:385px;margin:12px 0}.home-lookup .source-btn{white-space:nowrap}.stock-profile-link{display:block;margin:10px 0 0;font-size:.82rem;color:var(--forest);text-decoration:underline;text-underline-offset:3px}

@@ -1,6 +1,6 @@
 # Filing Desk
 
-[Open the research desk](https://samuel-mingdao-ma.github.io/sec-event-research/) · [View the public JSON snapshot](https://samuel-mingdao-ma.github.io/sec-event-research/data/v1/snapshot.json)
+[Open the research desk](https://samuel-mingdao-ma.github.io/sec-event-research/) · [Search US stocks](https://samuel-mingdao-ma.github.io/sec-event-research/stocks.html) · [View the public JSON snapshot](https://samuel-mingdao-ma.github.io/sec-event-research/data/v1/snapshot.json)
 
 Filing Desk tracks US SEC filings and changes in full-year revenue guidance. Explore time-stamped filings, compare reported ranges, and follow each observation to its original SEC document.
 
@@ -47,6 +47,14 @@ python3 publish_snapshot.py status
 ```
 
 The publisher checks every 15 minutes and updates the JSON file only when its public data changes. Run `python3 publish_snapshot.py stop` to stop these updates independently. The published site remains accessible.
+
+## Stock search
+
+Search by ticker or company name and select a listing to see its price, absolute and percentage change, a volume chart, and dated news and press releases. Expand the end-of-day trading summary for the closing session’s open, trading range, and reported volume. Each listing has a shareable URL. SEC filing details link back to the issuer’s listings through its CIK. [Example stock profile](https://samuel-mingdao-ma.github.io/sec-event-research/stocks.html?symbol=AAPL)
+
+The public directory at `docs/data/v1/stocks.json` combines Nasdaq Trader listings with SEC issuer identifiers. It covers common equity, share classes, and depositary receipts on Nasdaq, NYSE, NYSE American, NYSE Arca, Cboe BZX and the Texas Stock Exchange. For Texas-listed stocks, verified secondary TradingView symbols are matched by issuer and share class. The listing shown above the chart comes from Nasdaq Trader. External market-data cards may still display a former venue. ETF, debt, preferred stock and test issue filters use the source’s flags and security descriptions. The directory’s `as_of` is the Nasdaq Trader file creation time in UTC. The publisher checks it daily while the host is running. To rebuild it locally, run `python3 stock_directory.py`. [Nasdaq Trader symbol directory](https://www.nasdaqtrader.com/Trader.aspx?id=SymbolDirDefs) · [SEC ticker and exchange mappings](https://www.sec.gov/files/company_tickers_exchange.json)
+
+Press Release Feed supplies dated English-language releases mentioning the selected ticker and links each headline to its source page. Its ticker index covers about 3,000 US-listed companies. TradingView supplies the market display and symbol-specific Top Stories directly to visitors’ browsers. A D next to a price indicates delayed data. Trading venue and delay vary by instrument. Quotelinks supplies a separate end-of-day summary with its trading date where available. Curated headlines can be sparse or older, and each profile links to the full company news page. Embedded quotes and headlines are for viewing. The local historical research database collects SEC filings. [Widget market coverage](https://www.tradingview.com/widget-docs/markets/north-america/) · [TradingView widget integrations](https://www.tradingview.com/widget-docs/tutorials/iframe/build-page/widget-integration/) · [Press Release Feed coverage](https://pressreleasefeed.org/docs) · [Quotelinks end-of-day data](https://www.quotelinks.com/widgets/stockcard.html)
 
 ## Coverage and timestamps
 

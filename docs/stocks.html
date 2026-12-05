@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta name="description" content="Find a US-listed stock and explore its price, trading volume, company news, and SEC filings.">
+  <title>Stock search · Filing Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./stocks.css">
+  <script src="./market.js" defer></script>
+  <script src="./company-news.js" defer></script>
+  <script src="./stocks.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#stock-input">Skip to stock search</a>
+  <header class="header"><div class="frame header-inner">
+    <a class="brand" href="./" aria-label="Filing Desk home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Filing Desk</a>
+    <nav class="site-nav" aria-label="Site navigation"><a href="./">Filing monitor</a><a href="./stocks.html" aria-current="page">Stock search</a></nav>
+  </div></header>
+  <main class="frame stock-page">
+    <section class="stock-intro" aria-labelledby="page-title">
+      <div><h1 id="page-title">Stock search</h1><p>Explore prices, trading volume and news for US-listed stocks.</p></div>
+      <form id="stock-form" role="search" aria-label="Find a stock" autocomplete="off">
+        <label for="stock-input">Ticker or company name</label>
+        <div class="stock-lookup">
+          <div class="search-wrap"><span class="search-icon" aria-hidden="true"></span>
+            <input id="stock-input" name="q" type="search" placeholder="e.g. AAPL or Apple" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="stock-options" spellcheck="false" disabled>
+          </div>
+          <button class="lookup-submit" type="submit" disabled>Search</button>
+          <ul role="listbox" aria-label="Matching stocks" id="stock-options" hidden></ul>
+        </div>
+        <p id="directory-note" class="directory-note">Loading the stock directory…</p>
+        <p class="sr-only" id="match-count" aria-live="polite"></p>
+      </form>
+    </section>
+    <section id="search-message" class="stock-message" hidden aria-live="polite"></section>
+    <article id="stock-profile" aria-labelledby="stock-name" hidden>
+      <header class="profile-heading">
+        <div><p class="listing-id"><strong id="stock-ticker"></strong><span id="stock-exchange"></span></p><h2 id="stock-name"></h2></div>
+        <a class="issuer-filings" id="issuer-filings" target="_blank" rel="noopener noreferrer" hidden>Company filings on EDGAR ↗</a>
+      </header>
+      <div class="stock-panels">
+        <section aria-labelledby="market-heading"><h3 id="market-heading">Market data</h3><div id="market-panel"></div></section>
+        <section aria-labelledby="news-heading"><h3 id="news-heading">Company news</h3><div id="news-panel"></div></section>
+      </div>
+    </article>
+    <noscript><p>Enable JavaScript to search for stocks and load market data and news.</p></noscript>
+  </main>
+  <footer><div class="frame footer-inner"><span>Filing Desk</span><a href="./">SEC filing monitor</a></div></footer>
+</body>
+</html>

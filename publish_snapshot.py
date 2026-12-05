@@ -1,7 +1,8 @@
 """Publish the collector's public v1 snapshot to a GitHub Pages repository."""
 import argparse
 import base64
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -13,12 +14,14 @@ import sys
 import tempfile
 import time
 from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
 SOURCE = Path(__file__).resolve().parent
 SUPPORT = Path.home() / "Library/Application Support/SECEventResearch"
 RUNTIME = SUPPORT / "publisher"
 DATABASE = SUPPORT / "data/filings.sqlite3"
 PUBLIC_FILE = "docs/data/v1/snapshot.json"
+DIRECTORY_FILE = "docs/data/v1/stocks.json"
 LABEL = "local.sec-event-research.publisher"
 PLIST = Path.home() / "Library/LaunchAgents" / f"{LABEL}.plist"
 DOMAIN = f"gui/{os.getuid()}"
@@ -85,12 +88,27 @@ def gh_api(gh, endpoint, body=None, jq=None):
     return json.loads(result.stdout)
 
 
-def publish(repo, branch, gh, database, check_only):
+def check_repository(repo, branch, gh):
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
         raise PublishError("Expected GitHub owner/repository.")
     info = gh_api(gh, f"repos/{repo}", jq="{full_name,default_branch,private,archived}")
     if info["full_name"].casefold() != repo.casefold() or info["default_branch"] != branch or info["private"] or info["archived"]:
         raise PublishError("Expected the configured active public repository and default branch.")
+
+
+def write_asset(gh, endpoint, branch, sha, content, message):
+    actor = gh_api(gh, "user", jq="{login,id}")
+    identity = {"name": actor["login"], "email": f"{actor['id']}+{actor['login']}@users.noreply.github.com"}
+    result = gh_api(gh, endpoint, {
+        "message": message, "branch": branch, "sha": sha,
+        "content": base64.b64encode(content).decode("ascii"),
+        "author": identity, "committer": identity,
+    })
+    return result["commit"]["sha"][:12]
+
+
+def publish(repo, branch, gh, database, check_only):
+    check_repository(repo, branch, gh)
     endpoint = f"repos/{repo}/contents/{PUBLIC_FILE}"
     file = gh_api(gh, f"{endpoint}?ref={quote(branch, safe='')}")
     if file.get("type") != "file" or file.get("path") != PUBLIC_FILE or file.get("encoding") != "base64":
@@ -111,17 +129,110 @@ def publish(repo, branch, gh, database, check_only):
         return "Public snapshot is current."
     if check_only:
         return "A newer snapshot is available (checked without writing)."
-    actor = gh_api(gh, "user", jq="{login,id}")
-    identity = {"name": actor["login"], "email": f"{actor['id']}+{actor['login']}@users.noreply.github.com"}
-    result = gh_api(gh, endpoint, {
-        "message": "Update public SEC filing snapshot",
-        "branch": branch,
-        "sha": file["sha"],
-        "content": base64.b64encode(content).decode("ascii"),
-        "author": identity,
-        "committer": identity,
-    })
-    return "Published snapshot: " + result["commit"]["sha"][:12]
+    return "Published snapshot: " + write_asset(
+        gh, endpoint, branch, file["sha"], content, "Update public SEC filing snapshot")
+
+
+def directory_metadata(content):
+    data = json.loads(content)
+    if not isinstance(data, dict) or not isinstance(data.get("stocks"), list) or not data["stocks"]:
+        raise PublishError("Expected a nonempty stock directory.")
+    if data.get("source") != "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqtraded.txt":
+        raise PublishError("Unexpected stock directory source.")
+    symbols = set()
+    mapped = 0
+    for row in data["stocks"]:
+        if not isinstance(row, dict) or not all(isinstance(row.get(k), str) and row[k].strip()
+                for k in ("symbol", "name", "exchange")) or not {"cik", "tv_symbol"} <= row.keys():
+            raise PublishError("Invalid stock directory entry.")
+        chart = row["tv_symbol"]
+        if chart is not None and (not isinstance(chart, str) or not re.fullmatch(r"[A-Z0-9_]+:[A-Z0-9][A-Z0-9._-]*", chart)):
+            raise PublishError("Invalid stock directory chart symbol.")
+        if row["symbol"] in symbols:
+            raise PublishError("Duplicate symbol in stock directory.")
+        symbols.add(row["symbol"])
+        if row["cik"] is not None:
+            if not isinstance(row["cik"], str) or not re.fullmatch(r"[0-9]{10}", row["cik"]):
+                raise PublishError("Invalid stock directory CIK.")
+            mapped += 1
+    return timestamp(data.get("as_of")), len(symbols), mapped
+
+
+def publish_directory(repo, branch, gh, check_only):
+    check_repository(repo, branch, gh)
+    endpoint = f"repos/{repo}/contents/{DIRECTORY_FILE}"
+    file = gh_api(gh, f"{endpoint}?ref={quote(branch, safe='')}")
+    if file.get("type") != "file" or file.get("path") != DIRECTORY_FILE or not re.fullmatch(r"[a-f0-9]{40}", file.get("sha", "")):
+        raise PublishError("Expected the existing public stock directory.")
+    with tempfile.TemporaryDirectory(prefix="sec-stock-directory-") as temporary:
+        output = Path(temporary) / "stocks.json"
+        result = subprocess.run([sys.executable, str(SOURCE / "stock_directory.py"), "--output", str(output)],
+                                capture_output=True, timeout=120)
+        if result.returncode:
+            raise PublishError("The stock directory source refresh failed.")
+        content = output.read_bytes()
+    as_of, size, mapped = directory_metadata(content)
+    # GitHub's contents API returns the SHA-1 of the Git blob, including its header.
+    blob_sha = hashlib.sha1(f"blob {len(content)}\0".encode("ascii") + content).hexdigest()
+    if blob_sha == file["sha"]:
+        return f"Stock directory is current ({size:,} listings)."
+    # Above 1 MB the contents API includes the SHA but omits the body.
+    previous = file if file.get("encoding") == "base64" else gh_api(gh, f"repos/{repo}/git/blobs/{file['sha']}")
+    if previous.get("encoding") != "base64" or not isinstance(previous.get("content"), str):
+        raise PublishError("Could not read the current public stock directory.")
+    public_date, public_size, public_mapped = directory_metadata(base64.b64decode("".join(previous["content"].split()), validate=True))
+    if as_of < public_date:
+        raise PublishError("Source listing date predates the public directory.")
+    if size < public_size * 0.8 or mapped < public_mapped * 0.8:
+        raise PublishError("Directory refresh lost over 20% of listings or SEC mappings.")
+    if check_only:
+        return f"Stock directory update available ({size:,} listings, checked without writing)."
+    commit = write_asset(gh, endpoint, branch, file["sha"], content, "Update public stock directory")
+    return f"Published stock directory ({size:,} listings): {commit}"
+
+
+def scheduled_directory(repo, branch, gh, check_only=False, *, state_dir=RUNTIME, now=None):
+    if check_only:
+        return publish_directory(repo, branch, gh, True)
+    now = now or datetime.now(timezone.utc)
+    # Start the daily cycle at 5 a.m. Eastern, after overnight listing updates.
+    cycle = (now.astimezone(ZoneInfo("America/New_York")) - timedelta(hours=5)).date()
+    key = hashlib.sha256(f"{repo.casefold()}\n{branch}".encode()).hexdigest()[:16]
+    state_dir.mkdir(parents=True, exist_ok=True)
+    marker = state_dir / f"directory-{key}.state"
+    try:
+        state = marker.read_text().splitlines()
+    except FileNotFoundError:
+        state = []
+    if state == ["done", str(cycle)]:
+        return None
+    if len(state) == 2 and state[0] == "attempt":
+        if now < timestamp(state[1]) + timedelta(hours=1):
+            return None
+    def save(status, value):
+        with tempfile.NamedTemporaryFile(mode="w", dir=state_dir, delete=False) as f:
+            f.write(f"{status}\n{value}\n")
+        Path(f.name).replace(marker)
+    save("attempt", now.isoformat())
+    message = publish_directory(repo, branch, gh, False)
+    save("done", cycle)
+    return message
+
+
+def run(repo, branch, gh, db, check_only):
+    errors = []
+    try:
+        print(publish(repo, branch, gh, db.resolve(strict=True), check_only))
+    except (PublishError, OSError, ValueError, subprocess.SubprocessError) as error:
+        errors.append(f"Filing snapshot: {error}")
+    try:
+        status = scheduled_directory(repo, branch, gh, check_only)
+        if status:
+            print(status)
+    except (PublishError, OSError, ValueError, subprocess.SubprocessError) as error:
+        errors.append(f"Stock directory: {error}")
+    if errors:
+        raise PublishError("\n".join(errors))
 
 
 def loaded():
@@ -148,7 +259,7 @@ def install(repo, branch, gh, database):
     logs = SUPPORT / "logs"
     logs.mkdir(parents=True, exist_ok=True)
     PLIST.parent.mkdir(parents=True, exist_ok=True)
-    for filename in ("publish_snapshot.py", "public_snapshot.py", "store.py"):
+    for filename in ("publish_snapshot.py", "public_snapshot.py", "store.py", "stock_directory.py", "secsource.py"):
         destination = RUNTIME / filename
         temporary = destination.with_suffix(".tmp")
         shutil.copyfile(SOURCE / filename, temporary)
@@ -190,11 +301,11 @@ def main():
     gh = args.gh.expanduser().absolute()
     if not os.access(gh, os.X_OK):
         raise PublishError("GitHub CLI executable is unavailable.")
-    db = args.db.expanduser().resolve(strict=True)
+    db = args.db.expanduser()
     if args.action == "install":
-        print(install(args.repo, args.branch, gh, db))
+        print(install(args.repo, args.branch, gh, db.resolve(strict=True)))
     else:
-        print(publish(args.repo, args.branch, gh, db, check_only=args.action == "check"))
+        run(args.repo, args.branch, gh, db, check_only=args.action == "check")
 
 
 if __name__ == "__main__":

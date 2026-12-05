@@ -135,6 +135,12 @@ function showDetail(row) {
   }
   const source=officialLink(row.sec_url,"Read SEC filing","source-btn");if(source) detail.append(source);
   const prior=officialLink(row.prior_sec_url,"Prior SEC filing","prior-link");if(prior) detail.append(prior);
+  const issuer = /^https:\/\/www\.sec\.gov\/Archives\/edgar\/data\/(\d+)\//i.exec(row.sec_url || "");
+  if (issuer) {
+    const link = el("a", "Find this issuer’s stock", "stock-profile-link");
+    link.href = "./stocks.html?" + new URLSearchParams({cik:issuer[1], q:row.company || ""});
+    detail.append(link);
+  }
 }
 function filteredRows() {
   const cur=state[current], q=cur.query.toLocaleLowerCase().trim();

@@ -15,7 +15,7 @@
   <header class="header">
     <div class="frame header-inner">
       <a class="brand" href="./" aria-label="Filing Desk home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Filing Desk</a>
-      <nav class="site-nav" aria-label="Site navigation"><a href="#method">Validation</a><a id="repo-link" hidden>GitHub</a></nav>
+      <nav class="site-nav" aria-label="Site navigation"><a href="./stocks.html">Stock search</a><a href="#method">Validation</a><a id="repo-link" hidden>GitHub</a></nav>
     </div>
   </header>
 
@@ -24,6 +24,7 @@
       <div>
         <h1 id="headline">SEC filing monitor</h1>
         <p>Track changes in full-year revenue guidance and read the original SEC filings.</p>
+        <form class="home-lookup" action="./stocks.html" role="search" aria-label="Find a stock"><label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><input type="search" name="q" aria-label="Stock ticker or company name" placeholder="Ticker or company name" required></label><button class="source-btn" type="submit">Search stocks</button></form>
         <div class="freshness"><span>Snapshot updated</span><time id="generated-at">Loading</time><button id="refresh" class="refresh" type="button" aria-label="Reload public snapshot" title="Reload public snapshot">↻</button></div>
       </div>
       <figure class="distribution" aria-labelledby="chart-caption">
