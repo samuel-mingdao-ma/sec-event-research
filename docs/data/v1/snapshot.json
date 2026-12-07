@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "VIRCO MFG CORPORATION",
+      "form": "8-K",
+      "accession": "0001628280-26-077670",
+      "accepted_at": "2026-12-07T19:29:11.000Z",
+      "first_seen_at": "2026-12-07T19:30:23.090Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/0001628280-26-077670-index.htm"
+    },
+    {
       "company": "Goldman Sachs Real Estate Finance Trust Inc",
       "form": "8-K",
       "accession": "0001193125-26-489473",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-07T13:00:16.000Z",
       "first_seen_at": "2026-12-07T13:04:53.684Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/0001193125-26-488929-index.htm"
-    },
-    {
-      "company": "Strive, Inc.",
-      "form": "8-K",
-      "accession": "0001628280-26-077537",
-      "accepted_at": "2026-12-07T12:59:30.000Z",
-      "first_seen_at": "2026-12-07T13:04:53.684Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/0001628280-26-077537-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T19:14:34.294Z",
-  "latest_poll_at": "2026-12-07T19:14:22.912Z"
+  "generated_at": "2026-12-07T19:44:53.347Z",
+  "latest_poll_at": "2026-12-07T19:44:25.800Z"
 }
