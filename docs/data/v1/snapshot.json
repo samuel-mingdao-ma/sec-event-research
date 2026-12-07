@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Goldman Sachs Real Estate Finance Trust Inc",
+      "form": "8-K",
+      "accession": "0001193125-26-489473",
+      "accepted_at": "2026-12-07T19:10:14.000Z",
+      "first_seen_at": "2026-12-07T19:11:25.452Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2027537/000119312526489473/0001193125-26-489473-index.htm"
+    },
+    {
+      "company": "Next Technology Holding Inc.",
+      "form": "8-K",
+      "accession": "0001213900-26-127192",
+      "accepted_at": "2026-12-07T19:05:47.000Z",
+      "first_seen_at": "2026-12-07T19:06:20.814Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1784970/000121390026127192/0001213900-26-127192-index.htm"
+    },
+    {
       "company": "ELDORADO GOLD CORP /FI",
       "form": "6-K",
       "accession": "0001104659-26-135137",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-07T12:59:30.000Z",
       "first_seen_at": "2026-12-07T13:04:53.684Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/0001628280-26-077537-index.htm"
-    },
-    {
-      "company": "BTQ Technologies Corp.",
-      "form": "6-K",
-      "accession": "0001279569-26-001123",
-      "accepted_at": "2026-12-07T12:50:45.000Z",
-      "first_seen_at": "2026-12-07T12:55:39.433Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1821866/000127956926001123/0001279569-26-001123-index.htm"
-    },
-    {
-      "company": "Arxis, Inc.",
-      "form": "8-K",
-      "accession": "0000950103-26-018885",
-      "accepted_at": "2026-12-07T12:43:43.000Z",
-      "first_seen_at": "2026-12-07T12:45:35.970Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2093536/000095010326018885/0000950103-26-018885-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T18:59:23.897Z",
-  "latest_poll_at": "2026-12-07T18:59:20.286Z"
+  "generated_at": "2026-12-07T19:14:34.294Z",
+  "latest_poll_at": "2026-12-07T19:14:22.912Z"
 }
