@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "POWER SOLUTIONS INTERNATIONAL, INC.",
+      "form": "8-K",
+      "accession": "0001193125-26-489271",
+      "accepted_at": "2026-12-07T17:49:48.000Z",
+      "first_seen_at": "2026-12-07T17:50:19.605Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526489271/0001193125-26-489271-index.htm"
+    },
+    {
       "company": "ELI LILLY & Co",
       "form": "8-K",
       "accession": "0000059478-26-000127",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-07T12:23:46.000Z",
       "first_seen_at": "2026-12-07T12:45:35.970Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1141197/000165495426010386/0001654954-26-010386-index.htm"
-    },
-    {
-      "company": "Boundless Bio, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-488904",
-      "accepted_at": "2026-12-07T12:23:44.000Z",
-      "first_seen_at": "2026-12-07T12:45:35.970Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526488904/0001193125-26-488904-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T17:43:29.114Z",
-  "latest_poll_at": "2026-12-07T17:43:13.776Z"
+  "generated_at": "2026-12-07T17:58:39.110Z",
+  "latest_poll_at": "2026-12-07T17:58:16.130Z"
 }
