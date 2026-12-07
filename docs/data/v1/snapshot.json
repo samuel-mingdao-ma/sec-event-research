@@ -2,6 +2,38 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Applied Digital Corp.",
+      "form": "8-K",
+      "accession": "0001493152-26-055548",
+      "accepted_at": "2026-12-07T17:25:46.000Z",
+      "first_seen_at": "2026-12-07T17:27:17.526Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/0001493152-26-055548-index.htm"
+    },
+    {
+      "company": "CLEAN HARBORS INC",
+      "form": "8-K",
+      "accession": "0000822818-26-000050",
+      "accepted_at": "2026-12-07T17:21:52.000Z",
+      "first_seen_at": "2026-12-07T17:23:18.304Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/822818/000082281826000050/0000822818-26-000050-index.htm"
+    },
+    {
+      "company": "VODAFONE GROUP PUBLIC LTD CO",
+      "form": "6-K",
+      "accession": "0001654954-26-010399",
+      "accepted_at": "2026-12-07T17:14:01.000Z",
+      "first_seen_at": "2026-12-07T17:15:18.032Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010399/0001654954-26-010399-index.htm"
+    },
+    {
+      "company": "ArcelorMittal",
+      "form": "6-K",
+      "accession": "0001243429-26-000117",
+      "accepted_at": "2026-12-07T17:12:52.000Z",
+      "first_seen_at": "2026-12-07T17:13:21.706Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000117/0001243429-26-000117-index.htm"
+    },
+    {
       "company": "ESTEE LAUDER COMPANIES INC",
       "form": "8-K",
       "accession": "0001001250-26-000073",
@@ -768,38 +800,6 @@
       "accepted_at": "2026-12-07T12:09:31.000Z",
       "first_seen_at": "2026-12-07T12:11:59.580Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000081/0000885725-26-000081-index.htm"
-    },
-    {
-      "company": "SM Energy Co",
-      "form": "8-K",
-      "accession": "0000893538-26-000159",
-      "accepted_at": "2026-12-07T12:09:06.000Z",
-      "first_seen_at": "2026-12-07T12:11:59.580Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/893538/000089353826000159/0000893538-26-000159-index.htm"
-    },
-    {
-      "company": "BKV Corp",
-      "form": "8-K",
-      "accession": "0001104659-26-135008",
-      "accepted_at": "2026-12-07T12:07:25.000Z",
-      "first_seen_at": "2026-12-07T12:11:59.580Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/0001104659-26-135008-index.htm"
-    },
-    {
-      "company": "MERIT MEDICAL SYSTEMS INC",
-      "form": "8-K",
-      "accession": "0000856982-26-000054",
-      "accepted_at": "2026-12-07T12:06:38.000Z",
-      "first_seen_at": "2026-12-07T12:11:59.580Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000054/0000856982-26-000054-index.htm"
-    },
-    {
-      "company": "OPEN TEXT CORP",
-      "form": "8-K",
-      "accession": "0001002638-26-000105",
-      "accepted_at": "2026-12-07T12:05:21.000Z",
-      "first_seen_at": "2026-12-07T12:11:59.580Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1002638/000100263826000105/0001002638-26-000105-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T17:13:03.948Z",
-  "latest_poll_at": "2026-12-07T17:12:19.803Z"
+  "generated_at": "2026-12-07T17:28:17.449Z",
+  "latest_poll_at": "2026-12-07T17:27:21.917Z"
 }
