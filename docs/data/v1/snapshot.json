@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "HSBC HOLDINGS PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010406",
+      "accepted_at": "2026-12-07T18:17:00.000Z",
+      "first_seen_at": "2026-12-07T18:18:23.114Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010406/0001654954-26-010406-index.htm"
+    },
+    {
+      "company": "British American Tobacco p.l.c.",
+      "form": "6-K",
+      "accession": "0000950157-26-001321",
+      "accepted_at": "2026-12-07T18:14:26.000Z",
+      "first_seen_at": "2026-12-07T18:15:39.299Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1303523/000095015726001321/0000950157-26-001321-index.htm"
+    },
+    {
+      "company": "SEI INVESTMENTS CO",
+      "form": "8-K",
+      "accession": "0000350894-26-000061",
+      "accepted_at": "2026-12-07T18:14:22.000Z",
+      "first_seen_at": "2026-12-07T18:15:23.509Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/350894/000035089426000061/0000350894-26-000061-index.htm"
+    },
+    {
       "company": "Feel The World, Inc.",
       "form": "8-K",
       "accession": "0001079973-26-001590",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-07T12:30:29.000Z",
       "first_seen_at": "2026-12-07T12:45:35.970Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1746109/000110465926135015/0001104659-26-135015-index.htm"
-    },
-    {
-      "company": "BlossomHill Therapeutics, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-488908",
-      "accepted_at": "2026-12-07T12:30:08.000Z",
-      "first_seen_at": "2026-12-07T12:45:35.970Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526488908/0001193125-26-488908-index.htm"
-    },
-    {
-      "company": "Optimi Health Corp.",
-      "form": "6-K",
-      "accession": "0001171843-26-007930",
-      "accepted_at": "2026-12-07T12:30:03.000Z",
-      "first_seen_at": "2026-12-07T12:45:38.320Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2027329/000117184326007930/0001171843-26-007930-index.htm"
-    },
-    {
-      "company": "SPACE EXPLORATION TECHNOLOGIES CORP",
-      "form": "8-K",
-      "accession": "0001628280-26-077534",
-      "accepted_at": "2026-12-07T12:28:24.000Z",
-      "first_seen_at": "2026-12-07T12:45:35.970Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/0001628280-26-077534-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T18:13:49.430Z",
-  "latest_poll_at": "2026-12-07T18:13:17.477Z"
+  "generated_at": "2026-12-07T18:29:01.051Z",
+  "latest_poll_at": "2026-12-07T18:28:23.017Z"
 }
