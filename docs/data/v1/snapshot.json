@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Feel The World, Inc.",
+      "form": "8-K",
+      "accession": "0001079973-26-001590",
+      "accepted_at": "2026-12-07T18:04:18.000Z",
+      "first_seen_at": "2026-12-07T18:05:16.058Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1690455/000107997326001590/0001079973-26-001590-index.htm"
+    },
+    {
+      "company": "ESPEY MFG & ELECTRONICS CORP",
+      "form": "8-K",
+      "accession": "0002077096-26-000373",
+      "accepted_at": "2026-12-07T17:58:02.000Z",
+      "first_seen_at": "2026-12-07T17:59:14.373Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/33533/000207709626000373/0002077096-26-000373-index.htm"
+    },
+    {
       "company": "POWER SOLUTIONS INTERNATIONAL, INC.",
       "form": "8-K",
       "accession": "0001193125-26-489271",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-07T12:28:24.000Z",
       "first_seen_at": "2026-12-07T12:45:35.970Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/0001628280-26-077534-index.htm"
-    },
-    {
-      "company": "Nauticus Robotics, Inc.",
-      "form": "8-K",
-      "accession": "0001849820-26-000180",
-      "accepted_at": "2026-12-07T12:26:39.000Z",
-      "first_seen_at": "2026-12-07T12:45:35.970Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000180/0001849820-26-000180-index.htm"
-    },
-    {
-      "company": "PEDEVCO CORP",
-      "form": "8-K",
-      "accession": "0001654954-26-010386",
-      "accepted_at": "2026-12-07T12:23:46.000Z",
-      "first_seen_at": "2026-12-07T12:45:35.970Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1141197/000165495426010386/0001654954-26-010386-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T17:58:39.110Z",
-  "latest_poll_at": "2026-12-07T17:58:16.130Z"
+  "generated_at": "2026-12-07T18:13:49.430Z",
+  "latest_poll_at": "2026-12-07T18:13:17.477Z"
 }
