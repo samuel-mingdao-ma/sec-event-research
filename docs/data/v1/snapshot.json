@@ -2,6 +2,118 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "AgEagle Aerial Systems Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-055711",
+      "accepted_at": "2026-12-07T22:30:38.000Z",
+      "first_seen_at": "2026-12-07T22:31:46.891Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226055711/0001493152-26-055711-index.htm"
+    },
+    {
+      "company": "LOWES COMPANIES INC",
+      "form": "8-K",
+      "accession": "0000060667-26-000134",
+      "accepted_at": "2026-12-07T22:30:15.000Z",
+      "first_seen_at": "2026-12-07T22:31:46.891Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000134/0000060667-26-000134-index.htm"
+    },
+    {
+      "company": "ELTEK LTD",
+      "form": "6-K",
+      "accession": "0001178913-26-005572",
+      "accepted_at": "2026-12-07T22:29:55.000Z",
+      "first_seen_at": "2026-12-07T22:30:45.683Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1024672/000117891326005572/0001178913-26-005572-index.htm"
+    },
+    {
+      "company": "ACE GREEN HOLDINGS, INC.",
+      "form": "8-K",
+      "accession": "0001753926-26-002347",
+      "accepted_at": "2026-12-07T22:27:46.000Z",
+      "first_seen_at": "2026-12-07T22:28:43.964Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1882198/000175392626002347/0001753926-26-002347-index.htm"
+    },
+    {
+      "company": "Brookfield Corp Ltd.",
+      "form": "6-K",
+      "accession": "0001104659-26-135293",
+      "accepted_at": "2026-12-07T22:27:07.000Z",
+      "first_seen_at": "2026-12-07T22:27:44.400Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926135293/0001104659-26-135293-index.htm"
+    },
+    {
+      "company": "Microbot Medical Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-055704",
+      "accepted_at": "2026-12-07T22:25:18.000Z",
+      "first_seen_at": "2026-12-07T22:26:43.744Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/883975/000149315226055704/0001493152-26-055704-index.htm"
+    },
+    {
+      "company": "HOOKER FURNISHINGS Corp",
+      "form": "8-K",
+      "accession": "0001171843-26-007945",
+      "accepted_at": "2026-12-07T22:25:18.000Z",
+      "first_seen_at": "2026-12-07T22:26:43.744Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007945/0001171843-26-007945-index.htm"
+    },
+    {
+      "company": "RESEARCH FRONTIERS INC",
+      "form": "8-K",
+      "accession": "0001493152-26-055703",
+      "accepted_at": "2026-12-07T22:25:17.000Z",
+      "first_seen_at": "2026-12-07T22:26:43.744Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226055703/0001493152-26-055703-index.htm"
+    },
+    {
+      "company": "BIOLARGO, INC.",
+      "form": "8-K",
+      "accession": "0001437749-26-039074",
+      "accepted_at": "2026-12-07T22:25:02.000Z",
+      "first_seen_at": "2026-12-07T22:25:43.812Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/880242/000143774926039074/0001437749-26-039074-index.htm"
+    },
+    {
+      "company": "Ready Capital Corp",
+      "form": "8-K",
+      "accession": "0001628280-26-077752",
+      "accepted_at": "2026-12-07T22:23:35.000Z",
+      "first_seen_at": "2026-12-07T22:24:43.645Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1527590/000162828026077752/0001628280-26-077752-index.htm"
+    },
+    {
+      "company": "SOUTHEAST AIRPORT GROUP",
+      "form": "6-K",
+      "accession": "0001104659-26-135290",
+      "accepted_at": "2026-12-07T22:22:05.000Z",
+      "first_seen_at": "2026-12-07T22:23:00.305Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1123452/000110465926135290/0001104659-26-135290-index.htm"
+    },
+    {
+      "company": "TripAdvisor, Inc.",
+      "form": "8-K",
+      "accession": "0001193125-26-489916",
+      "accepted_at": "2026-12-07T22:21:43.000Z",
+      "first_seen_at": "2026-12-07T22:22:48.776Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1526520/000119312526489916/0001193125-26-489916-index.htm"
+    },
+    {
+      "company": "Jackson Acquisition Co II",
+      "form": "8-K",
+      "accession": "0001213900-26-127371",
+      "accepted_at": "2026-12-07T22:20:53.000Z",
+      "first_seen_at": "2026-12-07T22:21:43.397Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2039058/000121390026127371/0001213900-26-127371-index.htm"
+    },
+    {
+      "company": "RBB Bancorp",
+      "form": "8-K",
+      "accession": "0001628280-26-077748",
+      "accepted_at": "2026-12-07T22:16:21.000Z",
+      "first_seen_at": "2026-12-07T22:17:43.096Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1499422/000162828026077748/0001628280-26-077748-index.htm"
+    },
+    {
       "company": "Bragg Gaming Group Inc.",
       "form": "6-K",
       "accession": "0001104659-26-135285",
@@ -688,118 +800,6 @@
       "accepted_at": "2026-12-07T21:15:24.000Z",
       "first_seen_at": "2026-12-07T21:16:37.467Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2000410/000121390026127278/0001213900-26-127278-index.htm"
-    },
-    {
-      "company": "BioStem Technologies, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-489704",
-      "accepted_at": "2026-12-07T21:15:17.000Z",
-      "first_seen_at": "2026-12-07T21:16:37.467Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1658678/000119312526489704/0001193125-26-489704-index.htm"
-    },
-    {
-      "company": "ReTo Eco-Solutions, Inc.",
-      "form": "6-K",
-      "accession": "0001213900-26-127279",
-      "accepted_at": "2026-12-07T21:15:12.000Z",
-      "first_seen_at": "2026-12-07T21:16:39.450Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127279/0001213900-26-127279-index.htm"
-    },
-    {
-      "company": "Recon Technology, Ltd",
-      "form": "6-K",
-      "accession": "0001104659-26-135228",
-      "accepted_at": "2026-12-07T21:15:12.000Z",
-      "first_seen_at": "2026-12-07T21:16:39.450Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1442620/000110465926135228/0001104659-26-135228-index.htm"
-    },
-    {
-      "company": "Generation Essentials Group",
-      "form": "6-K",
-      "accession": "0001213900-26-127277",
-      "accepted_at": "2026-12-07T21:15:09.000Z",
-      "first_seen_at": "2026-12-07T21:16:39.450Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2053456/000121390026127277/0001213900-26-127277-index.htm"
-    },
-    {
-      "company": "GARTNER INC",
-      "form": "8-K",
-      "accession": "0001193125-26-489706",
-      "accepted_at": "2026-12-07T21:15:08.000Z",
-      "first_seen_at": "2026-12-07T21:16:37.467Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/749251/000119312526489706/0001193125-26-489706-index.htm"
-    },
-    {
-      "company": "AMTD IDEA GROUP",
-      "form": "6-K",
-      "accession": "0001213900-26-127276",
-      "accepted_at": "2026-12-07T21:15:04.000Z",
-      "first_seen_at": "2026-12-07T21:16:39.450Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1769731/000121390026127276/0001213900-26-127276-index.htm"
-    },
-    {
-      "company": "AMTD Digital Inc.",
-      "form": "6-K",
-      "accession": "0001213900-26-127275",
-      "accepted_at": "2026-12-07T21:15:04.000Z",
-      "first_seen_at": "2026-12-07T21:16:39.450Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1809691/000121390026127275/0001213900-26-127275-index.htm"
-    },
-    {
-      "company": "Namib Minerals",
-      "form": "6-K",
-      "accession": "0001213900-26-127273",
-      "accepted_at": "2026-12-07T21:15:01.000Z",
-      "first_seen_at": "2026-12-07T21:15:42.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2026514/000121390026127273/0001213900-26-127273-index.htm"
-    },
-    {
-      "company": "Sachem Capital Corp.",
-      "form": "8-K",
-      "accession": "0001682220-26-000082",
-      "accepted_at": "2026-12-07T21:14:29.000Z",
-      "first_seen_at": "2026-12-07T21:15:37.380Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1682220/000168222026000082/0001682220-26-000082-index.htm"
-    },
-    {
-      "company": "AXIS CAPITAL HOLDINGS LTD",
-      "form": "8-K/A",
-      "accession": "0001214816-26-000222",
-      "accepted_at": "2026-12-07T21:14:24.000Z",
-      "first_seen_at": "2026-12-07T21:15:37.380Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1214816/000121481626000222/0001214816-26-000222-index.htm"
-    },
-    {
-      "company": "Wheeler Real Estate Investment Trust, Inc.",
-      "form": "8-K",
-      "accession": "0001527541-26-000477",
-      "accepted_at": "2026-12-07T21:13:52.000Z",
-      "first_seen_at": "2026-12-07T21:14:37.239Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/0001527541-26-000477-index.htm"
-    },
-    {
-      "company": "Neutron Holdings, Inc.",
-      "form": "8-K",
-      "accession": "0001140361-26-047208",
-      "accepted_at": "2026-12-07T21:13:19.000Z",
-      "first_seen_at": "2026-12-07T21:14:37.239Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1699963/000114036126047208/0001140361-26-047208-index.htm"
-    },
-    {
-      "company": "IQM Quantum Computers Oyj",
-      "form": "6-K",
-      "accession": "0001193125-26-489696",
-      "accepted_at": "2026-12-07T21:12:57.000Z",
-      "first_seen_at": "2026-12-07T21:13:55.546Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526489696/0001193125-26-489696-index.htm"
-    },
-    {
-      "company": "Oil-Dri Corp of America",
-      "form": "8-K",
-      "accession": "0001628280-26-077706",
-      "accepted_at": "2026-12-07T21:11:31.000Z",
-      "first_seen_at": "2026-12-07T21:12:37.089Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/0001628280-26-077706-index.htm"
     }
   ],
   "guidance": [
@@ -1174,6 +1174,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T22:17:18.022Z",
-  "latest_poll_at": "2026-12-07T22:16:54.042Z"
+  "generated_at": "2026-12-07T22:32:36.205Z",
+  "latest_poll_at": "2026-12-07T22:31:47.949Z"
 }
