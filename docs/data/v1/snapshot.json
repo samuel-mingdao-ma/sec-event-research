@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Oculis Holding AG",
+      "form": "6-K",
+      "accession": "0001193125-26-489659",
+      "accepted_at": "2026-12-07T21:00:03.000Z",
+      "first_seen_at": "2026-12-07T21:00:37.994Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526489659/0001193125-26-489659-index.htm"
+    },
+    {
+      "company": "UNILEVER PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010413",
+      "accepted_at": "2026-12-07T20:47:26.000Z",
+      "first_seen_at": "2026-12-07T20:48:38.313Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/217410/000165495426010413/0001654954-26-010413-index.htm"
+    },
+    {
+      "company": "Ares Core Infrastructure Fund",
+      "form": "8-K",
+      "accession": "0002031750-26-000090",
+      "accepted_at": "2026-12-07T20:47:16.000Z",
+      "first_seen_at": "2026-12-07T20:48:35.589Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2031750/000203175026000090/0002031750-26-000090-index.htm"
+    },
+    {
       "company": "Green Circle Decarbonize Technology Ltd",
       "form": "6-K",
       "accession": "0001493152-26-055602",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-07T13:00:38.000Z",
       "first_seen_at": "2026-12-07T13:04:57.444Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2105038/000110465926135031/0001104659-26-135031-index.htm"
-    },
-    {
-      "company": "Resolution Minerals Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-127051",
-      "accepted_at": "2026-12-07T13:00:35.000Z",
-      "first_seen_at": "2026-12-07T13:04:57.444Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2102907/000121390026127051/0001213900-26-127051-index.htm"
-    },
-    {
-      "company": "Caring Brands, Inc.",
-      "form": "8-K",
-      "accession": "0001493152-26-055516",
-      "accepted_at": "2026-12-07T13:00:34.000Z",
-      "first_seen_at": "2026-12-07T13:04:53.684Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2020737/000149315226055516/0001493152-26-055516-index.htm"
-    },
-    {
-      "company": "Aimei Health Technology Co., Ltd.",
-      "form": "8-K",
-      "accession": "0001493152-26-055515",
-      "accepted_at": "2026-12-07T13:00:34.000Z",
-      "first_seen_at": "2026-12-07T13:04:53.684Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226055515/0001493152-26-055515-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T20:45:45.281Z",
-  "latest_poll_at": "2026-12-07T20:45:42.112Z"
+  "generated_at": "2026-12-07T21:00:55.092Z",
+  "latest_poll_at": "2026-12-07T21:00:45.740Z"
 }
