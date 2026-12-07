@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ELI LILLY & Co",
+      "form": "8-K",
+      "accession": "0000059478-26-000127",
+      "accepted_at": "2026-12-07T17:38:49.000Z",
+      "first_seen_at": "2026-12-07T17:40:13.059Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/0000059478-26-000127-index.htm"
+    },
+    {
+      "company": "MEXICO FUND INC",
+      "form": "8-K",
+      "accession": "0001654954-26-010403",
+      "accepted_at": "2026-12-07T17:35:06.000Z",
+      "first_seen_at": "2026-12-07T17:36:12.766Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/65433/000165495426010403/0001654954-26-010403-index.htm"
+    },
+    {
+      "company": "Purebase Corp",
+      "form": "8-K",
+      "accession": "0001493152-26-055550",
+      "accepted_at": "2026-12-07T17:27:39.000Z",
+      "first_seen_at": "2026-12-07T17:28:12.041Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1575858/000149315226055550/0001493152-26-055550-index.htm"
+    },
+    {
       "company": "Applied Digital Corp.",
       "form": "8-K",
       "accession": "0001493152-26-055548",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-07T12:23:44.000Z",
       "first_seen_at": "2026-12-07T12:45:35.970Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526488904/0001193125-26-488904-index.htm"
-    },
-    {
-      "company": "Hello Group Inc.",
-      "form": "6-K",
-      "accession": "0001193125-26-488899",
-      "accepted_at": "2026-12-07T12:16:05.000Z",
-      "first_seen_at": "2026-12-07T12:45:38.320Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1610601/000119312526488899/0001193125-26-488899-index.htm"
-    },
-    {
-      "company": "Apollomics Inc.",
-      "form": "6-K",
-      "accession": "0001193125-26-488897",
-      "accepted_at": "2026-12-07T12:10:04.000Z",
-      "first_seen_at": "2026-12-07T12:12:02.521Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1944885/000119312526488897/0001193125-26-488897-index.htm"
-    },
-    {
-      "company": "BOSTON SCIENTIFIC CORP",
-      "form": "8-K",
-      "accession": "0000885725-26-000081",
-      "accepted_at": "2026-12-07T12:09:31.000Z",
-      "first_seen_at": "2026-12-07T12:11:59.580Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000081/0000885725-26-000081-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T17:28:17.449Z",
-  "latest_poll_at": "2026-12-07T17:27:21.917Z"
+  "generated_at": "2026-12-07T17:43:29.114Z",
+  "latest_poll_at": "2026-12-07T17:43:13.776Z"
 }
