@@ -2,6 +2,94 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Bragg Gaming Group Inc.",
+      "form": "6-K",
+      "accession": "0001104659-26-135285",
+      "accepted_at": "2026-12-07T22:15:24.000Z",
+      "first_seen_at": "2026-12-07T22:16:52.094Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1867834/000110465926135285/0001104659-26-135285-index.htm"
+    },
+    {
+      "company": "ALBEMARLE CORP",
+      "form": "8-K",
+      "accession": "0000915913-26-000136",
+      "accepted_at": "2026-12-07T22:15:22.000Z",
+      "first_seen_at": "2026-12-07T22:16:43.093Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/0000915913-26-000136-index.htm"
+    },
+    {
+      "company": "Eightco Holdings Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-055692",
+      "accepted_at": "2026-12-07T22:15:15.000Z",
+      "first_seen_at": "2026-12-07T22:16:43.093Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055692/0001493152-26-055692-index.htm"
+    },
+    {
+      "company": "Linkage Global Inc",
+      "form": "6-K",
+      "accession": "0001213900-26-127356",
+      "accepted_at": "2026-12-07T22:10:11.000Z",
+      "first_seen_at": "2026-12-07T22:10:46.805Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1969401/000121390026127356/0001213900-26-127356-index.htm"
+    },
+    {
+      "company": "Onar Holding Corp",
+      "form": "8-K",
+      "accession": "0001477932-26-007445",
+      "accepted_at": "2026-12-07T22:09:04.000Z",
+      "first_seen_at": "2026-12-07T22:09:46.015Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1682265/000147793226007445/0001477932-26-007445-index.htm"
+    },
+    {
+      "company": "VS Trust",
+      "form": "8-K",
+      "accession": "0001213900-26-127340",
+      "accepted_at": "2026-12-07T22:05:43.000Z",
+      "first_seen_at": "2026-12-07T22:06:42.372Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026127340/0001213900-26-127340-index.htm"
+    },
+    {
+      "company": "MATTEL INC /DE/",
+      "form": "8-K",
+      "accession": "0000063276-26-000016",
+      "accepted_at": "2026-12-07T22:05:37.000Z",
+      "first_seen_at": "2026-12-07T22:06:42.372Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000006327626000016/0000063276-26-000016-index.htm"
+    },
+    {
+      "company": "Guerrilla RF, Inc.",
+      "form": "8-K",
+      "accession": "0001437749-26-039071",
+      "accepted_at": "2026-12-07T22:05:31.000Z",
+      "first_seen_at": "2026-12-07T22:06:42.372Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926039071/0001437749-26-039071-index.htm"
+    },
+    {
+      "company": "American Fusion, Inc.",
+      "form": "8-K",
+      "accession": "0001079973-26-001594",
+      "accepted_at": "2026-12-07T22:04:31.000Z",
+      "first_seen_at": "2026-12-07T22:05:42.316Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001594/0001079973-26-001594-index.htm"
+    },
+    {
+      "company": "Aspire-Lakewood Holdings, Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-055685",
+      "accepted_at": "2026-12-07T22:03:42.000Z",
+      "first_seen_at": "2026-12-07T22:04:45.662Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226055685/0001493152-26-055685-index.htm"
+    },
+    {
+      "company": "PodcastOne, Inc.",
+      "form": "8-K",
+      "accession": "0001213900-26-127330",
+      "accepted_at": "2026-12-07T22:01:11.000Z",
+      "first_seen_at": "2026-12-07T22:02:43.645Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1940177/000121390026127330/0001213900-26-127330-index.htm"
+    },
+    {
       "company": "NewHydrogen, Inc.",
       "form": "8-K",
       "accession": "0001493152-26-055682",
@@ -712,94 +800,6 @@
       "accepted_at": "2026-12-07T21:11:31.000Z",
       "first_seen_at": "2026-12-07T21:12:37.089Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/0001628280-26-077706-index.htm"
-    },
-    {
-      "company": "Phunware, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-489690",
-      "accepted_at": "2026-12-07T21:11:22.000Z",
-      "first_seen_at": "2026-12-07T21:12:37.089Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526489690/0001193125-26-489690-index.htm"
-    },
-    {
-      "company": "FLOWSERVE CORP",
-      "form": "8-K",
-      "accession": "0001628280-26-077705",
-      "accepted_at": "2026-12-07T21:11:10.000Z",
-      "first_seen_at": "2026-12-07T21:11:36.992Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/30625/000162828026077705/0001628280-26-077705-index.htm"
-    },
-    {
-      "company": "XCHG Ltd",
-      "form": "6-K",
-      "accession": "0001193125-26-489687",
-      "accepted_at": "2026-12-07T21:10:03.000Z",
-      "first_seen_at": "2026-12-07T21:10:40.567Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1979887/000119312526489687/0001193125-26-489687-index.htm"
-    },
-    {
-      "company": "RAYMOND JAMES FINANCIAL INC",
-      "form": "8-K",
-      "accession": "0000720005-26-000091",
-      "accepted_at": "2026-12-07T21:08:23.000Z",
-      "first_seen_at": "2026-12-07T21:09:36.860Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000091/0000720005-26-000091-index.htm"
-    },
-    {
-      "company": "Mako Mining Corp.",
-      "form": "6-K",
-      "accession": "0001062993-26-006423",
-      "accepted_at": "2026-12-07T21:08:21.000Z",
-      "first_seen_at": "2026-12-07T21:09:38.365Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1784930/000106299326006423/0001062993-26-006423-index.htm"
-    },
-    {
-      "company": "ACURA PHARMACEUTICALS, INC",
-      "form": "8-K",
-      "accession": "0001104659-26-135223",
-      "accepted_at": "2026-12-07T21:06:48.000Z",
-      "first_seen_at": "2026-12-07T21:07:37.775Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/786947/000110465926135223/0001104659-26-135223-index.htm"
-    },
-    {
-      "company": "Opera Ltd",
-      "form": "6-K",
-      "accession": "0001737450-26-000032",
-      "accepted_at": "2026-12-07T21:06:00.000Z",
-      "first_seen_at": "2026-12-07T21:06:49.835Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737450/000173745026000032/0001737450-26-000032-index.htm"
-    },
-    {
-      "company": "Elite Express Holding Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-135220",
-      "accepted_at": "2026-12-07T21:05:34.000Z",
-      "first_seen_at": "2026-12-07T21:06:48.796Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2053641/000110465926135220/0001104659-26-135220-index.htm"
-    },
-    {
-      "company": "ETSY INC",
-      "form": "8-K",
-      "accession": "0001370637-26-000098",
-      "accepted_at": "2026-12-07T21:05:33.000Z",
-      "first_seen_at": "2026-12-07T21:06:48.796Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063726000098/0001370637-26-000098-index.htm"
-    },
-    {
-      "company": "C. H. ROBINSON WORLDWIDE, INC.",
-      "form": "8-K",
-      "accession": "0001140361-26-047206",
-      "accepted_at": "2026-12-07T21:05:31.000Z",
-      "first_seen_at": "2026-12-07T21:06:48.796Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1043277/000114036126047206/0001140361-26-047206-index.htm"
-    },
-    {
-      "company": "Nvni Group Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-127261",
-      "accepted_at": "2026-12-07T21:05:26.000Z",
-      "first_seen_at": "2026-12-07T21:06:49.835Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1965143/000121390026127261/0001213900-26-127261-index.htm"
     }
   ],
   "guidance": [
@@ -1174,6 +1174,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T22:02:02.075Z",
-  "latest_poll_at": "2026-12-07T22:01:44.320Z"
+  "generated_at": "2026-12-07T22:17:18.022Z",
+  "latest_poll_at": "2026-12-07T22:16:54.042Z"
 }
