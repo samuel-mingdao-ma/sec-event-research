@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ESTEE LAUDER COMPANIES INC",
+      "form": "8-K",
+      "accession": "0001001250-26-000073",
+      "accepted_at": "2026-12-07T17:08:14.000Z",
+      "first_seen_at": "2026-12-07T17:09:12.088Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000073/0001001250-26-000073-index.htm"
+    },
+    {
+      "company": "Nexpu Ltd.",
+      "form": "6-K",
+      "accession": "0001213900-26-127131",
+      "accepted_at": "2026-12-07T16:59:42.000Z",
+      "first_seen_at": "2026-12-07T17:00:10.574Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1938865/000121390026127131/0001213900-26-127131-index.htm"
+    },
+    {
       "company": "Clinuvel Pharmaceuticals Ltd",
       "form": "6-K",
       "accession": "0001493152-26-055542",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-07T12:05:21.000Z",
       "first_seen_at": "2026-12-07T12:11:59.580Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1002638/000100263826000105/0001002638-26-000105-index.htm"
-    },
-    {
-      "company": "Relay Therapeutics, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-488894",
-      "accepted_at": "2026-12-07T12:05:15.000Z",
-      "first_seen_at": "2026-12-07T12:11:59.580Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/0001193125-26-488894-index.htm"
-    },
-    {
-      "company": "Arxis, Inc.",
-      "form": "8-K",
-      "accession": "0000950103-26-018884",
-      "accepted_at": "2026-12-07T12:02:54.000Z",
-      "first_seen_at": "2026-12-07T12:11:59.580Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2093536/000095010326018884/0000950103-26-018884-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T16:57:51.891Z",
-  "latest_poll_at": "2026-12-07T16:57:17.072Z"
+  "generated_at": "2026-12-07T17:13:03.948Z",
+  "latest_poll_at": "2026-12-07T17:12:19.803Z"
 }
