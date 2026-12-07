@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Strive, Inc.",
+      "form": "8-K/A",
+      "accession": "0001628280-26-077662",
+      "accepted_at": "2026-12-07T18:39:54.000Z",
+      "first_seen_at": "2026-12-07T18:41:20.345Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077662/0001628280-26-077662-index.htm"
+    },
+    {
+      "company": "B2GOLD CORP",
+      "form": "6-K",
+      "accession": "0001171843-26-007936",
+      "accepted_at": "2026-12-07T18:38:39.000Z",
+      "first_seen_at": "2026-12-07T18:39:18.538Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1429937/000117184326007936/0001171843-26-007936-index.htm"
+    },
+    {
+      "company": "NatWest Group plc",
+      "form": "6-K",
+      "accession": "0001654954-26-010409",
+      "accepted_at": "2026-12-07T18:32:05.000Z",
+      "first_seen_at": "2026-12-07T18:33:18.121Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/844150/000165495426010409/0001654954-26-010409-index.htm"
+    },
+    {
       "company": "HSBC HOLDINGS PLC",
       "form": "6-K",
       "accession": "0001654954-26-010406",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-07T12:35:08.000Z",
       "first_seen_at": "2026-12-07T12:45:38.320Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2049187/000121390026127045/0001213900-26-127045-index.htm"
-    },
-    {
-      "company": "NOVO NORDISK A S",
-      "form": "6-K",
-      "accession": "0001171843-26-007931",
-      "accepted_at": "2026-12-07T12:30:53.000Z",
-      "first_seen_at": "2026-12-07T12:45:38.320Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/0001171843-26-007931-index.htm"
-    },
-    {
-      "company": "CaliberCos Inc.",
-      "form": "8-K",
-      "accession": "0001213900-26-127044",
-      "accepted_at": "2026-12-07T12:30:38.000Z",
-      "first_seen_at": "2026-12-07T12:45:35.970Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1627282/000121390026127044/0001213900-26-127044-index.htm"
-    },
-    {
-      "company": "Bank First Corp",
-      "form": "8-K",
-      "accession": "0001104659-26-135015",
-      "accepted_at": "2026-12-07T12:30:29.000Z",
-      "first_seen_at": "2026-12-07T12:45:35.970Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1746109/000110465926135015/0001104659-26-135015-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T18:29:01.051Z",
-  "latest_poll_at": "2026-12-07T18:28:23.017Z"
+  "generated_at": "2026-12-07T18:44:13.371Z",
+  "latest_poll_at": "2026-12-07T18:43:18.993Z"
 }
