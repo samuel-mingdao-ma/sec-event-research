@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Invesco Commercial Real Estate Finance Trust, Inc.",
+      "form": "8-K",
+      "accession": "0001976927-26-000096",
+      "accepted_at": "2026-12-07T20:12:52.000Z",
+      "first_seen_at": "2026-12-07T20:13:37.563Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1976927/000197692726000096/0001976927-26-000096-index.htm"
+    },
+    {
+      "company": "ORGANIGRAM GLOBAL INC.",
+      "form": "6-K",
+      "accession": "0001628280-26-077677",
+      "accepted_at": "2026-12-07T20:11:22.000Z",
+      "first_seen_at": "2026-12-07T20:12:30.385Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1620737/000162828026077677/0001628280-26-077677-index.htm"
+    },
+    {
+      "company": "SENTIENT BRANDS HOLDINGS INC.",
+      "form": "8-K",
+      "accession": "0001493152-26-055592",
+      "accepted_at": "2026-12-07T20:00:17.000Z",
+      "first_seen_at": "2026-12-07T20:01:27.513Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1358633/000149315226055592/0001493152-26-055592-index.htm"
+    },
+    {
       "company": "Green Circle Decarbonize Technology Ltd",
       "form": "6-K",
       "accession": "0001493152-26-055587",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-07T13:00:21.000Z",
       "first_seen_at": "2026-12-07T13:04:53.684Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926038978/0001437749-26-038978-index.htm"
-    },
-    {
-      "company": "Magic Empire Global Ltd",
-      "form": "6-K/A",
-      "accession": "0001493152-26-055514",
-      "accepted_at": "2026-12-07T13:00:20.000Z",
-      "first_seen_at": "2026-12-07T13:04:57.444Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1881472/000149315226055514/0001493152-26-055514-index.htm"
-    },
-    {
-      "company": "Magic Empire Global Ltd",
-      "form": "6-K/A",
-      "accession": "0001493152-26-055513",
-      "accepted_at": "2026-12-07T13:00:19.000Z",
-      "first_seen_at": "2026-12-07T13:04:57.444Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1881472/000149315226055513/0001493152-26-055513-index.htm"
-    },
-    {
-      "company": "CBRE GROUP, INC.",
-      "form": "8-K",
-      "accession": "0001193125-26-488931",
-      "accepted_at": "2026-12-07T13:00:16.000Z",
-      "first_seen_at": "2026-12-07T13:04:53.684Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1138118/000119312526488931/0001193125-26-488931-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T20:00:02.224Z",
-  "latest_poll_at": "2026-12-07T19:59:30.121Z"
+  "generated_at": "2026-12-07T20:15:21.489Z",
+  "latest_poll_at": "2026-12-07T20:14:34.080Z"
 }
