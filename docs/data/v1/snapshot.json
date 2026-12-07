@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Green Circle Decarbonize Technology Ltd",
+      "form": "6-K",
+      "accession": "0001493152-26-055587",
+      "accepted_at": "2026-12-07T19:45:21.000Z",
+      "first_seen_at": "2026-12-07T19:46:27.664Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1926293/000149315226055587/0001493152-26-055587-index.htm"
+    },
+    {
       "company": "VIRCO MFG CORPORATION",
       "form": "8-K",
       "accession": "0001628280-26-077670",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-07T13:00:16.000Z",
       "first_seen_at": "2026-12-07T13:04:53.684Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1138118/000119312526488931/0001193125-26-488931-index.htm"
-    },
-    {
-      "company": "Strategy Inc",
-      "form": "8-K",
-      "accession": "0001193125-26-488929",
-      "accepted_at": "2026-12-07T13:00:16.000Z",
-      "first_seen_at": "2026-12-07T13:04:53.684Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/0001193125-26-488929-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T19:44:53.347Z",
-  "latest_poll_at": "2026-12-07T19:44:25.800Z"
+  "generated_at": "2026-12-07T20:00:02.224Z",
+  "latest_poll_at": "2026-12-07T19:59:30.121Z"
 }
