@@ -2,6 +2,46 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Clinuvel Pharmaceuticals Ltd",
+      "form": "6-K",
+      "accession": "0001493152-26-055542",
+      "accepted_at": "2026-12-07T16:54:35.000Z",
+      "first_seen_at": "2026-12-07T16:55:10.532Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055542/0001493152-26-055542-index.htm"
+    },
+    {
+      "company": "Morgan Stanley Capital I Trust 2016-UBS12",
+      "form": "8-K",
+      "accession": "0001888524-26-022413",
+      "accepted_at": "2026-12-07T16:46:34.000Z",
+      "first_seen_at": "2026-12-07T16:47:13.245Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1689417/000188852426022413/0001888524-26-022413-index.htm"
+    },
+    {
+      "company": "PEARSON PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010396",
+      "accepted_at": "2026-12-07T16:31:12.000Z",
+      "first_seen_at": "2026-12-07T16:44:43.188Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/938323/000165495426010396/0001654954-26-010396-index.htm"
+    },
+    {
+      "company": "SL GREEN REALTY CORP",
+      "form": "8-K",
+      "accession": "0001628280-26-077631",
+      "accepted_at": "2026-12-07T16:25:50.000Z",
+      "first_seen_at": "2026-12-07T16:27:44.825Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1040971/000162828026077631/0001628280-26-077631-index.htm"
+    },
+    {
+      "company": "Cibus, Inc.",
+      "form": "8-K",
+      "accession": "0001628280-26-077628",
+      "accepted_at": "2026-12-07T16:01:17.000Z",
+      "first_seen_at": "2026-12-07T16:02:29.643Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1705843/000162828026077628/0001628280-26-077628-index.htm"
+    },
+    {
       "company": "Fidelity Private Credit Fund",
       "form": "8-K",
       "accession": "0001193125-26-489058",
@@ -760,46 +800,6 @@
       "accepted_at": "2026-12-07T12:02:54.000Z",
       "first_seen_at": "2026-12-07T12:11:59.580Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2093536/000095010326018884/0000950103-26-018884-index.htm"
-    },
-    {
-      "company": "Chicago Atlantic BDC, Inc.",
-      "form": "8-K",
-      "accession": "0001213900-26-127033",
-      "accepted_at": "2026-12-07T12:02:29.000Z",
-      "first_seen_at": "2026-12-07T12:11:59.580Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1843162/000121390026127033/0001213900-26-127033-index.htm"
-    },
-    {
-      "company": "Dianthus Therapeutics, Inc. /DE/",
-      "form": "8-K",
-      "accession": "0001690585-26-000044",
-      "accepted_at": "2026-12-07T12:00:16.000Z",
-      "first_seen_at": "2026-12-07T12:11:59.580Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000044/0001690585-26-000044-index.htm"
-    },
-    {
-      "company": "AZIO AI HOLDINGS, INC.",
-      "form": "8-K",
-      "accession": "0001437749-26-038976",
-      "accepted_at": "2026-12-07T12:00:12.000Z",
-      "first_seen_at": "2026-12-07T12:11:59.580Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926038976/0001437749-26-038976-index.htm"
-    },
-    {
-      "company": "Quantum Biopharma Ltd.",
-      "form": "6-K",
-      "accession": "0001171843-26-007928",
-      "accepted_at": "2026-12-07T12:00:08.000Z",
-      "first_seen_at": "2026-12-07T12:12:02.521Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1771885/000117184326007928/0001171843-26-007928-index.htm"
-    },
-    {
-      "company": "Vista Energy, S.A.B. de C.V.",
-      "form": "6-K",
-      "accession": "0001193125-26-488888",
-      "accepted_at": "2026-12-07T11:55:02.000Z",
-      "first_seen_at": "2026-12-07T12:12:02.521Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1762506/000119312526488888/0001193125-26-488888-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T16:02:20.465Z",
-  "latest_poll_at": "2026-12-07T15:53:14.009Z"
+  "generated_at": "2026-12-07T16:57:51.891Z",
+  "latest_poll_at": "2026-12-07T16:57:17.072Z"
 }
