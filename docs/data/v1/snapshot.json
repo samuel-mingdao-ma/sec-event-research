@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Green Circle Decarbonize Technology Ltd",
+      "form": "6-K",
+      "accession": "0001493152-26-055602",
+      "accepted_at": "2026-12-07T20:36:01.000Z",
+      "first_seen_at": "2026-12-07T20:36:33.313Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1926293/000149315226055602/0001493152-26-055602-index.htm"
+    },
+    {
       "company": "SIERRA PACIFIC POWER CO",
       "form": "8-K",
       "accession": "0001104659-26-135184",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-07T13:00:34.000Z",
       "first_seen_at": "2026-12-07T13:04:53.684Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226055515/0001493152-26-055515-index.htm"
-    },
-    {
-      "company": "Rigetti Computing, Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-135030",
-      "accepted_at": "2026-12-07T13:00:34.000Z",
-      "first_seen_at": "2026-12-07T13:04:53.684Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926135030/0001104659-26-135030-index.htm"
     }
   ],
   "guidance": [
@@ -1159,6 +1159,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-07T20:30:33.406Z",
-  "latest_poll_at": "2026-12-07T20:30:32.463Z"
+  "generated_at": "2026-12-07T20:45:45.281Z",
+  "latest_poll_at": "2026-12-07T20:45:42.112Z"
 }
