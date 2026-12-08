@@ -2,6 +2,38 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "BTQ Technologies Corp.",
+      "form": "6-K/A",
+      "accession": "0001062993-26-006436",
+      "accepted_at": "2026-12-08T20:22:16.000Z",
+      "first_seen_at": "2026-12-08T20:23:00.176Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1821866/000106299326006436/0001062993-26-006436-index.htm"
+    },
+    {
+      "company": "BTQ Technologies Corp.",
+      "form": "6-K/A",
+      "accession": "0001062993-26-006434",
+      "accepted_at": "2026-12-08T20:18:01.000Z",
+      "first_seen_at": "2026-12-08T20:19:00.363Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1821866/000106299326006434/0001062993-26-006434-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of Boston",
+      "form": "8-K",
+      "accession": "0001331463-26-000232",
+      "accepted_at": "2026-12-08T20:17:57.000Z",
+      "first_seen_at": "2026-12-08T20:18:58.894Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000232/0001331463-26-000232-index.htm"
+    },
+    {
+      "company": "BTQ Technologies Corp.",
+      "form": "6-K/A",
+      "accession": "0001062993-26-006432",
+      "accepted_at": "2026-12-08T20:13:32.000Z",
+      "first_seen_at": "2026-12-08T20:14:58.985Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1821866/000106299326006432/0001062993-26-006432-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Des Moines",
       "form": "8-K",
       "accession": "0001325814-26-000193",
@@ -768,38 +800,6 @@
       "accepted_at": "2026-12-08T13:00:16.000Z",
       "first_seen_at": "2026-12-08T13:02:21.504Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926039101/0001437749-26-039101-index.htm"
-    },
-    {
-      "company": "Genius Group Ltd",
-      "form": "6-K",
-      "accession": "0001493152-26-055770",
-      "accepted_at": "2026-12-08T13:00:12.000Z",
-      "first_seen_at": "2026-12-08T13:02:29.290Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226055770/0001493152-26-055770-index.htm"
-    },
-    {
-      "company": "RoyaLand Co Ltd.",
-      "form": "6-K",
-      "accession": "0001213900-26-127458",
-      "accepted_at": "2026-12-08T13:00:12.000Z",
-      "first_seen_at": "2026-12-08T13:02:29.290Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1924064/000121390026127458/0001213900-26-127458-index.htm"
-    },
-    {
-      "company": "ASCENTAGE PHARMA GROUP INTERNATIONAL",
-      "form": "6-K",
-      "accession": "0001213900-26-127456",
-      "accepted_at": "2026-12-08T13:00:12.000Z",
-      "first_seen_at": "2026-12-08T13:02:29.290Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026127456/0001213900-26-127456-index.htm"
-    },
-    {
-      "company": "Nano Labs Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-127457",
-      "accepted_at": "2026-12-08T13:00:11.000Z",
-      "first_seen_at": "2026-12-08T13:02:29.290Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1872302/000121390026127457/0001213900-26-127457-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T20:08:11.135Z",
-  "latest_poll_at": "2026-12-08T20:07:57.988Z"
+  "generated_at": "2026-12-08T20:23:30.258Z",
+  "latest_poll_at": "2026-12-08T20:23:00.916Z"
 }
