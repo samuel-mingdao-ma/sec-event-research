@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Audax Private Credit Fund, LLC",
+      "form": "8-K",
+      "accession": "0001193125-26-490649",
+      "accepted_at": "2026-12-08T17:36:53.000Z",
+      "first_seen_at": "2026-12-08T17:37:45.700Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2033362/000119312526490649/0001193125-26-490649-index.htm"
+    },
+    {
       "company": "NOKIA CORP",
       "form": "6-K",
       "accession": "0001104659-26-135481",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-08T12:26:07.000Z",
       "first_seen_at": "2026-12-08T13:02:29.290Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1842827/000110465926135407/0001104659-26-135407-index.htm"
-    },
-    {
-      "company": "LIBERTY DEFENSE HOLDINGS, LTD.",
-      "form": "6-K",
-      "accession": "0001104659-26-135405",
-      "accepted_at": "2026-12-08T12:15:23.000Z",
-      "first_seen_at": "2026-12-08T13:02:29.290Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1919776/000110465926135405/0001104659-26-135405-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T17:36:07.586Z",
-  "latest_poll_at": "2026-12-08T17:35:44.557Z"
+  "generated_at": "2026-12-08T17:51:19.534Z",
+  "latest_poll_at": "2026-12-08T17:50:46.182Z"
 }
