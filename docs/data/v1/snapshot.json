@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "GOLD FIELDS LTD",
+      "form": "6-K",
+      "accession": "0001628280-26-077858",
+      "accepted_at": "2026-12-08T16:30:02.000Z",
+      "first_seen_at": "2026-12-08T16:30:48.091Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1172724/000162828026077858/0001628280-26-077858-index.htm"
+    },
+    {
+      "company": "GOLD FIELDS LTD",
+      "form": "6-K",
+      "accession": "0001628280-26-077856",
+      "accepted_at": "2026-12-08T16:24:07.000Z",
+      "first_seen_at": "2026-12-08T16:24:38.341Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1172724/000162828026077856/0001628280-26-077856-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Cincinnati",
       "form": "8-K",
       "accession": "0001326771-26-000197",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-08T12:10:48.000Z",
       "first_seen_at": "2026-12-08T12:14:14.937Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526490252/0001193125-26-490252-index.htm"
-    },
-    {
-      "company": "SailPoint, Inc.",
-      "form": "8-K",
-      "accession": "0001628280-26-077803",
-      "accepted_at": "2026-12-08T12:10:13.000Z",
-      "first_seen_at": "2026-12-08T12:14:14.937Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/0001628280-26-077803-index.htm"
-    },
-    {
-      "company": "BRADY CORP",
-      "form": "8-K",
-      "accession": "0000746598-26-000060",
-      "accepted_at": "2026-12-08T12:08:40.000Z",
-      "first_seen_at": "2026-12-08T12:14:14.937Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/0000746598-26-000060-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T16:20:04.404Z",
-  "latest_poll_at": "2026-12-08T16:19:39.538Z"
+  "generated_at": "2026-12-08T16:35:19.087Z",
+  "latest_poll_at": "2026-12-08T16:34:40.617Z"
 }
