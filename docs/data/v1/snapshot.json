@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Metech Group Inc.",
+      "form": "8-K",
+      "accession": "0001477932-26-007463",
+      "accepted_at": "2026-12-08T19:48:53.000Z",
+      "first_seen_at": "2026-12-08T19:49:56.073Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007463/0001477932-26-007463-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of San Francisco",
+      "form": "8-K",
+      "accession": "0001316944-26-000199",
+      "accepted_at": "2026-12-08T19:41:11.000Z",
+      "first_seen_at": "2026-12-08T19:41:54.982Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1316944/000131694426000199/0001316944-26-000199-index.htm"
+    },
+    {
+      "company": "Barings Private Credit Corp",
+      "form": "8-K",
+      "accession": "0001859919-26-000107",
+      "accepted_at": "2026-12-08T19:37:41.000Z",
+      "first_seen_at": "2026-12-08T19:38:54.894Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1859919/000185991926000107/0001859919-26-000107-index.htm"
+    },
+    {
       "company": "Ionic Digital Inc.",
       "form": "8-K",
       "accession": "0002007691-26-000030",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-08T12:59:36.000Z",
       "first_seen_at": "2026-12-08T13:02:21.504Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1425355/000114036126047293/0001140361-26-047293-index.htm"
-    },
-    {
-      "company": "BuzzFeed, Inc.",
-      "form": "8-K",
-      "accession": "0001828972-26-000186",
-      "accepted_at": "2026-12-08T12:56:46.000Z",
-      "first_seen_at": "2026-12-08T13:02:21.504Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1828972/000182897226000186/0001828972-26-000186-index.htm"
-    },
-    {
-      "company": "DHT Holdings, Inc.",
-      "form": "6-K",
-      "accession": "0000950157-26-001330",
-      "accepted_at": "2026-12-08T12:56:24.000Z",
-      "first_seen_at": "2026-12-08T13:02:29.290Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/0000950157-26-001330-index.htm"
-    },
-    {
-      "company": "Palisades Venture Inc.",
-      "form": "8-K",
-      "accession": "0001683168-26-009348",
-      "accepted_at": "2026-12-08T12:48:08.000Z",
-      "first_seen_at": "2026-12-08T13:02:21.504Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/0001683168-26-009348-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T19:37:48.124Z",
-  "latest_poll_at": "2026-12-08T19:36:55.194Z"
+  "generated_at": "2026-12-08T19:52:59.537Z",
+  "latest_poll_at": "2026-12-08T19:52:58.292Z"
 }
