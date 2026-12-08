@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "British American Tobacco p.l.c.",
+      "form": "6-K",
+      "accession": "0000950157-26-001333",
+      "accepted_at": "2026-12-08T19:21:02.000Z",
+      "first_seen_at": "2026-12-08T19:21:53.742Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1303523/000095015726001333/0000950157-26-001333-index.htm"
+    },
+    {
+      "company": "ArcelorMittal",
+      "form": "6-K",
+      "accession": "0001243429-26-000119",
+      "accepted_at": "2026-12-08T19:07:22.000Z",
+      "first_seen_at": "2026-12-08T19:07:52.118Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000119/0001243429-26-000119-index.htm"
+    },
+    {
       "company": "BeLive Holdings",
       "form": "6-K",
       "accession": "0001493152-26-055820",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-08T12:47:17.000Z",
       "first_seen_at": "2026-12-08T13:02:21.504Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1280776/000119380526001583/0001193805-26-001583-index.htm"
-    },
-    {
-      "company": "HALLADOR ENERGY CO",
-      "form": "8-K",
-      "accession": "0001628280-26-077808",
-      "accepted_at": "2026-12-08T12:40:10.000Z",
-      "first_seen_at": "2026-12-08T13:02:21.504Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026077808/0001628280-26-077808-index.htm"
-    },
-    {
-      "company": "Swvl Holdings Corp",
-      "form": "6-K",
-      "accession": "0001104659-26-135410",
-      "accepted_at": "2026-12-08T12:31:25.000Z",
-      "first_seen_at": "2026-12-08T13:02:29.290Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1875609/000110465926135410/0001104659-26-135410-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T18:52:12.085Z",
-  "latest_poll_at": "2026-12-08T18:52:01.517Z"
+  "generated_at": "2026-12-08T19:22:34.194Z",
+  "latest_poll_at": "2026-12-08T19:21:54.366Z"
 }
