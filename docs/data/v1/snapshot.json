@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "BeLive Holdings",
+      "form": "6-K",
+      "accession": "0001493152-26-055820",
+      "accepted_at": "2026-12-08T18:43:02.000Z",
+      "first_seen_at": "2026-12-08T18:44:07.271Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1982448/000149315226055820/0001493152-26-055820-index.htm"
+    },
+    {
+      "company": "Scorpio Gold Corp",
+      "form": "6-K",
+      "accession": "0001753926-26-002353",
+      "accepted_at": "2026-12-08T18:37:40.000Z",
+      "first_seen_at": "2026-12-08T18:38:50.033Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1467093/000175392626002353/0001753926-26-002353-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of New York",
       "form": "8-K",
       "accession": "0001654954-26-010431",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-08T12:31:25.000Z",
       "first_seen_at": "2026-12-08T13:02:29.290Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1875609/000110465926135410/0001104659-26-135410-index.htm"
-    },
-    {
-      "company": "Core & Main, Inc.",
-      "form": "8-K",
-      "accession": "0001856525-26-000099",
-      "accepted_at": "2026-12-08T12:31:04.000Z",
-      "first_seen_at": "2026-12-08T13:02:21.504Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1856525/000185652526000099/0001856525-26-000099-index.htm"
-    },
-    {
-      "company": "COLLEGIUM PHARMACEUTICAL, INC",
-      "form": "8-K",
-      "accession": "0001104659-26-135409",
-      "accepted_at": "2026-12-08T12:30:28.000Z",
-      "first_seen_at": "2026-12-08T13:02:21.504Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926135409/0001104659-26-135409-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T18:21:46.144Z",
-  "latest_poll_at": "2026-12-08T18:20:48.224Z"
+  "generated_at": "2026-12-08T18:52:12.085Z",
+  "latest_poll_at": "2026-12-08T18:52:01.517Z"
 }
