@@ -2,6 +2,78 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "FRANCO NEVADA Corp",
+      "form": "6-K",
+      "accession": "0001104659-26-135643",
+      "accepted_at": "2026-12-08T22:30:48.000Z",
+      "first_seen_at": "2026-12-08T22:32:13.423Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1456346/000110465926135643/0001104659-26-135643-index.htm"
+    },
+    {
+      "company": "JONES FINANCIAL COMPANIES LLLP",
+      "form": "8-K",
+      "accession": "0001193125-26-491138",
+      "accepted_at": "2026-12-08T22:30:15.000Z",
+      "first_seen_at": "2026-12-08T22:31:11.530Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/815917/000119312526491138/0001193125-26-491138-index.htm"
+    },
+    {
+      "company": "Celularity Inc",
+      "form": "8-K",
+      "accession": "0001493152-26-055903",
+      "accepted_at": "2026-12-08T22:29:11.000Z",
+      "first_seen_at": "2026-12-08T22:30:11.317Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226055903/0001493152-26-055903-index.htm"
+    },
+    {
+      "company": "VEEA INC.",
+      "form": "8-K",
+      "accession": "0001213900-26-127742",
+      "accepted_at": "2026-12-08T22:28:20.000Z",
+      "first_seen_at": "2026-12-08T22:29:11.122Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/0001213900-26-127742-index.htm"
+    },
+    {
+      "company": "Genvor Inc",
+      "form": "8-K",
+      "accession": "0001213900-26-127740",
+      "accepted_at": "2026-12-08T22:27:14.000Z",
+      "first_seen_at": "2026-12-08T22:28:11.084Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1792941/000121390026127740/0001213900-26-127740-index.htm"
+    },
+    {
+      "company": "VivoPower PLC",
+      "form": "6-K",
+      "accession": "0001493152-26-055898",
+      "accepted_at": "2026-12-08T22:25:24.000Z",
+      "first_seen_at": "2026-12-08T22:26:34.354Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1681348/000149315226055898/0001493152-26-055898-index.htm"
+    },
+    {
+      "company": "Abits Group Inc",
+      "form": "6-K",
+      "accession": "0001493152-26-055897",
+      "accepted_at": "2026-12-08T22:25:14.000Z",
+      "first_seen_at": "2026-12-08T22:26:34.354Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1864055/000149315226055897/0001493152-26-055897-index.htm"
+    },
+    {
+      "company": "BYLINE BANCORP, INC.",
+      "form": "8-K",
+      "accession": "0001193125-26-491128",
+      "accepted_at": "2026-12-08T22:25:14.000Z",
+      "first_seen_at": "2026-12-08T22:26:11.003Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1702750/000119312526491128/0001193125-26-491128-index.htm"
+    },
+    {
+      "company": "CEL SCI CORP",
+      "form": "8-K",
+      "accession": "0001654954-26-010445",
+      "accepted_at": "2026-12-08T22:25:13.000Z",
+      "first_seen_at": "2026-12-08T22:26:11.003Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/725363/000165495426010445/0001654954-26-010445-index.htm"
+    },
+    {
       "company": "KNOT Offshore Partners LP",
       "form": "6-K",
       "accession": "0001104659-26-135639",
@@ -728,78 +800,6 @@
       "accepted_at": "2026-12-08T21:06:23.000Z",
       "first_seen_at": "2026-12-08T21:07:03.147Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1918080/000121390026127659/0001213900-26-127659-index.htm"
-    },
-    {
-      "company": "National Capital Bancorp, Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-135582",
-      "accepted_at": "2026-12-08T21:06:08.000Z",
-      "first_seen_at": "2026-12-08T21:07:03.147Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1947463/000110465926135582/0001104659-26-135582-index.htm"
-    },
-    {
-      "company": "Unusual Machines, Inc.",
-      "form": "8-K",
-      "accession": "0001683168-26-009356",
-      "accepted_at": "2026-12-08T21:05:46.000Z",
-      "first_seen_at": "2026-12-08T21:07:03.147Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1956955/000168316826009356/0001683168-26-009356-index.htm"
-    },
-    {
-      "company": "DataMeds AI, Inc.",
-      "form": "8-K",
-      "accession": "0001493152-26-055851",
-      "accepted_at": "2026-12-08T21:05:39.000Z",
-      "first_seen_at": "2026-12-08T21:07:03.147Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/0001493152-26-055851-index.htm"
-    },
-    {
-      "company": "Ocean Power Technologies, Inc.",
-      "form": "8-K",
-      "accession": "0001493152-26-055850",
-      "accepted_at": "2026-12-08T21:05:39.000Z",
-      "first_seen_at": "2026-12-08T21:07:03.147Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226055850/0001493152-26-055850-index.htm"
-    },
-    {
-      "company": "GULF RESOURCES, INC.",
-      "form": "8-K",
-      "accession": "0001493152-26-055849",
-      "accepted_at": "2026-12-08T21:05:39.000Z",
-      "first_seen_at": "2026-12-08T21:07:03.147Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226055849/0001493152-26-055849-index.htm"
-    },
-    {
-      "company": "SECURITY NATIONAL FINANCIAL CORP",
-      "form": "8-K",
-      "accession": "0001493152-26-055848",
-      "accepted_at": "2026-12-08T21:05:38.000Z",
-      "first_seen_at": "2026-12-08T21:07:03.147Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/318673/000149315226055848/0001493152-26-055848-index.htm"
-    },
-    {
-      "company": "Armlogi Holding Corp.",
-      "form": "8-K",
-      "accession": "0001213900-26-127654",
-      "accepted_at": "2026-12-08T21:05:38.000Z",
-      "first_seen_at": "2026-12-08T21:07:03.147Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026127654/0001213900-26-127654-index.htm"
-    },
-    {
-      "company": "CHEETAH NET SUPPLY CHAIN SERVICE INC.",
-      "form": "8-K",
-      "accession": "0001104659-26-135581",
-      "accepted_at": "2026-12-08T21:05:33.000Z",
-      "first_seen_at": "2026-12-08T21:07:03.147Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1951667/000110465926135581/0001104659-26-135581-index.htm"
-    },
-    {
-      "company": "Gix Internet Ltd.",
-      "form": "6-K",
-      "accession": "0001493152-26-055845",
-      "accepted_at": "2026-12-08T21:05:24.000Z",
-      "first_seen_at": "2026-12-08T21:07:06.405Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1782265/000149315226055845/0001493152-26-055845-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T22:25:53.196Z",
-  "latest_poll_at": "2026-12-08T22:25:25.504Z"
+  "generated_at": "2026-12-08T22:41:07.699Z",
+  "latest_poll_at": "2026-12-08T22:40:17.981Z"
 }
