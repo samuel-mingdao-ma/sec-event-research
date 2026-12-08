@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Next Technology Holding Inc.",
+      "form": "8-K",
+      "accession": "0001213900-26-127622",
+      "accepted_at": "2026-12-08T20:27:37.000Z",
+      "first_seen_at": "2026-12-08T20:29:01.088Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1784970/000121390026127622/0001213900-26-127622-index.htm"
+    },
+    {
       "company": "BTQ Technologies Corp.",
       "form": "6-K/A",
       "accession": "0001062993-26-006436",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-08T13:00:21.000Z",
       "first_seen_at": "2026-12-08T13:02:29.290Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/916793/000117891326005578/0001178913-26-005578-index.htm"
-    },
-    {
-      "company": "Byrna Technologies Inc.",
-      "form": "8-K",
-      "accession": "0001437749-26-039101",
-      "accepted_at": "2026-12-08T13:00:16.000Z",
-      "first_seen_at": "2026-12-08T13:02:21.504Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926039101/0001437749-26-039101-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T20:23:30.258Z",
-  "latest_poll_at": "2026-12-08T20:23:00.916Z"
+  "generated_at": "2026-12-08T20:38:44.225Z",
+  "latest_poll_at": "2026-12-08T20:38:01.474Z"
 }
