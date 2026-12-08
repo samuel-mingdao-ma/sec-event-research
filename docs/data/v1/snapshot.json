@@ -2,6 +2,46 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of Cincinnati",
+      "form": "8-K",
+      "accession": "0001326771-26-000197",
+      "accepted_at": "2026-12-08T16:12:48.000Z",
+      "first_seen_at": "2026-12-08T16:13:36.996Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326771/000132677126000197/0001326771-26-000197-index.htm"
+    },
+    {
+      "company": "J.P. Morgan Real Estate Income Trust, Inc.",
+      "form": "8-K",
+      "accession": "0001628280-26-077853",
+      "accepted_at": "2026-12-08T16:01:10.000Z",
+      "first_seen_at": "2026-12-08T16:05:36.582Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1893262/000162828026077853/0001628280-26-077853-index.htm"
+    },
+    {
+      "company": "GALECTIN THERAPEUTICS INC",
+      "form": "8-K",
+      "accession": "0001140361-26-047368",
+      "accepted_at": "2026-12-08T16:00:26.000Z",
+      "first_seen_at": "2026-12-08T16:05:36.582Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1133416/000114036126047368/0001140361-26-047368-index.htm"
+    },
+    {
+      "company": "MindWalk Holdings Corp.",
+      "form": "6-K",
+      "accession": "0001193125-26-490467",
+      "accepted_at": "2026-12-08T16:00:16.000Z",
+      "first_seen_at": "2026-12-08T16:06:14.194Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1715925/000119312526490467/0001193125-26-490467-index.htm"
+    },
+    {
+      "company": "Fidelity Core Real Estate Fund",
+      "form": "8-K",
+      "accession": "0001193125-26-490458",
+      "accepted_at": "2026-12-08T15:53:11.000Z",
+      "first_seen_at": "2026-12-08T16:05:36.582Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1953520/000119312526490458/0001193125-26-490458-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Dallas",
       "form": "8-K",
       "accession": "0001331757-26-000217",
@@ -29,7 +69,7 @@
       "company": "Itau Unibanco Holding S.A.",
       "form": "6-K",
       "accession": "0001132597-26-000291",
-      "accepted_at": null,
+      "accepted_at": "2026-12-08T15:29:05.000Z",
       "first_seen_at": "2026-12-08T15:52:54.510Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1132597/000113259726000291/0001132597-26-000291-index.htm"
     },
@@ -760,46 +800,6 @@
       "accepted_at": "2026-12-08T12:08:40.000Z",
       "first_seen_at": "2026-12-08T12:14:14.937Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/0000746598-26-000060-index.htm"
-    },
-    {
-      "company": "Ollie's Bargain Outlet Holdings, Inc.",
-      "form": "8-K",
-      "accession": "0001140361-26-047283",
-      "accepted_at": "2026-12-08T12:05:19.000Z",
-      "first_seen_at": "2026-12-08T12:14:14.937Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/0001140361-26-047283-index.htm"
-    },
-    {
-      "company": "JOHNSON & JOHNSON",
-      "form": "8-K",
-      "accession": "0000200406-26-000207",
-      "accepted_at": "2026-12-08T12:04:46.000Z",
-      "first_seen_at": "2026-12-08T12:14:14.937Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/0000200406-26-000207-index.htm"
-    },
-    {
-      "company": "Sunbelt Rentals Holdings, Inc.",
-      "form": "8-K",
-      "accession": "0001628280-26-077802",
-      "accepted_at": "2026-12-08T12:03:20.000Z",
-      "first_seen_at": "2026-12-08T12:14:14.937Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026077802/0001628280-26-077802-index.htm"
-    },
-    {
-      "company": "UNITED NATURAL FOODS INC",
-      "form": "8-K",
-      "accession": "0001020859-26-000037",
-      "accepted_at": "2026-12-08T12:02:53.000Z",
-      "first_seen_at": "2026-12-08T12:14:14.937Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/0001020859-26-000037-index.htm"
-    },
-    {
-      "company": "INSULET CORP",
-      "form": "8-K",
-      "accession": "0001145197-26-000204",
-      "accepted_at": "2026-12-08T12:01:45.000Z",
-      "first_seen_at": "2026-12-08T12:14:14.937Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519726000204/0001145197-26-000204-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T15:53:03.832Z",
-  "latest_poll_at": "2026-12-08T15:53:00.166Z"
+  "generated_at": "2026-12-08T16:20:04.404Z",
+  "latest_poll_at": "2026-12-08T16:19:39.538Z"
 }
