@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "NOKIA CORP",
+      "form": "6-K",
+      "accession": "0001104659-26-135481",
+      "accepted_at": "2026-12-08T17:26:54.000Z",
+      "first_seen_at": "2026-12-08T17:27:44.965Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/924613/000110465926135481/0001104659-26-135481-index.htm"
+    },
+    {
       "company": "C2 Blockchain, Inc.",
       "form": "8-K",
       "accession": "0001882781-26-000049",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-08T12:15:23.000Z",
       "first_seen_at": "2026-12-08T13:02:29.290Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1919776/000110465926135405/0001104659-26-135405-index.htm"
-    },
-    {
-      "company": "Central North Airport Group",
-      "form": "6-K",
-      "accession": "0001999371-26-027169",
-      "accepted_at": "2026-12-08T12:12:25.000Z",
-      "first_seen_at": "2026-12-08T12:14:17.554Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1378239/000199937126027169/0001999371-26-027169-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T16:50:31.593Z",
-  "latest_poll_at": "2026-12-08T16:49:40.792Z"
+  "generated_at": "2026-12-08T17:36:07.586Z",
+  "latest_poll_at": "2026-12-08T17:35:44.557Z"
 }
