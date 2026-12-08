@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Ionic Digital Inc.",
+      "form": "8-K",
+      "accession": "0002007691-26-000030",
+      "accepted_at": "2026-12-08T19:22:18.000Z",
+      "first_seen_at": "2026-12-08T19:22:54.660Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2007691/000200769126000030/0002007691-26-000030-index.htm"
+    },
+    {
       "company": "British American Tobacco p.l.c.",
       "form": "6-K",
       "accession": "0000950157-26-001333",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-08T12:48:08.000Z",
       "first_seen_at": "2026-12-08T13:02:21.504Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/0001683168-26-009348-index.htm"
-    },
-    {
-      "company": "IMMUNIC, INC.",
-      "form": "8-K",
-      "accession": "0001193805-26-001583",
-      "accepted_at": "2026-12-08T12:47:17.000Z",
-      "first_seen_at": "2026-12-08T13:02:21.504Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1280776/000119380526001583/0001193805-26-001583-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T19:22:34.194Z",
-  "latest_poll_at": "2026-12-08T19:21:54.366Z"
+  "generated_at": "2026-12-08T19:37:48.124Z",
+  "latest_poll_at": "2026-12-08T19:36:55.194Z"
 }
