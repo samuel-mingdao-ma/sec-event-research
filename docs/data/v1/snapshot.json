@@ -2,6 +2,70 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Barnes & Noble Education, Inc.",
+      "form": "8-K",
+      "accession": "0001634117-26-000124",
+      "accepted_at": "2026-12-08T21:53:01.000Z",
+      "first_seen_at": "2026-12-08T21:54:09.525Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000124/0001634117-26-000124-index.htm"
+    },
+    {
+      "company": "GameStop Corp.",
+      "form": "8-K",
+      "accession": "0001326380-26-000074",
+      "accepted_at": "2026-12-08T21:52:57.000Z",
+      "first_seen_at": "2026-12-08T21:54:09.525Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/0001326380-26-000074-index.htm"
+    },
+    {
+      "company": "DSS, INC.",
+      "form": "8-K",
+      "accession": "0001493152-26-055874",
+      "accepted_at": "2026-12-08T21:52:38.000Z",
+      "first_seen_at": "2026-12-08T21:53:09.317Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/771999/000149315226055874/0001493152-26-055874-index.htm"
+    },
+    {
+      "company": "FIRST MERCHANTS CORP",
+      "form": "8-K/A",
+      "accession": "0000712534-26-000084",
+      "accepted_at": "2026-12-08T21:51:55.000Z",
+      "first_seen_at": "2026-12-08T21:53:09.317Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/712534/000071253426000084/0000712534-26-000084-index.htm"
+    },
+    {
+      "company": "Applied Digital Corp.",
+      "form": "8-K",
+      "accession": "0001493152-26-055870",
+      "accepted_at": "2026-12-08T21:45:10.000Z",
+      "first_seen_at": "2026-12-08T21:46:08.241Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/0001493152-26-055870-index.htm"
+    },
+    {
+      "company": "INTERNATIONAL BANCSHARES CORP",
+      "form": "8-K",
+      "accession": "0001104659-26-135614",
+      "accepted_at": "2026-12-08T21:39:18.000Z",
+      "first_seen_at": "2026-12-08T21:40:07.679Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/0001104659-26-135614-index.htm"
+    },
+    {
+      "company": "DIANA SHIPPING INC.",
+      "form": "6-K",
+      "accession": "0000919574-26-008395",
+      "accepted_at": "2026-12-08T21:39:14.000Z",
+      "first_seen_at": "2026-12-08T21:40:10.976Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318885/000091957426008395/0000919574-26-008395-index.htm"
+    },
+    {
+      "company": "Meta Platforms, Inc.",
+      "form": "8-K",
+      "accession": "0001628280-26-077948",
+      "accepted_at": "2026-12-08T21:38:52.000Z",
+      "first_seen_at": "2026-12-08T21:40:07.679Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948-index.htm"
+    },
+    {
       "company": "APPLIED ENERGETICS, INC.",
       "form": "8-K",
       "accession": "0001213900-26-127703",
@@ -45,7 +109,7 @@
       "company": "XTI Aerospace, Inc.",
       "form": "8-K",
       "accession": "0001213900-26-127701",
-      "accepted_at": null,
+      "accepted_at": "2026-12-08T21:35:43.000Z",
       "first_seen_at": "2026-12-08T21:37:07.183Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026127701/0001213900-26-127701-index.htm"
     },
@@ -736,70 +800,6 @@
       "accepted_at": "2026-12-08T21:01:19.000Z",
       "first_seen_at": "2026-12-08T21:02:09.933Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/799165/000110465926135572/0001104659-26-135572-index.htm"
-    },
-    {
-      "company": "ParaZero Technologies Ltd.",
-      "form": "6-K",
-      "accession": "0001185185-26-005865",
-      "accepted_at": "2026-12-08T21:01:15.000Z",
-      "first_seen_at": "2026-12-08T21:02:10.940Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1916241/000118518526005865/0001185185-26-005865-index.htm"
-    },
-    {
-      "company": "Thryv Holdings, Inc.",
-      "form": "8-K",
-      "accession": "0001140361-26-047404",
-      "accepted_at": "2026-12-08T21:00:35.000Z",
-      "first_seen_at": "2026-12-08T21:02:09.933Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1556739/000114036126047404/0001140361-26-047404-index.htm"
-    },
-    {
-      "company": "K-TECH SOLUTIONS CO LTD",
-      "form": "6-K",
-      "accession": "0001213900-26-127644",
-      "accepted_at": "2026-12-08T21:00:22.000Z",
-      "first_seen_at": "2026-12-08T21:01:03.042Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2049187/000121390026127644/0001213900-26-127644-index.htm"
-    },
-    {
-      "company": "BUCKLE INC",
-      "form": "8-K",
-      "accession": "0000885245-26-000045",
-      "accepted_at": "2026-12-08T20:57:43.000Z",
-      "first_seen_at": "2026-12-08T20:59:02.179Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/885245/000088524526000045/0000885245-26-000045-index.htm"
-    },
-    {
-      "company": "Next Technology Holding Inc.",
-      "form": "8-K",
-      "accession": "0001213900-26-127622",
-      "accepted_at": "2026-12-08T20:27:37.000Z",
-      "first_seen_at": "2026-12-08T20:29:01.088Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1784970/000121390026127622/0001213900-26-127622-index.htm"
-    },
-    {
-      "company": "BTQ Technologies Corp.",
-      "form": "6-K/A",
-      "accession": "0001062993-26-006436",
-      "accepted_at": "2026-12-08T20:22:16.000Z",
-      "first_seen_at": "2026-12-08T20:23:00.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1821866/000106299326006436/0001062993-26-006436-index.htm"
-    },
-    {
-      "company": "BTQ Technologies Corp.",
-      "form": "6-K/A",
-      "accession": "0001062993-26-006434",
-      "accepted_at": "2026-12-08T20:18:01.000Z",
-      "first_seen_at": "2026-12-08T20:19:00.363Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1821866/000106299326006434/0001062993-26-006434-index.htm"
-    },
-    {
-      "company": "Federal Home Loan Bank of Boston",
-      "form": "8-K",
-      "accession": "0001331463-26-000232",
-      "accepted_at": "2026-12-08T20:17:57.000Z",
-      "first_seen_at": "2026-12-08T20:18:58.894Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000232/0001331463-26-000232-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T21:39:39.363Z",
-  "latest_poll_at": "2026-12-08T21:39:32.228Z"
+  "generated_at": "2026-12-08T21:54:54.310Z",
+  "latest_poll_at": "2026-12-08T21:54:18.501Z"
 }
