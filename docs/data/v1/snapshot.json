@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of New York",
+      "form": "8-K",
+      "accession": "0001654954-26-010431",
+      "accepted_at": "2026-12-08T18:17:11.000Z",
+      "first_seen_at": "2026-12-08T18:17:47.671Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495426010431/0001654954-26-010431-index.htm"
+    },
+    {
+      "company": "HSBC HOLDINGS PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010430",
+      "accepted_at": "2026-12-08T18:15:26.000Z",
+      "first_seen_at": "2026-12-08T18:16:56.490Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010430/0001654954-26-010430-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of Chicago",
+      "form": "8-K",
+      "accession": "0001331451-26-000229",
+      "accepted_at": "2026-12-08T18:07:22.000Z",
+      "first_seen_at": "2026-12-08T18:07:46.707Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000229/0001331451-26-000229-index.htm"
+    },
+    {
       "company": "CEMENTOS PACASMAYO SAA",
       "form": "6-K",
       "accession": "0001213900-26-127540",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-08T12:30:28.000Z",
       "first_seen_at": "2026-12-08T13:02:21.504Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926135409/0001104659-26-135409-index.htm"
-    },
-    {
-      "company": "ChronoScale Holdings Corp",
-      "form": "8-K",
-      "accession": "0001493152-26-055766",
-      "accepted_at": "2026-12-08T12:30:26.000Z",
-      "first_seen_at": "2026-12-08T13:02:21.504Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/0001493152-26-055766-index.htm"
-    },
-    {
-      "company": "G III APPAREL GROUP LTD /DE/",
-      "form": "8-K",
-      "accession": "0001104659-26-135408",
-      "accepted_at": "2026-12-08T12:30:19.000Z",
-      "first_seen_at": "2026-12-08T13:02:21.504Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/0001104659-26-135408-index.htm"
-    },
-    {
-      "company": "Click Holdings Ltd.",
-      "form": "6-K",
-      "accession": "0001493152-26-055765",
-      "accepted_at": "2026-12-08T12:30:12.000Z",
-      "first_seen_at": "2026-12-08T13:02:29.290Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2020027/000149315226055765/0001493152-26-055765-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T18:06:32.096Z",
-  "latest_poll_at": "2026-12-08T18:06:14.193Z"
+  "generated_at": "2026-12-08T18:21:46.144Z",
+  "latest_poll_at": "2026-12-08T18:20:48.224Z"
 }
