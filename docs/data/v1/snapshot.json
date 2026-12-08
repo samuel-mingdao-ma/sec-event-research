@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "CEMENTOS PACASMAYO SAA",
+      "form": "6-K",
+      "accession": "0001213900-26-127540",
+      "accepted_at": "2026-12-08T17:59:03.000Z",
+      "first_seen_at": "2026-12-08T17:59:47.250Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1221029/000121390026127540/0001213900-26-127540-index.htm"
+    },
+    {
+      "company": "DAVEY TREE EXPERT CO",
+      "form": "8-K",
+      "accession": "0001628280-26-077884",
+      "accepted_at": "2026-12-08T17:54:02.000Z",
+      "first_seen_at": "2026-12-08T17:54:50.309Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/277638/000162828026077884/0001628280-26-077884-index.htm"
+    },
+    {
       "company": "Audax Private Credit Fund, LLC",
       "form": "8-K",
       "accession": "0001193125-26-490649",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-08T12:30:12.000Z",
       "first_seen_at": "2026-12-08T13:02:29.290Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2020027/000149315226055765/0001493152-26-055765-index.htm"
-    },
-    {
-      "company": "First Mining Gold Corp.",
-      "form": "6-K",
-      "accession": "0001279569-26-001129",
-      "accepted_at": "2026-12-08T12:29:37.000Z",
-      "first_seen_at": "2026-12-08T13:02:29.290Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1641229/000127956926001129/0001279569-26-001129-index.htm"
-    },
-    {
-      "company": "Kanzhun Ltd",
-      "form": "6-K",
-      "accession": "0001104659-26-135407",
-      "accepted_at": "2026-12-08T12:26:07.000Z",
-      "first_seen_at": "2026-12-08T13:02:29.290Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1842827/000110465926135407/0001104659-26-135407-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T17:51:19.534Z",
-  "latest_poll_at": "2026-12-08T17:50:46.182Z"
+  "generated_at": "2026-12-08T18:06:32.096Z",
+  "latest_poll_at": "2026-12-08T18:06:14.193Z"
 }
