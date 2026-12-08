@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of Des Moines",
+      "form": "8-K",
+      "accession": "0001325814-26-000193",
+      "accepted_at": "2026-12-08T20:05:29.000Z",
+      "first_seen_at": "2026-12-08T20:06:57.291Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1325814/000132581426000193/0001325814-26-000193-index.htm"
+    },
+    {
       "company": "Metech Group Inc.",
       "form": "8-K",
       "accession": "0001477932-26-007463",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-08T13:00:11.000Z",
       "first_seen_at": "2026-12-08T13:02:29.290Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1872302/000121390026127457/0001213900-26-127457-index.htm"
-    },
-    {
-      "company": "SUI Group Holdings Ltd.",
-      "form": "8-K/A",
-      "accession": "0001140361-26-047293",
-      "accepted_at": "2026-12-08T12:59:36.000Z",
-      "first_seen_at": "2026-12-08T13:02:21.504Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1425355/000114036126047293/0001140361-26-047293-index.htm"
     }
   ],
   "guidance": [
@@ -1264,6 +1264,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-08T19:52:59.537Z",
-  "latest_poll_at": "2026-12-08T19:52:58.292Z"
+  "generated_at": "2026-12-08T20:08:11.135Z",
+  "latest_poll_at": "2026-12-08T20:07:57.988Z"
 }
