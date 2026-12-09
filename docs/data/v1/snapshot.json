@@ -2,6 +2,38 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "CHECK POINT SOFTWARE TECHNOLOGIES LTD",
+      "form": "6-K",
+      "accession": "0001178913-26-005619",
+      "accepted_at": "2026-12-09T20:39:24.000Z",
+      "first_seen_at": "2026-12-09T20:40:34.810Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891326005619/0001178913-26-005619-index.htm"
+    },
+    {
+      "company": "HSBC HOLDINGS PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010460",
+      "accepted_at": "2026-12-09T20:36:36.000Z",
+      "first_seen_at": "2026-12-09T20:37:40.111Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010460/0001654954-26-010460-index.htm"
+    },
+    {
+      "company": "SWEDISH EXPORT CREDIT CORP /SWED/",
+      "form": "6-K",
+      "accession": "0001104659-26-135923",
+      "accepted_at": "2026-12-09T20:35:56.000Z",
+      "first_seen_at": "2026-12-09T20:36:29.306Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/352960/000110465926135923/0001104659-26-135923-index.htm"
+    },
+    {
+      "company": "Cottonwood Communities, Inc.",
+      "form": "8-K",
+      "accession": "0001692951-26-000238",
+      "accepted_at": "2026-12-09T20:35:25.000Z",
+      "first_seen_at": "2026-12-09T20:36:28.454Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000238/0001692951-26-000238-index.htm"
+    },
+    {
       "company": "Bluerock Homes Trust, Inc.",
       "form": "8-K",
       "accession": "0001104659-26-135914",
@@ -768,38 +800,6 @@
       "accepted_at": "2026-12-09T12:10:01.000Z",
       "first_seen_at": "2026-12-09T12:46:08.176Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1003935/000117891326005605/0001178913-26-005605-index.htm"
-    },
-    {
-      "company": "Resolution Minerals Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-127847",
-      "accepted_at": "2026-12-09T12:08:33.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2102907/000121390026127847/0001213900-26-127847-index.htm"
-    },
-    {
-      "company": "CYPHERPUNK TECHNOLOGIES INC.",
-      "form": "8-K",
-      "accession": "0001104659-26-135755",
-      "accepted_at": "2026-12-09T12:05:35.000Z",
-      "first_seen_at": "2026-12-09T12:46:01.820Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926135755/0001104659-26-135755-index.htm"
-    },
-    {
-      "company": "authID Inc.",
-      "form": "8-K",
-      "accession": "0001213900-26-127845",
-      "accepted_at": "2026-12-09T12:05:31.000Z",
-      "first_seen_at": "2026-12-09T12:46:01.820Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026127845/0001213900-26-127845-index.htm"
-    },
-    {
-      "company": "Chewy, Inc.",
-      "form": "8-K",
-      "accession": "0001628280-26-078019",
-      "accepted_at": "2026-12-09T12:05:17.000Z",
-      "first_seen_at": "2026-12-09T12:46:01.820Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/0001628280-26-078019-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-09T20:32:42.597Z",
-  "latest_poll_at": "2026-12-09T20:32:28.493Z"
+  "generated_at": "2026-12-09T20:48:04.077Z",
+  "latest_poll_at": "2026-12-09T20:47:32.309Z"
 }
