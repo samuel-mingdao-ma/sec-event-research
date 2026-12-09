@@ -2,6 +2,70 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "DIGITAL REALTY TRUST, L.P.",
+      "form": "8-K",
+      "accession": "0001193125-26-492021",
+      "accepted_at": "2026-12-09T21:01:24.000Z",
+      "first_seen_at": "2026-12-09T21:02:33.826Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1494877/000119312526492021/0001193125-26-492021-index.htm"
+    },
+    {
+      "company": "PDD Holdings Inc.",
+      "form": "6-K",
+      "accession": "0001104659-26-135944",
+      "accepted_at": "2026-12-09T21:01:18.000Z",
+      "first_seen_at": "2026-12-09T21:02:42.964Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926135944/0001104659-26-135944-index.htm"
+    },
+    {
+      "company": "Sonoma Pharmaceuticals, Inc.",
+      "form": "8-K",
+      "accession": "0001683168-26-009383",
+      "accepted_at": "2026-12-09T21:01:14.000Z",
+      "first_seen_at": "2026-12-09T21:02:33.826Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1367083/000168316826009383/0001683168-26-009383-index.htm"
+    },
+    {
+      "company": "SciSparc Ltd.",
+      "form": "6-K",
+      "accession": "0001213900-26-128020",
+      "accepted_at": "2026-12-09T21:01:12.000Z",
+      "first_seen_at": "2026-12-09T21:02:42.964Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1611746/000121390026128020/0001213900-26-128020-index.htm"
+    },
+    {
+      "company": "Allegiant Travel CO",
+      "form": "8-K",
+      "accession": "0001362468-26-000071",
+      "accepted_at": "2026-12-09T21:01:06.000Z",
+      "first_seen_at": "2026-12-09T21:01:29.829Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1362468/000136246826000071/0001362468-26-000071-index.htm"
+    },
+    {
+      "company": "Hub Cyber Security Ltd.",
+      "form": "6-K",
+      "accession": "0001213900-26-128019",
+      "accepted_at": "2026-12-09T21:01:05.000Z",
+      "first_seen_at": "2026-12-09T21:01:30.959Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1905660/000121390026128019/0001213900-26-128019-index.htm"
+    },
+    {
+      "company": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
+      "form": "6-K",
+      "accession": "0001711375-26-000073",
+      "accepted_at": "2026-12-09T21:00:51.000Z",
+      "first_seen_at": "2026-12-09T21:01:30.959Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1711375/000171137526000073/0001711375-26-000073-index.htm"
+    },
+    {
+      "company": "VISTA CREDIT STRATEGIC LENDING CORP.",
+      "form": "8-K",
+      "accession": "0001193125-26-492006",
+      "accepted_at": "2026-12-09T20:55:54.000Z",
+      "first_seen_at": "2026-12-09T20:56:29.388Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1919369/000119312526492006/0001193125-26-492006-index.htm"
+    },
+    {
       "company": "CHECK POINT SOFTWARE TECHNOLOGIES LTD",
       "form": "6-K",
       "accession": "0001178913-26-005619",
@@ -736,70 +800,6 @@
       "accepted_at": "2026-12-09T12:30:22.000Z",
       "first_seen_at": "2026-12-09T12:46:01.820Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000074/0001858681-26-000074-index.htm"
-    },
-    {
-      "company": "Sunstone Hotel Investors, Inc.",
-      "form": "8-K",
-      "accession": "0001295810-26-000011",
-      "accepted_at": "2026-12-09T12:30:22.000Z",
-      "first_seen_at": "2026-12-09T12:46:01.820Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1295810/000129581026000011/0001295810-26-000011-index.htm"
-    },
-    {
-      "company": "Trilogy Metals Inc.",
-      "form": "8-K",
-      "accession": "0001279569-26-001138",
-      "accepted_at": "2026-12-09T12:24:02.000Z",
-      "first_seen_at": "2026-12-09T12:46:01.820Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1543418/000127956926001138/0001279569-26-001138-index.htm"
-    },
-    {
-      "company": "Kanzhun Ltd",
-      "form": "6-K",
-      "accession": "0001104659-26-135765",
-      "accepted_at": "2026-12-09T12:22:29.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1842827/000110465926135765/0001104659-26-135765-index.htm"
-    },
-    {
-      "company": "SMITH & NEPHEW PLC",
-      "form": "6-K",
-      "accession": "0001654954-26-010453",
-      "accepted_at": "2026-12-09T12:18:41.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/845982/000165495426010453/0001654954-26-010453-index.htm"
-    },
-    {
-      "company": "CAMPBELL'S Co",
-      "form": "8-K",
-      "accession": "0000016732-26-000040",
-      "accepted_at": "2026-12-09T12:17:30.000Z",
-      "first_seen_at": "2026-12-09T12:46:01.820Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/0000016732-26-000040-index.htm"
-    },
-    {
-      "company": "WILLIS LEASE FINANCE CORP",
-      "form": "8-K",
-      "accession": "0001018164-26-000096",
-      "accepted_at": "2026-12-09T12:14:52.000Z",
-      "first_seen_at": "2026-12-09T12:46:01.820Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1018164/000101816426000096/0001018164-26-000096-index.htm"
-    },
-    {
-      "company": "Virax Biolabs Group Ltd",
-      "form": "6-K",
-      "accession": "0001193125-26-491554",
-      "accepted_at": "2026-12-09T12:13:55.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1885827/000119312526491554/0001193125-26-491554-index.htm"
-    },
-    {
-      "company": "NICE Ltd.",
-      "form": "6-K",
-      "accession": "0001178913-26-005605",
-      "accepted_at": "2026-12-09T12:10:01.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1003935/000117891326005605/0001178913-26-005605-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-09T20:48:04.077Z",
-  "latest_poll_at": "2026-12-09T20:47:32.309Z"
+  "generated_at": "2026-12-09T21:03:20.600Z",
+  "latest_poll_at": "2026-12-09T21:02:52.661Z"
 }
