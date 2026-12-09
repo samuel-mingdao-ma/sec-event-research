@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "NU SKIN ENTERPRISES, INC.",
+      "form": "8-K",
+      "accession": "0001140361-26-047473",
+      "accepted_at": "2026-12-09T15:22:09.000Z",
+      "first_seen_at": "2026-12-09T15:22:50.016Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126047473/0001140361-26-047473-index.htm"
+    },
+    {
       "company": "DESCARTES SYSTEMS GROUP INC",
       "form": "6-K",
       "accession": "0000929638-26-004588",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-09T11:05:12.000Z",
       "first_seen_at": "2026-12-09T11:13:23.486Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1306830/000130683026000143/0001306830-26-000143-index.htm"
-    },
-    {
-      "company": "TEG OVERSEAS, INC.",
-      "form": "8-K",
-      "accession": "0001213900-26-127827",
-      "accepted_at": "2026-12-09T11:04:20.000Z",
-      "first_seen_at": "2026-12-09T11:13:23.486Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1999261/000121390026127827/0001213900-26-127827-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-09T15:17:49.179Z",
-  "latest_poll_at": "2026-12-09T15:16:53.938Z"
+  "generated_at": "2026-12-09T15:33:04.287Z",
+  "latest_poll_at": "2026-12-09T15:32:59.912Z"
 }
