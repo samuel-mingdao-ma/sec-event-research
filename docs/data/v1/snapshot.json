@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Cadeler A/S",
+      "form": "6-K",
+      "accession": "0001978867-26-000161",
+      "accepted_at": "2026-12-09T15:46:53.000Z",
+      "first_seen_at": "2026-12-09T15:47:55.399Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1978867/000197886726000161/0001978867-26-000161-index.htm"
+    },
+    {
+      "company": "RAPID MICRO BIOSYSTEMS, INC.",
+      "form": "8-K",
+      "accession": "0001104659-26-135829",
+      "accepted_at": "2026-12-09T15:40:46.000Z",
+      "first_seen_at": "2026-12-09T15:41:51.884Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926135829/0001104659-26-135829-index.htm"
+    },
+    {
       "company": "NU SKIN ENTERPRISES, INC.",
       "form": "8-K",
       "accession": "0001140361-26-047473",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-09T11:05:35.000Z",
       "first_seen_at": "2026-12-09T11:13:25.881Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1445930/000119312526491491/0001193125-26-491491-index.htm"
-    },
-    {
-      "company": "Grupo Aeromexico, S.A.B. de C.V.",
-      "form": "6-K",
-      "accession": "0001561861-26-000095",
-      "accepted_at": "2026-12-09T11:05:13.000Z",
-      "first_seen_at": "2026-12-09T11:13:25.881Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1561861/000156186126000095/0001561861-26-000095-index.htm"
-    },
-    {
-      "company": "Celanese Corp",
-      "form": "8-K",
-      "accession": "0001306830-26-000143",
-      "accepted_at": "2026-12-09T11:05:12.000Z",
-      "first_seen_at": "2026-12-09T11:13:23.486Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1306830/000130683026000143/0001306830-26-000143-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-09T15:33:04.287Z",
-  "latest_poll_at": "2026-12-09T15:32:59.912Z"
+  "generated_at": "2026-12-09T15:48:17.359Z",
+  "latest_poll_at": "2026-12-09T15:47:56.089Z"
 }
