@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Upland Software, Inc.",
+      "form": "8-K",
+      "accession": "0001505155-26-000089",
+      "accepted_at": "2026-12-09T22:30:11.000Z",
+      "first_seen_at": "2026-12-09T22:30:37.176Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1505155/000150515526000089/0001505155-26-000089-index.htm"
+    },
+    {
+      "company": "FG Communities Holdings Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-056067",
+      "accepted_at": "2026-12-09T22:29:34.000Z",
+      "first_seen_at": "2026-12-09T22:30:37.176Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226056067/0001493152-26-056067-index.htm"
+    },
+    {
       "company": "Nuvve Holding Corp.",
       "form": "8-K",
       "accession": "0001836875-26-000100",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-09T21:15:24.000Z",
       "first_seen_at": "2026-12-09T21:16:30.844Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126047536/0001140361-26-047536-index.htm"
-    },
-    {
-      "company": "Sound Point Meridian Capital, Inc.",
-      "form": "8-K",
-      "accession": "0001829126-26-013270",
-      "accepted_at": "2026-12-09T21:15:18.000Z",
-      "first_seen_at": "2026-12-09T21:16:30.844Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1930147/000182912626013270/0001829126-26-013270-index.htm"
-    },
-    {
-      "company": "PURPLE BIOTECH LTD.",
-      "form": "6-K",
-      "accession": "0001213900-26-128042",
-      "accepted_at": "2026-12-09T21:15:15.000Z",
-      "first_seen_at": "2026-12-09T21:16:32.080Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1614744/000121390026128042/0001213900-26-128042-index.htm"
     }
   ],
   "guidance": [
@@ -1354,6 +1354,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-09T22:30:23.447Z",
-  "latest_poll_at": "2026-12-09T22:29:37.542Z"
+  "generated_at": "2026-12-09T22:45:37.486Z",
+  "latest_poll_at": "2026-12-09T22:45:37.426Z"
 }
