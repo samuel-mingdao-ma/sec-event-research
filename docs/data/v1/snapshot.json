@@ -2,12 +2,60 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "SEI INVESTMENTS CO",
+      "form": "8-K",
+      "accession": "0000350894-26-000065",
+      "accepted_at": "2026-12-09T16:29:21.000Z",
+      "first_seen_at": "2026-12-09T16:29:55.971Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/350894/000035089426000065/0000350894-26-000065-index.htm"
+    },
+    {
+      "company": "ENI SPA",
+      "form": "6-K",
+      "accession": "0001174947-26-001034",
+      "accepted_at": "2026-12-09T16:26:29.000Z",
+      "first_seen_at": "2026-12-09T16:27:56.345Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726001034/0001174947-26-001034-index.htm"
+    },
+    {
+      "company": "Sanofi",
+      "form": "6-K",
+      "accession": "0001193125-26-491732",
+      "accepted_at": "2026-12-09T16:22:54.000Z",
+      "first_seen_at": "2026-12-09T16:24:56.590Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526491732/0001193125-26-491732-index.htm"
+    },
+    {
+      "company": "Electrovaya Inc.",
+      "form": "6-K",
+      "accession": "0001493152-26-055969",
+      "accepted_at": "2026-12-09T16:20:40.000Z",
+      "first_seen_at": "2026-12-09T16:21:56.790Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1844450/000149315226055969/0001493152-26-055969-index.htm"
+    },
+    {
+      "company": "ALPHA MODUS HOLDINGS, INC.",
+      "form": "8-K",
+      "accession": "0001493152-26-055968",
+      "accepted_at": "2026-12-09T16:20:33.000Z",
+      "first_seen_at": "2026-12-09T16:21:55.474Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226055968/0001493152-26-055968-index.htm"
+    },
+    {
       "company": "GSK plc",
       "form": "6-K",
       "accession": "0001654954-26-010458",
       "accepted_at": "2026-12-09T16:13:43.000Z",
       "first_seen_at": "2026-12-09T16:15:07.563Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010458/0001654954-26-010458-index.htm"
+    },
+    {
+      "company": "Cadeler plc",
+      "form": "6-K",
+      "accession": "0002063345-26-000025",
+      "accepted_at": "2026-12-09T16:09:55.000Z",
+      "first_seen_at": "2026-12-09T16:25:56.220Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2063345/000206334526000025/0002063345-26-000025-index.htm"
     },
     {
       "company": "Nature's Miracle Holding Inc.",
@@ -752,54 +800,6 @@
       "accepted_at": "2026-12-09T11:33:14.000Z",
       "first_seen_at": "2026-12-09T12:46:08.176Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1821468/000119312526491519/0001193125-26-491519-index.htm"
-    },
-    {
-      "company": "FERRELLGAS PARTNERS FINANCE CORP",
-      "form": "8-K",
-      "accession": "0001104659-26-135742",
-      "accepted_at": "2026-12-09T11:30:24.000Z",
-      "first_seen_at": "2026-12-09T12:46:01.820Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1012493/000110465926135742/0001104659-26-135742-index.htm"
-    },
-    {
-      "company": "Helport AI Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-127837",
-      "accepted_at": "2026-12-09T11:30:02.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2001699/000121390026127837/0001213900-26-127837-index.htm"
-    },
-    {
-      "company": "Sibanye Stillwater Ltd",
-      "form": "6-K",
-      "accession": "0001205613-26-000089",
-      "accepted_at": "2026-12-09T11:24:59.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1786909/000120561326000089/0001205613-26-000089-index.htm"
-    },
-    {
-      "company": "ATA Creativity Global",
-      "form": "6-K",
-      "accession": "0001104659-26-135731",
-      "accepted_at": "2026-12-09T11:21:02.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1420529/000110465926135731/0001104659-26-135731-index.htm"
-    },
-    {
-      "company": "SENTIENT BRANDS HOLDINGS INC.",
-      "form": "8-K",
-      "accession": "0001493152-26-055930",
-      "accepted_at": "2026-12-09T11:12:46.000Z",
-      "first_seen_at": "2026-12-09T11:13:23.486Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1358633/000149315226055930/0001493152-26-055930-index.htm"
-    },
-    {
-      "company": "Hafnia Ltd",
-      "form": "6-K",
-      "accession": "0001140361-26-047440",
-      "accepted_at": "2026-12-09T11:11:21.000Z",
-      "first_seen_at": "2026-12-09T11:13:25.881Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1815779/000114036126047440/0001140361-26-047440-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-09T16:18:46.208Z",
-  "latest_poll_at": "2026-12-09T16:18:05.191Z"
+  "generated_at": "2026-12-09T16:34:01.667Z",
+  "latest_poll_at": "2026-12-09T16:34:00.846Z"
 }
