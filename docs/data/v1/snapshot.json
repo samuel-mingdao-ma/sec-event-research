@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "GSK plc",
+      "form": "6-K",
+      "accession": "0001654954-26-010458",
+      "accepted_at": "2026-12-09T16:13:43.000Z",
+      "first_seen_at": "2026-12-09T16:15:07.563Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010458/0001654954-26-010458-index.htm"
+    },
+    {
+      "company": "Nature's Miracle Holding Inc.",
+      "form": "8-K",
+      "accession": "0001185185-26-005886",
+      "accepted_at": "2026-12-09T16:05:05.000Z",
+      "first_seen_at": "2026-12-09T16:05:54.361Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1947861/000118518526005886/0001185185-26-005886-index.htm"
+    },
+    {
+      "company": "Cadeler A/S",
+      "form": "6-K",
+      "accession": "0001978867-26-000163",
+      "accepted_at": "2026-12-09T16:02:58.000Z",
+      "first_seen_at": "2026-12-09T16:03:54.884Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1978867/000197886726000163/0001978867-26-000163-index.htm"
+    },
+    {
       "company": "Cadeler A/S",
       "form": "6-K",
       "accession": "0001978867-26-000161",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-09T11:11:21.000Z",
       "first_seen_at": "2026-12-09T11:13:25.881Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1815779/000114036126047440/0001140361-26-047440-index.htm"
-    },
-    {
-      "company": "MILLICOM INTERNATIONAL CELLULAR SA",
-      "form": "6-K",
-      "accession": "0000950103-26-019020",
-      "accepted_at": "2026-12-09T11:10:25.000Z",
-      "first_seen_at": "2026-12-09T11:13:25.881Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326019020/0000950103-26-019020-index.htm"
-    },
-    {
-      "company": "Target Global Acquisition I Corp.",
-      "form": "8-K",
-      "accession": "0001213900-26-127830",
-      "accepted_at": "2026-12-09T11:08:33.000Z",
-      "first_seen_at": "2026-12-09T11:13:23.486Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1847355/000121390026127830/0001213900-26-127830-index.htm"
-    },
-    {
-      "company": "KB Financial Group Inc.",
-      "form": "6-K",
-      "accession": "0001193125-26-491491",
-      "accepted_at": "2026-12-09T11:05:35.000Z",
-      "first_seen_at": "2026-12-09T11:13:25.881Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1445930/000119312526491491/0001193125-26-491491-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-09T15:48:17.359Z",
-  "latest_poll_at": "2026-12-09T15:47:56.089Z"
+  "generated_at": "2026-12-09T16:18:46.208Z",
+  "latest_poll_at": "2026-12-09T16:18:05.191Z"
 }
