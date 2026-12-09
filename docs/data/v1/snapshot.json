@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "DSS, INC.",
+      "form": "8-K",
+      "accession": "0001493152-26-055971",
+      "accepted_at": "2026-12-09T16:48:25.000Z",
+      "first_seen_at": "2026-12-09T16:49:02.694Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/771999/000149315226055971/0001493152-26-055971-index.htm"
+    },
+    {
+      "company": "Novelis Inc.",
+      "form": "8-K",
+      "accession": "0001304280-26-000046",
+      "accepted_at": "2026-12-09T16:40:04.000Z",
+      "first_seen_at": "2026-12-09T16:40:58.565Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1304280/000130428026000046/0001304280-26-000046-index.htm"
+    },
+    {
       "company": "SEI INVESTMENTS CO",
       "form": "8-K",
       "accession": "0000350894-26-000065",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-09T11:44:28.000Z",
       "first_seen_at": "2026-12-09T12:46:08.176Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/835403/000165495426010449/0001654954-26-010449-index.htm"
-    },
-    {
-      "company": "DIAGEO PLC",
-      "form": "6-K",
-      "accession": "0001654954-26-010447",
-      "accepted_at": "2026-12-09T11:36:52.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/835403/000165495426010447/0001654954-26-010447-index.htm"
-    },
-    {
-      "company": "17 Education & Technology Group Inc.",
-      "form": "6-K",
-      "accession": "0001193125-26-491519",
-      "accepted_at": "2026-12-09T11:33:14.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1821468/000119312526491519/0001193125-26-491519-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-09T16:34:01.667Z",
-  "latest_poll_at": "2026-12-09T16:34:00.846Z"
+  "generated_at": "2026-12-09T16:49:15.604Z",
+  "latest_poll_at": "2026-12-09T16:49:03.637Z"
 }
