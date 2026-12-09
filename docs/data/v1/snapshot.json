@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Enerflex Ltd.",
+      "form": "6-K",
+      "accession": "0001193125-26-491772",
+      "accepted_at": "2026-12-09T16:57:59.000Z",
+      "first_seen_at": "2026-12-09T16:59:03.423Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1904856/000119312526491772/0001193125-26-491772-index.htm"
+    },
+    {
       "company": "DSS, INC.",
       "form": "8-K",
       "accession": "0001493152-26-055971",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-09T11:45:14.000Z",
       "first_seen_at": "2026-12-09T12:46:01.820Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054126000150/0001670541-26-000150-index.htm"
-    },
-    {
-      "company": "DIAGEO PLC",
-      "form": "6-K",
-      "accession": "0001654954-26-010449",
-      "accepted_at": "2026-12-09T11:44:28.000Z",
-      "first_seen_at": "2026-12-09T12:46:08.176Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/835403/000165495426010449/0001654954-26-010449-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-09T16:49:15.604Z",
-  "latest_poll_at": "2026-12-09T16:49:03.637Z"
+  "generated_at": "2026-12-09T17:04:28.302Z",
+  "latest_poll_at": "2026-12-09T17:04:15.230Z"
 }
