@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "DESCARTES SYSTEMS GROUP INC",
+      "form": "6-K",
+      "accession": "0000929638-26-004588",
+      "accepted_at": "2026-12-09T15:05:17.000Z",
+      "first_seen_at": "2026-12-09T15:05:49.472Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1050140/000092963826004588/0000929638-26-004588-index.htm"
+    },
+    {
       "company": "Dermata Therapeutics, Inc.",
       "form": "8-K",
       "accession": "0001493152-26-055965",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-09T11:04:20.000Z",
       "first_seen_at": "2026-12-09T11:13:23.486Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1999261/000121390026127827/0001213900-26-127827-index.htm"
-    },
-    {
-      "company": "ASE Technology Holding Co., Ltd.",
-      "form": "6-K",
-      "accession": "0000950103-26-019019",
-      "accepted_at": "2026-12-09T11:03:11.000Z",
-      "first_seen_at": "2026-12-09T11:13:25.881Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/0000950103-26-019019-index.htm"
     }
   ],
   "guidance": [
@@ -1309,6 +1309,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-09T15:02:28.894Z",
-  "latest_poll_at": "2026-12-09T15:01:50.213Z"
+  "generated_at": "2026-12-09T15:17:49.179Z",
+  "latest_poll_at": "2026-12-09T15:16:53.938Z"
 }
