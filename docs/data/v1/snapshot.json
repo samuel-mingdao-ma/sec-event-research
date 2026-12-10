@@ -2,6 +2,94 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "PSYENCE BIOMEDICAL LTD.",
+      "form": "6-K",
+      "accession": "0001213900-26-128478",
+      "accepted_at": "2026-12-10T22:29:58.000Z",
+      "first_seen_at": "2026-12-10T22:30:45.140Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1985062/000121390026128478/0001213900-26-128478-index.htm"
+    },
+    {
+      "company": "Flux Power Holdings, Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-056244",
+      "accepted_at": "2026-12-10T22:29:00.000Z",
+      "first_seen_at": "2026-12-10T22:29:43.265Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226056244/0001493152-26-056244-index.htm"
+    },
+    {
+      "company": "Transportation & Logistics Systems, Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-056243",
+      "accepted_at": "2026-12-10T22:27:03.000Z",
+      "first_seen_at": "2026-12-10T22:27:43.508Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226056243/0001493152-26-056243-index.htm"
+    },
+    {
+      "company": "YYForce Inc.",
+      "form": "6-K",
+      "accession": "0001213900-26-128474",
+      "accepted_at": "2026-12-10T22:26:20.000Z",
+      "first_seen_at": "2026-12-10T22:26:43.647Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1985337/000121390026128474/0001213900-26-128474-index.htm"
+    },
+    {
+      "company": "SEI INVESTMENTS CO",
+      "form": "8-K",
+      "accession": "0000929638-26-004666",
+      "accepted_at": "2026-12-10T22:22:39.000Z",
+      "first_seen_at": "2026-12-10T22:23:42.892Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/350894/000092963826004666/0000929638-26-004666-index.htm"
+    },
+    {
+      "company": "Vivakor, Inc.",
+      "form": "8-K",
+      "accession": "0001829126-26-013362",
+      "accepted_at": "2026-12-10T22:17:34.000Z",
+      "first_seen_at": "2026-12-10T22:18:42.729Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1450704/000182912626013362/0001829126-26-013362-index.htm"
+    },
+    {
+      "company": "CASEYS GENERAL STORES INC",
+      "form": "8-K",
+      "accession": "0001999371-26-027429",
+      "accepted_at": "2026-12-10T22:16:22.000Z",
+      "first_seen_at": "2026-12-10T22:17:42.702Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/726958/000199937126027429/0001999371-26-027429-index.htm"
+    },
+    {
+      "company": "CITIGROUP INC",
+      "form": "8-K",
+      "accession": "0001104659-26-136290",
+      "accepted_at": "2026-12-10T22:16:07.000Z",
+      "first_seen_at": "2026-12-10T22:16:42.851Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926136290/0001104659-26-136290-index.htm"
+    },
+    {
+      "company": "SOAR AI, Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-056237",
+      "accepted_at": "2026-12-10T22:15:28.000Z",
+      "first_seen_at": "2026-12-10T22:16:42.851Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226056237/0001493152-26-056237-index.htm"
+    },
+    {
+      "company": "FG Communities Holdings Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-056236",
+      "accepted_at": "2026-12-10T22:15:18.000Z",
+      "first_seen_at": "2026-12-10T22:15:42.425Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226056236/0001493152-26-056236-index.htm"
+    },
+    {
+      "company": "IONIS PHARMACEUTICALS INC",
+      "form": "8-K",
+      "accession": "0001140361-26-047707",
+      "accepted_at": "2026-12-10T22:14:49.000Z",
+      "first_seen_at": "2026-12-10T22:15:42.425Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126047707/0001140361-26-047707-index.htm"
+    },
+    {
       "company": "Intercorp Financial Services Inc.",
       "form": "6-K",
       "accession": "0001193125-26-493380",
@@ -712,94 +800,6 @@
       "accepted_at": "2026-12-10T21:16:34.000Z",
       "first_seen_at": "2026-12-10T21:23:00.011Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/844965/000084496526000077/0000844965-26-000077-index.htm"
-    },
-    {
-      "company": "EMBRAER S.A.",
-      "form": "6-K",
-      "accession": "0001292814-26-005492",
-      "accepted_at": "2026-12-10T21:16:30.000Z",
-      "first_seen_at": "2026-12-10T21:38:47.143Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1355444/000129281426005492/0001292814-26-005492-index.htm"
-    },
-    {
-      "company": "Liminatus Pharma, Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-136250",
-      "accepted_at": "2026-12-10T21:15:40.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926136250/0001104659-26-136250-index.htm"
-    },
-    {
-      "company": "Vertex, Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-136251",
-      "accepted_at": "2026-12-10T21:15:32.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/0001104659-26-136251-index.htm"
-    },
-    {
-      "company": "AtlasClear Holdings, Inc.",
-      "form": "8-K",
-      "accession": "0001493152-26-056186",
-      "accepted_at": "2026-12-10T21:15:25.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226056186/0001493152-26-056186-index.htm"
-    },
-    {
-      "company": "STEVEN MADDEN, LTD.",
-      "form": "8-K",
-      "accession": "0001493152-26-056185",
-      "accepted_at": "2026-12-10T21:15:24.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/913241/000149315226056185/0001493152-26-056185-index.htm"
-    },
-    {
-      "company": "BALCHEM CORP",
-      "form": "8-K",
-      "accession": "0001140361-26-047679",
-      "accepted_at": "2026-12-10T21:15:23.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/9326/000114036126047679/0001140361-26-047679-index.htm"
-    },
-    {
-      "company": "Madison Square Garden Entertainment Corp.",
-      "form": "8-K",
-      "accession": "0001193125-26-493232",
-      "accepted_at": "2026-12-10T21:15:17.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1952073/000119312526493232/0001193125-26-493232-index.htm"
-    },
-    {
-      "company": "RedCloud Holdings plc",
-      "form": "6-K",
-      "accession": "0001493152-26-056187",
-      "accepted_at": "2026-12-10T21:15:16.000Z",
-      "first_seen_at": "2026-12-10T21:38:47.143Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2027360/000149315226056187/0001493152-26-056187-index.htm"
-    },
-    {
-      "company": "Azora Therapeutics, Inc. (DE)",
-      "form": "8-K",
-      "accession": "0001213900-26-128408",
-      "accepted_at": "2026-12-10T21:15:16.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026128408/0001213900-26-128408-index.htm"
-    },
-    {
-      "company": "ARGAN INC",
-      "form": "8-K",
-      "accession": "0001104659-26-136248",
-      "accepted_at": "2026-12-10T21:15:11.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926136248/0001104659-26-136248-index.htm"
-    },
-    {
-      "company": "BILL Holdings, Inc.",
-      "form": "8-K",
-      "accession": "0001628280-26-078403",
-      "accepted_at": "2026-12-10T21:14:18.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1786352/000162828026078403/0001628280-26-078403-index.htm"
     }
   ],
   "guidance": [
@@ -1429,6 +1429,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-10T22:15:35.060Z",
-  "latest_poll_at": "2026-12-10T22:14:46.981Z"
+  "generated_at": "2026-12-10T22:31:39.144Z",
+  "latest_poll_at": "2026-12-10T22:30:48.636Z"
 }
