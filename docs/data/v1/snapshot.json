@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Bakkt, Inc.",
+      "form": "8-K",
+      "accession": "0001628280-26-078453",
+      "accepted_at": "2026-12-10T22:31:05.000Z",
+      "first_seen_at": "2026-12-10T22:32:43.502Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1820302/000162828026078453/0001628280-26-078453-index.htm"
+    },
+    {
+      "company": "Hall Chadwick Acquisition Corp",
+      "form": "8-K",
+      "accession": "0001829126-26-013364",
+      "accepted_at": "2026-12-10T22:30:26.000Z",
+      "first_seen_at": "2026-12-10T22:31:53.394Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2079013/000182912626013364/0001829126-26-013364-index.htm"
+    },
+    {
+      "company": "Planet 13 Holdings Inc.",
+      "form": "8-K",
+      "accession": "0001437749-26-039398",
+      "accepted_at": "2026-12-10T22:30:20.000Z",
+      "first_seen_at": "2026-12-10T22:31:53.394Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1813452/000143774926039398/0001437749-26-039398-index.htm"
+    },
+    {
       "company": "PSYENCE BIOMEDICAL LTD.",
       "form": "6-K",
       "accession": "0001213900-26-128478",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-10T21:17:16.000Z",
       "first_seen_at": "2026-12-10T21:23:00.011Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1423221/000117184326007993/0001171843-26-007993-index.htm"
-    },
-    {
-      "company": "ADAMAS TRUST, INC.",
-      "form": "8-K",
-      "accession": "0001273685-26-000080",
-      "accepted_at": "2026-12-10T21:16:52.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1273685/000127368526000080/0001273685-26-000080-index.htm"
-    },
-    {
-      "company": "COLUMBUS MCKINNON CORP",
-      "form": "8-K",
-      "accession": "0001005229-26-000075",
-      "accepted_at": "2026-12-10T21:16:52.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1005229/000100522926000075/0001005229-26-000075-index.htm"
-    },
-    {
-      "company": "TETRA TECHNOLOGIES INC",
-      "form": "8-K",
-      "accession": "0000844965-26-000077",
-      "accepted_at": "2026-12-10T21:16:34.000Z",
-      "first_seen_at": "2026-12-10T21:23:00.011Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/844965/000084496526000077/0000844965-26-000077-index.htm"
     }
   ],
   "guidance": [
@@ -1429,6 +1429,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-10T22:31:39.144Z",
-  "latest_poll_at": "2026-12-10T22:30:48.636Z"
+  "generated_at": "2026-12-10T22:47:14.236Z",
+  "latest_poll_at": "2026-12-10T22:46:45.804Z"
 }
