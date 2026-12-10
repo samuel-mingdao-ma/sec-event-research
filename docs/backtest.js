@@ -65,6 +65,110 @@
     return detail;
   }
 
+  // Use one zero-centered scale per study, including when the holding period changes.
+  function comparison(study, id, title) {
+    const horizons = study.horizons;
+    const measured = horizon => horizon.completed > 0 &&
+      Number.isFinite(horizon.mean_net_return) && Number.isFinite(horizon.mean_spy_return);
+    const complete = horizons.filter(measured);
+    const largest = Math.max(0, ...complete.flatMap(h => [
+      Math.abs(h.mean_net_return), Math.abs(h.mean_spy_return)
+    ])) * 100;
+    const magnitude = 10 ** Math.floor(Math.log10(largest || 1));
+    const multiple = [1, 2, 4, 5, 8, 10].find(n => n * magnitude >= largest);
+    const bound = (multiple || 10) * magnitude;
+    const axisLabel = new Intl.NumberFormat("en-US", {maximumSignificantDigits: 3}).format(bound) + "%";
+    const signed = (value, unit = "%") => (value >= 0.00005 ? "+" : "") + returns(value, unit);
+
+    const figure = el("figure", null, "bt-comparison");
+    const header = el("div", null, "bt-chart-header");
+    const heading = el("h3", "Return comparison");
+    heading.id = id + "-chart-title";
+    figure.setAttribute("aria-labelledby", heading.id);
+    const controls = el("fieldset", null, "bt-horizons");
+    controls.append(el("legend", "Holding period for " + title, "sr-only"));
+    header.append(heading, controls);
+
+    const layout = el("div", null, "bt-comparison-body");
+    const metric = el("div", null, "bt-comparison-metric");
+    const excess = el("strong", empty, "bt-excess");
+    const sample = el("p", null, "bt-chart-count");
+    metric.append(el("p", "Mean excess vs. SPY", "bt-metric-label"), excess, sample);
+
+    const plot = el("div", null, "bt-plot");
+    const series = [
+      {label: "Top 10 after costs", key: "mean_net_return"},
+      {label: "SPY before costs", key: "mean_spy_return"}
+    ].map(({label, key}, index) => {
+      const row = el("div", null, "bt-plot-row");
+      const track = el("div", null, "bt-track");
+      track.setAttribute("aria-hidden", "true");
+      const bar = el("span", null, index === 0 ? "bt-return-bar" : "bt-return-bar bt-benchmark");
+      const value = el("strong", null, "bt-chart-value");
+      track.append(bar);
+      row.append(el("span", label, "bt-series-name"), value, track);
+      plot.append(row);
+      return {key, bar, value};
+    });
+    const axis = el("div", null, "bt-axis");
+    axis.setAttribute("aria-hidden", "true");
+    axis.append(el("span", "−" + axisLabel), el("span", "0%"), el("span", "+" + axisLabel));
+    plot.append(axis);
+
+    const unmeasured = el("p", null, "bt-chart-empty");
+    const description = el("p", null, "sr-only");
+    description.setAttribute("aria-live", "polite");
+    description.setAttribute("aria-atomic", "true");
+    layout.append(metric, plot, unmeasured);
+    figure.append(header, layout, description);
+
+    function select(horizon) {
+      const available = measured(horizon);
+      const period = horizon.sessions + (horizon.sessions === 1 ? " session" : " sessions");
+      const count = horizon.completed + (horizon.completed === 1 ? " completed entry" : " completed entries");
+      sample.textContent = count;
+      plot.hidden = !available;
+      unmeasured.hidden = available;
+      if (!available) {
+        excess.textContent = empty;
+        const states = [];
+        if (horizon.pending) states.push(horizon.pending + " pending");
+        if (horizon.missing_prices) states.push(horizon.missing_prices + " missing prices");
+        if (horizon.ineligible) states.push(horizon.ineligible + " ineligible");
+        unmeasured.textContent = "No measured returns for this holding period." +
+          (states.length ? " Entry status · " + states.join(" · ") + "." : "");
+        description.textContent = period + ". " + unmeasured.textContent;
+        return;
+      }
+      excess.replaceChildren(signed(horizon.mean_excess, ""), el("small", "pp"));
+      for (const {key, bar, value} of series) {
+        const result = horizon[key];
+        const width = Math.min(50, Math.abs(result) * 100 / bound * 50);
+        bar.style.width = width + "%";
+        bar.style.left = (result < 0 ? 50 - width : 50) + "%";
+        value.textContent = signed(result);
+      }
+      description.textContent = period + ". " + count + ". Top 10 after costs " +
+        signed(horizon.mean_net_return) + ". SPY before costs " + signed(horizon.mean_spy_return) +
+        ". Mean excess " + signed(horizon.mean_excess, " percentage points") + ".";
+    }
+
+    const initial = complete.length ? complete[complete.length - 1] : horizons[0];
+    for (const horizon of horizons) {
+      const choice = el("label");
+      const radio = el("input");
+      radio.type = "radio";
+      radio.name = id + "-holding-period";
+      radio.value = horizon.sessions;
+      radio.checked = horizon === initial;
+      radio.addEventListener("change", () => { if (radio.checked) select(horizon); });
+      choice.append(radio, el("span", horizon.sessions + (horizon.sessions === 1 ? " session" : " sessions")));
+      controls.append(choice);
+    }
+    select(initial);
+    return figure;
+  }
+
   function overview(study, title) {
     const panel = el("div", null, "bt-panel");
     const data = study.horizons;
@@ -223,6 +327,7 @@
       return;
     }
     const fragment = document.createDocumentFragment();
+    if (study.horizons.length) fragment.append(comparison(study, id, title));
     if (historical) fragment.append(el("p", study.coverage_summary || study.scope, "bt-scope"));
     if (study.cohorts.length || (study.first_session && study.last_session)) {
       const first = study.first_session || study.cohorts[0].entry_date;

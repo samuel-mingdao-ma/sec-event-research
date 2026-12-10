@@ -225,6 +225,17 @@ $("search").addEventListener("input",e=>{Object.assign(state[current],{query:e.t
 $("filter").addEventListener("change",e=>{Object.assign(state[current],{filter:e.target.value,page:0});paintList();});
 $("prev").addEventListener("click",()=>{state[current].page--;paintList();});
 $("next").addEventListener("click",()=>{state[current].page++;paintList();});
+function markCurrentSection() {
+  const nav = document.querySelector(".site-nav");
+  const filings = ["#filing-monitor", "#workspace", "#method"].includes(location.hash);
+  const rankingsLink = nav.querySelector('a[href$="#rankings"]');
+  const filingsLink = nav.querySelector('a[href$="#filing-monitor"]');
+  if (!rankingsLink || !filingsLink) return;
+  (filings ? rankingsLink : filingsLink).removeAttribute("aria-current");
+  (filings ? filingsLink : rankingsLink).setAttribute("aria-current", "location");
+}
+markCurrentSection();
+window.addEventListener("hashchange", markCurrentSection);
 const pgHost = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i), project = location.pathname.split("/")[1];
 if (pgHost && /^[a-zA-Z0-9_.-]+$/.test(project)) {
   $("repo-link").href="https://github.com/"+pgHost[1]+"/"+project;

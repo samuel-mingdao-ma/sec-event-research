@@ -4,6 +4,7 @@
   const find = id => document.getElementById(id);
   const board = find("rank-board");
   const filter = find("rank-filter");
+  const sourceFilter = find("rank-source-filter");
   const refresh = find("rank-refresh");
   const pageSize = 6;
   const eventLabels = {
@@ -123,6 +124,33 @@
     return link;
   }
 
+  function sourceKinds(row) {
+    const kinds = new Set();
+    for (const event of row.events) {
+      kinds.add(event.kind);
+      for (const other of event.corroboration || []) kinds.add(other.kind);
+    }
+    return kinds;
+  }
+
+  function driver(row) {
+    const lead = row.events.reduce((best, event) => Math.abs(event.points) > Math.abs(best.points) ? event : best);
+    const labels = [...new Set([lead, ...row.events].map(event => eventLabels[event.category]).filter(Boolean))];
+    const kinds = sourceKinds(row);
+    const sources = [["sec", "SEC filing"], ["news", "Company news"]]
+      .filter(([kind]) => kinds.has(kind)).map(([, label]) => label);
+    const box = node("span", null, "rank-driver");
+    const meta = node("span", null, "rank-driver-meta");
+    if (labels.length) {
+      const visible = labels.slice(0, 2).join(" · ");
+      meta.append(node("strong", visible + (labels.length > 2 ? " +" + (labels.length - 2) : ""), "rank-signal"));
+    }
+    if (sources.length) meta.append(node("span", sources.join(" + "), "rank-driver-sources"));
+    const explanation = lead.kind === "sec" ? lead.reason || lead.title : lead.title;
+    box.append(meta, node("span", explanation, "rank-driver-text"));
+    return box;
+  }
+
   function renderRow(row, opened) {
     const details = node("details", null, "rank-row");
     details.dataset.symbol = row.symbol;
@@ -130,11 +158,10 @@
     const summary = node("summary", null, "rank-grid");
     const issuer = node("span", null, "rank-issuer");
     issuer.append(node("strong", row.symbol, "rank-ticker"), node("span", row.name, "rank-company"));
-    const lead = row.events.reduce((best, event) => Math.abs(event.points) > Math.abs(best.points) ? event : best);
     const caret = node("span", null, "rank-caret");
     caret.setAttribute("aria-hidden", "true");
-    summary.append(node("span", row.rank, "rank-position"), issuer, node("span", lead.title, "rank-driver"),
-      points(row.score), caret, node("span", ". Open for score breakdown and sources.", "sr-only"));
+    summary.append(node("span", row.rank, "rank-position"), issuer, driver(row),
+      points(row.score), caret, node("span", ". Score breakdown and sources.", "sr-only"));
     const detail = node("div", null, "rank-detail");
     const profiles = node("div", null, "rank-profile-links");
     profiles.append(profileLink(row.symbol, row.symbol + " market data and news"));
@@ -153,9 +180,12 @@
   }
 
   function filtered() {
-    if (filter.value === "positive") return snapshot.rows.filter(row => row.score > 0);
-    if (filter.value === "negative") return snapshot.rows.filter(row => row.score < 0);
-    return snapshot.rows;
+    const kind = sourceFilter?.value || "all";
+    return snapshot.rows.filter(row => {
+      if (filter.value === "positive" && row.score <= 0) return false;
+      if (filter.value === "negative" && row.score >= 0) return false;
+      return kind === "all" || sourceKinds(row).has(kind);
+    });
   }
 
   function renderBoard() {
@@ -171,14 +201,26 @@
     if (visible.length) {
       const columns = node("div", null, "rank-grid rank-columns");
       columns.setAttribute("aria-hidden", "true");
-      columns.append(node("span", "Rank"), node("span", "Stock"), node("span", "Key disclosure", "rank-driver-label"),
+      columns.append(node("span", "Rank"), node("span", "Stock"), node("span", "Why it ranks", "rank-driver-label"),
         node("span", "Score", "rank-score-label"));
       board.replaceChildren(columns, ...visible.map(row => renderRow(row, openedSymbols.has(row.symbol))));
     } else {
-      const label = filter.value === "all"
-        ? "No qualifying stock signals in this window."
-        : "No stocks with " + filter.value + " scores in this window.";
-      board.replaceChildren(node("p", label, "empty"));
+      const empty = node("div", null, "empty rank-empty");
+      const hasFilters = filter.value !== "all" || (sourceFilter && sourceFilter.value !== "all");
+      empty.append(node("p", hasFilters ? "No ranked stocks match these filters." : "No qualifying stock signals in this window."));
+      if (hasFilters) {
+        const clear = node("button", "Clear filters", "rank-clear");
+        clear.type = "button";
+        clear.addEventListener("click", () => {
+          filter.value = "all";
+          if (sourceFilter) sourceFilter.value = "all";
+          page = 0;
+          renderBoard();
+          filter.focus();
+        });
+        empty.append(clear);
+      }
+      board.replaceChildren(empty);
     }
     find("rank-count").textContent = count
       ? (start + 1) + "–" + (start + visible.length) + " of " + count + " ranked " + (count === 1 ? "issuer" : "issuers")
@@ -237,6 +279,7 @@
     }
     if (coverage.latest_sec_poll_at) sourceInfo.append(timeLabel("Latest successful SEC poll", coverage.latest_sec_poll_at), ". ");
     if (snapshot.news.last_success_at) sourceInfo.append(timeLabel("Latest successful press release check", snapshot.news.last_success_at), ".");
+    window.FilingDeskScoreOverview?.render(snapshot);
   }
 
   function supported(data) {
@@ -294,11 +337,13 @@
         if (linked) requestAnimationFrame(revealLinkedRow);
       }
       filter.disabled = false;
+      if (sourceFilter) sourceFilter.disabled = false;
       notice();
     } catch {
       if (!snapshot) {
         board.replaceChildren(node("p", "Stock rankings are unavailable. Use the refresh button to try again.", "empty"));
         find("rank-asof").textContent = "Unavailable";
+        window.FilingDeskScoreOverview?.unavailable();
       }
       notice(snapshot ? "Refresh failed. Showing the last loaded rankings." : "");
     } finally {
@@ -313,7 +358,9 @@
   }
   find("rank-prev").addEventListener("click", () => { page--; renderBoard(); });
   find("rank-next").addEventListener("click", () => { page++; renderBoard(); });
-  filter.addEventListener("change", () => { page = 0; renderBoard(); });
+  for (const control of [filter, sourceFilter]) {
+    control?.addEventListener("change", () => { page = 0; renderBoard(); });
+  }
   refresh.addEventListener("click", load);
   document.addEventListener("visibilitychange", refreshIfDue);
   setInterval(refreshIfDue, refreshPeriod);

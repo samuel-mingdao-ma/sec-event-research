@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f6f5ef">
   <meta name="description" content="Find a US-listed stock and explore its price, trading volume, company news, and SEC filings.">
   <title>Stock search · Filing Desk</title>
-  <link rel="icon" href="data:,">
+  <link rel="icon" type="image/png" href="./filing-desk.png">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./stocks.css">
   <script src="./market.js" defer></script>
@@ -17,11 +17,12 @@
   <a class="skip" href="#stock-input">Skip to stock search</a>
   <header class="header"><div class="frame header-inner">
     <a class="brand" href="./" aria-label="Filing Desk home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Filing Desk</a>
-    <nav class="site-nav" aria-label="Site navigation"><a href="./#rankings">Stock rankings</a><a href="./stocks.html" aria-current="page">Stock search</a></nav>
+    <nav class="site-nav" aria-label="Site navigation"><a href="./#rankings">Rankings</a><a href="./stocks.html" aria-current="page">Stock search</a><a href="./backtest.html">Backtest</a><a href="./#filing-monitor">SEC filings</a></nav>
+      <a class="desk-repo" href="https://github.com/samuel-mingdao-ma/sec-event-research">GitHub <span aria-hidden="true">↗</span></a>
   </div></header>
   <main class="frame stock-page">
     <section class="stock-intro" aria-labelledby="page-title">
-      <div><h1 id="page-title">Stock search</h1><p>Explore prices, trading volume and news for US-listed stocks.</p></div>
+      <div><h1 id="page-title">Stock search</h1><p>Look up a US listing for its ranking evidence, market data and news.</p></div>
       <form id="stock-form" role="search" aria-label="Find a stock" autocomplete="off">
         <label for="stock-input">Ticker or company name</label>
         <div class="stock-lookup">
@@ -35,15 +36,25 @@
         <p class="sr-only" id="match-count" aria-live="polite"></p>
       </form>
     </section>
+    <section id="ranked-shortlist" class="stock-start" aria-labelledby="shortlist-title" hidden>
+      <header class="shortlist-head">
+        <div><h2 id="shortlist-title">Explore a ranked stock</h2><p id="shortlist-clock" class="stock-clock"></p></div>
+        <a class="issuer-filings" href="./#rankings">All rankings <span aria-hidden="true">→</span></a>
+      </header>
+      <div id="shortlist-content"></div>
+    </section>
     <section id="search-message" class="stock-message" hidden aria-live="polite"></section>
     <article id="stock-profile" aria-labelledby="stock-name" hidden>
       <header class="profile-heading">
-        <div><p class="listing-id"><strong id="stock-ticker"></strong><span id="stock-exchange"></span></p><h2 id="stock-name"></h2></div>
+        <div><p class="listing-id"><strong id="stock-ticker"></strong><span id="stock-exchange"></span></p><h2 id="stock-name" tabindex="-1"></h2></div>
         <div class="issuer-links">
-          <a class="issuer-filings" id="issuer-ranking" hidden>View ranking and sources</a>
           <a class="issuer-filings" id="issuer-filings" target="_blank" rel="noopener noreferrer" hidden>Company filings on EDGAR ↗</a>
         </div>
       </header>
+      <section class="stock-signal" aria-labelledby="signal-heading">
+        <header class="signal-heading"><h3 id="signal-heading">Ranking signal</h3><p id="signal-clock" class="stock-clock"></p></header>
+        <div id="signal-content"></div>
+      </section>
       <div class="stock-panels">
         <section aria-labelledby="market-heading"><h3 id="market-heading">Market data</h3><div id="market-panel"></div></section>
         <section aria-labelledby="news-heading"><h3 id="news-heading">Company news</h3><div id="news-panel"></div></section>

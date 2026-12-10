@@ -1,0 +1,61 @@
+.rank-masthead {
+  grid-template-columns:minmax(0,1.22fr) minmax(275px,.88fr);
+  gap:clamp(28px,6vw,88px);
+  padding:clamp(26px,3.6vw,48px) 0 clamp(22px,2.8vw,36px)
+}
+.rank-intro {min-width:0}
+.rank-intro h1 {font-size:clamp(3rem,5.3vw,4.65rem);line-height:1.03}
+.rank-intro>p {max-width:43ch;margin:.65rem 0 1rem}
+.rank-intro .home-lookup {max-width:380px;gap:0}
+.home-lookup .search-wrap input {border-radius:4px 0 0 4px;border-right:0;height:42px}
+.home-lookup .source-btn {border-radius:0 4px 4px 0;padding-inline:18px}
+.score-overview {
+  background:#1d4134;color:#edf4e9;border-radius:3px;
+  align-self:center;min-width:0;--chart-lime:#bbd895;--chart-red:#e5ac8a;
+}
+.score-overview summary {
+  display:flex;align-items:center;gap:9px;list-style:none;cursor:pointer;
+  padding:14px clamp(15px,1.6vw,23px);line-height:1.2
+}
+.score-overview summary::-webkit-details-marker {display:none}
+.score-overview summary>span {font:500 1.25rem/1.2 var(--serif);letter-spacing:-.025em}
+.score-overview summary>small {margin-left:auto;color:#d0dece;font-size:.74rem;font-variant-numeric:tabular-nums}
+.score-overview summary::after {content:"";width:6px;height:6px;border:solid #cee0c8;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);transition:transform .16s}
+.score-overview[open] summary::after {transform:rotate(225deg)}
+.score-overview :is(summary,input,a):focus-visible {outline:2px solid #d6eeaa;outline-offset:-2px}
+.score-content {padding:0 clamp(15px,1.6vw,23px) 5px}
+.score-content #score-placeholder {color:#e2ecd9;font-size:.85rem;padding:6px 0 19px}
+.score-plot {display:grid;grid-template-columns:24px minmax(0,1fr);height:82px;margin:6px 0 9px}
+.score-axis,.score-traces,.score-bars {position:relative;min-width:0}
+.score-axis span {position:absolute;left:0;transform:translateY(-50%);color:#ccdbc9;font: .66rem/1 var(--sans);font-variant-numeric:tabular-nums}
+.score-bars {display:flex;height:100%;border-block:1px solid #ffffff29;overflow:hidden}
+.score-bars::before {content:"";position:absolute;left:0;right:0;top:var(--zero);height:1px;background:#e0eddb8c}
+.score-bars i {position:relative;display:block;flex:1 1 0;min-width:0}
+.score-bars i::before {content:"";position:absolute;top:var(--top);height:var(--length);left:10%;right:10%;min-height:1px;background:var(--chart-lime)}
+.score-bars i.negative::before {background:var(--chart-red)}
+.score-bars i.chosen {background:#f1f5df24}
+.score-bars i.chosen::before {box-shadow:inset 0 0 0 1px #fff}
+#score-cursor {
+  appearance:none;position:absolute;inset:0;height:100%;width:100%;margin:0;border:0;
+  border-radius:0;background:transparent;cursor:crosshair;touch-action:pan-y
+}
+#score-cursor::-webkit-slider-runnable-track {height:100%;background:none}
+#score-cursor::-webkit-slider-thumb {appearance:none;width:var(--band);height:100%;border:0;background:transparent}
+#score-cursor::-moz-range-track {height:100%;background:none}
+#score-cursor::-moz-range-thumb {width:var(--band);height:100%;border:0;background:transparent}
+.score-readout {display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #e1eddb33;font-size:.82rem}
+.score-readout>span {color:#d1dfcc;font-size:.76rem}
+.score-readout>a {min-height:36px;display:inline-flex;align-items:center;font-weight:600;color:#e8f4c8;font-variant-numeric:tabular-nums}
+.rank-footnotes {display:flex;justify-content:space-between;align-items:baseline;gap:15px;border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:7px}
+.rank-footnotes .stock-profile-link {white-space:nowrap;text-decoration:none;font-weight:600}
+.rank-footnotes .stock-profile-link:hover {text-decoration:underline}
+#rank-board[aria-busy=true]:has(> .empty) {min-height:22rem}
+@media(max-width:720px) {
+  .rank-masthead {grid-template-columns:minmax(0,1fr);gap:16px;padding:23px 0 15px}
+  .rank-intro h1 {font-size:clamp(2.5rem,9.6vw,3.65rem)}
+  .rank-intro>p {margin:.42rem 0 .75rem}
+  .score-overview summary {padding:12px 14px}
+  .score-overview summary>span {font-size:1.07rem}
+  .score-readout>a {min-height:42px}
+  .rank-footnotes {gap:9px}
+}

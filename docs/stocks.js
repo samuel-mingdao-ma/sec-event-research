@@ -8,7 +8,17 @@ const submit = form.querySelector("button");
 const message = byId("search-message");
 const profile = byId("stock-profile");
 let directory = [];
+const shortlist = byId("ranked-shortlist");
 const rankedSymbols = new Map();
+const easternTime = new Intl.DateTimeFormat("en-US", {
+  timeZone: "America/New_York", month: "short", day: "numeric", year: "numeric",
+  hour: "numeric", minute: "2-digit", timeZoneName: "short"
+});
+const scoreFormat = new Intl.NumberFormat("en-US", {
+  signDisplay: "exceptZero", minimumFractionDigits: 2, maximumFractionDigits: 2
+});
+let rankings;
+let rankingState = "loading";
 let suggestions = [];
 let activeIndex = -1;
 let unmount = [];
@@ -96,6 +106,7 @@ function clearProfile() {
   unmount.forEach(cleanup => cleanup());
   unmount = [];
   profile.hidden = true;
+  shortlist.hidden = true;
   message.hidden = true;
   message.replaceChildren();
 }
@@ -107,29 +118,125 @@ function showMessage(title, detail) {
   document.title = "Stock search · Filing Desk";
 }
 
-function updateRankLink() {
-  const row = rankedSymbols.get(byId("stock-ticker").textContent);
-  const link = byId("issuer-ranking");
-  link.hidden = !row;
-  if (row) {
-    link.href = "./?" + new URLSearchParams({rank:row.symbol}) + "#rankings";
-    link.textContent = "Rank #" + row.rank + " · Score and sources";
-  }
+function rankingClock(container) {
+  container.replaceChildren();
+  if (!rankings) return;
+  const time = element("time", easternTime.format(new Date(rankings.as_of)));
+  time.dateTime = rankings.as_of;
+  container.append("Scored ", time);
 }
 
-async function loadRankLinks() {
+function unavailableRanking(container) {
+  const note = element("p", rankingState === "loading" ? "Loading rankings…" : "The rankings could not load.", "signal-note");
+  if (rankingState === "error") {
+    const retry = element("button", "Retry rankings", "inline-action");
+    retry.type = "button";
+    retry.addEventListener("click", loadRankings, {once: true});
+    note.append(" ", retry);
+  }
+  container.replaceChildren(note);
+}
+
+function renderShortlist() {
+  if (shortlist.hidden) return;
+  const container = byId("shortlist-content");
+  rankingClock(byId("shortlist-clock"));
+  if (!rankings) { unavailableRanking(container); return; }
+  const list = element("ol", "", "shortlist");
+  for (const row of rankings.rows.slice(0, 5)) {
+    const item = element("li", "");
+    const link = element("a", "", "shortlist-stock");
+    link.href = "./stocks.html?" + new URLSearchParams({symbol: row.symbol});
+    const arrow = element("span", "→", "shortlist-arrow");
+    arrow.setAttribute("aria-hidden", "true");
+    const position = element("span", "", "shortlist-rank");
+    position.append(element("span", "Rank ", "sr-only"), String(row.rank));
+    link.append(position, element("strong", row.symbol), element("span", row.name, "shortlist-name"), arrow);
+    link.addEventListener("click", event => {
+      if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const entry = directory.find(entry => entry.stock.symbol === row.symbol);
+      if (entry) { event.preventDefault(); choose(entry.stock); }
+    });
+    item.append(link);
+    list.append(item);
+  }
+  container.replaceChildren(list.childElementCount ? list : element("p", "No stocks qualified in this ranking.", "signal-note"));
+}
+
+function disclosureURL(event) {
+  for (const value of [event.original_url, event.url]) {
+    try {
+      const url = new URL(value);
+      if (["http:", "https:"].includes(url.protocol) && !url.username && !url.password) return url.href;
+    } catch { /* Some events have only an archived source URL. */ }
+  }
+  return null;
+}
+
+function renderStockSignal() {
+  if (profile.hidden) return;
+  const container = byId("signal-content");
+  rankingClock(byId("signal-clock"));
+  if (!rankings) { unavailableRanking(container); return; }
+  const symbol = byId("stock-ticker").textContent;
+  const row = rankedSymbols.get(symbol);
+  if (!row) {
+    container.replaceChildren(element("p", symbol + " has no qualifying entry in this ranking.", "signal-note"));
+    return;
+  }
+  const summary = element("div", "", "signal-summary");
+  summary.append(element("span", "Rank #" + row.rank, "signal-rank"),
+    element("span", "Score " + scoreFormat.format(row.score), "signal-score"));
+  if (row.symbol !== symbol) summary.append(element("span", "Issuer ranked under " + row.symbol, "signal-alias"));
+  const full = element("a", "Full score breakdown and sources →", "issuer-filings");
+  full.id = "issuer-ranking";
+  full.href = "./?" + new URLSearchParams({rank: row.symbol}) + "#rankings";
+  const lead = row.events.reduce((best, event) => Math.abs(event.points) > Math.abs(best.points) ? event : best);
+  const source = element("p", "", "signal-source");
+  const href = disclosureURL(lead);
+  if (href) {
+    const link = element("a", lead.kind === "sec" ? "Read SEC filing ↗" : "Read press release ↗");
+    link.href = href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    source.append(link);
+  }
+  if (Number.isFinite(Date.parse(lead.published_at))) {
+    const time = element("time", easternTime.format(new Date(lead.published_at)));
+    time.dateTime = lead.published_at;
+    source.append((href ? " · " : "") + "Published ", time);
+  }
+  const detail = element("div", "", "signal-evidence");
+  detail.append(element("p", lead.reason), source, full);
+  const body = element("div", "", "signal-body");
+  body.append(summary, detail);
+  container.replaceChildren(body);
+}
+
+async function loadRankings() {
+  rankingState = "loading";
+  renderShortlist();
+  renderStockSignal();
   try {
     const response = await fetch("./data/v1/rankings.json", {cache:"no-cache"});
-    if (!response.ok) return;
+    if (!response.ok) throw new Error("Rankings unavailable");
     const data = await response.json();
-    if (data.schema_version !== 1 || !Array.isArray(data.rows)) return;
-    for (const row of data.rows) {
-      for (const symbol of [row.symbol, ...row.other_symbols]) rankedSymbols.set(symbol, row);
+    if (data.schema_version !== 1 || !Number.isFinite(Date.parse(data.as_of)) || !Array.isArray(data.rows) ||
+        !data.rows.every(row => row && typeof row.symbol === "string" && typeof row.name === "string" &&
+          Number.isInteger(row.rank) && Number.isFinite(row.score) && Array.isArray(row.events) && row.events.length &&
+          row.events.every(event => event && typeof event.reason === "string" && Number.isFinite(event.points)))) {
+      throw new Error("Unsupported ranking snapshot");
     }
-    updateRankLink();
+    for (const row of data.rows) {
+      for (const symbol of [row.symbol, ...(row.other_symbols || [])]) rankedSymbols.set(symbol, row);
+    }
+    rankings = data;
+    rankingState = "ready";
   } catch {
-    // The stock profile can load even when its optional ranking is unavailable.
+    rankingState = "error";
   }
+  renderShortlist();
+  renderStockSignal();
 }
 
 function showStock(stock) {
@@ -137,7 +244,6 @@ function showStock(stock) {
   closeOptions();
   input.value = stock.symbol;
   byId("stock-ticker").textContent = stock.symbol;
-  updateRankLink();
   byId("stock-exchange").textContent = stock.exchange;
   byId("stock-name").textContent = stock.name;
   const filings = byId("issuer-filings");
@@ -145,6 +251,7 @@ function showStock(stock) {
   if (!filings.hidden) filings.href = "https://www.sec.gov/edgar/browse/?CIK=" + encodeURIComponent(stock.cik);
   document.title = stock.symbol + " · " + stock.name + " · Filing Desk";
   profile.hidden = false;
+  renderStockSignal();
   unmount = [FilingDeskMarket.render(byId("market-panel"), stock), FilingDeskNews.render(byId("news-panel"), stock)];
   byId("match-count").textContent = "Showing " + stock.name + ", " + stock.symbol + ".";
 }
@@ -160,6 +267,7 @@ function setQuery(key, value, replace = false) {
 function choose(stock, replace = false) {
   setQuery("symbol", stock.symbol, replace);
   showStock(stock);
+  if (!replace) byId("stock-name").focus({preventScroll: true});
 }
 
 function noMatch(query) {
@@ -213,10 +321,11 @@ function followLocation() {
   } else if (params.has("q")) {
     search(params.get("q").trim(), true);
   } else {
-    const example = directory.find(entry => entry.stock.symbol === "AAPL");
-    if (example) showStock(example.stock);
-    else showMessage("Find a stock", "Enter a ticker or company name above.");
+    clearProfile();
     input.value = "";
+    document.title = "Stock search · Filing Desk";
+    shortlist.hidden = false;
+    renderShortlist();
   }
 }
 
@@ -255,10 +364,7 @@ async function loadDirectory() {
       return {stock, key:tickerKey(stock.symbol), name, joined:name.replaceAll(" ", "")};
     });
     if (!directory.length) throw new Error("Directory empty");
-    const updated = new Intl.DateTimeFormat("en-US", {
-      timeZone:"America/New_York", month:"short", day:"numeric", year:"numeric",
-      hour:"numeric", minute:"2-digit", timeZoneName:"short"
-    }).format(new Date(data.as_of));
+    const updated = easternTime.format(new Date(data.as_of));
     byId("directory-note").textContent = directory.length.toLocaleString("en-US") + " listings · Directory as of " + updated;
     input.disabled = false;
     submit.disabled = false;
@@ -274,4 +380,4 @@ async function loadDirectory() {
 }
 
 loadDirectory();
-loadRankLinks();
+loadRankings();

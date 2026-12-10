@@ -6,10 +6,12 @@
   <meta name="theme-color" content="#f6f5ef">
   <meta name="description" content="Rank US stocks by recent SEC filings and company press releases, inspect each score and read the source disclosures.">
   <title>Stock Rankings &amp; SEC Filings · Filing Desk</title>
-  <link rel="icon" href="data:,">
+  <link rel="icon" type="image/png" href="./filing-desk.png">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./rankings.css">
+  <link rel="stylesheet" href="./home.css">
   <script src="./app.js" defer></script>
+  <script src="./score-overview.js" defer></script>
   <script src="./rankings.js" defer></script>
 </head>
 <body>
@@ -17,26 +19,53 @@
   <header class="header">
     <div class="frame header-inner">
       <a class="brand" href="./" aria-label="Filing Desk home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Filing Desk</a>
-      <nav class="site-nav" aria-label="Site navigation"><a href="./stocks.html">Stock search</a><a href="./backtest.html">Backtest</a><a href="#filing-monitor">Filings</a><a href="#method">Validation</a><a id="repo-link" hidden>GitHub</a></nav>
+      <nav class="site-nav" aria-label="Site navigation"><a href="./#rankings" aria-current="location">Rankings</a><a href="./stocks.html">Stock search</a><a href="./backtest.html">Backtest</a><a href="./#filing-monitor">SEC filings</a></nav>
+      <a class="desk-repo" href="https://github.com/samuel-mingdao-ma/sec-event-research" id="repo-link">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main class="frame">
     <section id="rankings" class="rankings" aria-labelledby="rank-title" tabindex="-1">
       <header class="rank-masthead">
-        <div><h1 id="rank-title">Stock rankings</h1>
-          <p>US stocks ranked by signals in recent SEC filings and company press releases.</p>
+        <div class="rank-intro">
+          <h1 id="rank-title">Stock rankings</h1>
+          <p>U.S. stocks ranked by signals in recent SEC filings and company press releases.</p>
+          <form class="home-lookup" action="./stocks.html" role="search" aria-label="Find a stock">
+            <label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><input type="search" name="q" aria-label="Stock ticker or company name" placeholder="Ticker or company name" required></label>
+            <button class="source-btn" type="submit">Search</button>
+          </form>
         </div>
-        <form class="home-lookup" action="./stocks.html" role="search" aria-label="Find a stock"><label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><input type="search" name="q" aria-label="Stock ticker or company name" placeholder="Ticker or company name" required></label><button class="source-btn" type="submit">Search stocks</button></form>
+        <details id="score-overview" class="score-overview" open>
+          <summary><span>Scores by rank</span><small id="score-population">Loading</small></summary>
+          <div class="score-content">
+            <p id="score-placeholder">Loading the latest scores…</p>
+            <div id="score-explorer" hidden>
+              <div class="score-plot">
+                <div id="score-axis" class="score-axis" aria-hidden="true"></div>
+                <div class="score-traces">
+                  <div id="score-bars" class="score-bars" aria-hidden="true"></div>
+                  <input id="score-cursor" type="range" min="1" max="1" value="1" aria-label="Explore stocks by rank" aria-describedby="score-instructions">
+                </div>
+              </div>
+              <span id="score-instructions" class="sr-only">Use the arrow keys to select a rank. The link below opens its evidence.</span>
+              <div class="score-readout"><span id="score-position"></span><a id="score-evidence" href="#rank-board"></a></div>
+            </div>
+          </div>
+        </details>
       </header>
 
       <div class="rank-toolbar">
         <div class="rank-asof"><span>Scores as of</span> <time id="rank-asof">Loading</time>
           <button id="rank-refresh" class="refresh" type="button" aria-label="Refresh stock rankings" title="Refresh stock rankings">↻</button>
         </div>
-        <label class="select-wrap"><span class="sr-only">Filter rankings by score</span>
-          <select id="rank-filter" disabled><option value="all">All scores</option><option value="positive">Positive scores</option><option value="negative">Negative scores</option></select>
-        </label>
+        <div class="rank-filters">
+          <label class="select-wrap"><span class="sr-only">Filter rankings by score</span>
+            <select id="rank-filter" disabled><option value="all">All scores</option><option value="positive">Positive scores</option><option value="negative">Negative scores</option></select>
+          </label>
+          <label class="select-wrap"><span class="sr-only">Filter rankings by evidence source</span>
+            <select id="rank-source-filter" disabled><option value="all">All sources</option><option value="sec">SEC filings</option><option value="news">Company news</option></select>
+          </label>
+        </div>
       </div>
       <p class="rank-notice" id="rank-notice" role="status" hidden></p>
       <div id="rank-board" aria-busy="true"><p class="empty">Loading stock rankings…</p></div>
@@ -44,12 +73,14 @@
         <span id="rank-count" aria-live="polite"></span>
         <div class="page-buttons"><button type="button" id="rank-prev" aria-label="Previous ranking page" disabled>Previous</button><button type="button" id="rank-next" aria-label="Next ranking page" disabled>Next</button></div>
       </div>
-      <details class="rank-method">
-        <summary>How the scores work</summary>
-        <p id="rank-method-text">Each score adds the signed points from qualifying events. Open a stock’s row to see the evidence behind its score.</p>
-        <p id="rank-source-info"></p>
-      </details>
-      <a class="stock-profile-link" href="./backtest.html">View the top-10 backtest against SPY →</a>
+      <div class="rank-footnotes">
+        <details class="rank-method">
+          <summary>How the scores work</summary>
+          <p id="rank-method-text">Each score adds the signed points from qualifying events. Open a stock’s row to see the evidence behind its score.</p>
+          <p id="rank-source-info"></p>
+        </details>
+        <a class="stock-profile-link" href="./backtest.html">Top 10 vs. SPY <span aria-hidden="true">→</span></a>
+      </div>
     </section>
 
     <section class="intro" id="filing-monitor" aria-labelledby="headline">
@@ -95,7 +126,7 @@
       <dl class="metrics" id="metrics"></dl>
     </section>
   </main>
-  <footer><div class="frame footer-inner"><span>Filing Desk</span><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">Source · SEC EDGAR</a></div></footer>
+  <footer><div class="frame footer-inner"><span>Filing Desk</span><a href="#method">Extraction accuracy</a><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">Source · SEC EDGAR</a></div></footer>
   <p class="sr-only" role="status" id="status"></p>
   <noscript><p>Enable JavaScript to view stock rankings and browse filings.</p></noscript>
 </body>
