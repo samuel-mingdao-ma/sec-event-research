@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "AMERICAN VANGUARD CORP",
+      "form": "8-K",
+      "accession": "0001193125-26-494044",
+      "accepted_at": "2026-12-11T16:07:43.000Z",
+      "first_seen_at": "2026-12-11T16:08:08.770Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/5981/000119312526494044/0001193125-26-494044-index.htm"
+    },
+    {
       "company": "FreeCast, Inc.",
       "form": "8-K",
       "accession": "0001213900-26-128723",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T01:05:14.000Z",
       "first_seen_at": "2026-12-11T11:09:32.816Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226056261/0001493152-26-056261-index.htm"
-    },
-    {
-      "company": "MasterBrand, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-493606",
-      "accepted_at": "2026-12-11T00:40:09.000Z",
-      "first_seen_at": "2026-12-11T11:09:32.816Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1941365/000119312526493606/0001193125-26-493606-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T15:55:57.124Z",
-  "latest_poll_at": "2026-12-11T15:55:07.749Z"
+  "generated_at": "2026-12-11T16:11:11.840Z",
+  "latest_poll_at": "2026-12-11T16:11:10.118Z"
 }
