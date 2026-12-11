@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "OceanaGold Corp",
+      "form": "6-K",
+      "accession": "0001279569-26-001142",
+      "accepted_at": "2026-12-11T17:35:29.000Z",
+      "first_seen_at": "2026-12-11T17:36:29.472Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1487326/000127956926001142/0001279569-26-001142-index.htm"
+    },
+    {
       "company": "IIOT-OXYS, Inc.",
       "form": "8-K",
       "accession": "0001683168-26-009434",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T02:14:55.000Z",
       "first_seen_at": "2026-12-11T11:09:35.934Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1926293/000149315226056265/0001493152-26-056265-index.htm"
-    },
-    {
-      "company": "BETTERWARE DE MEXICO, S.A.P.I. DE C.V",
-      "form": "6-K",
-      "accession": "0001213900-26-128588",
-      "accepted_at": "2026-12-11T01:51:19.000Z",
-      "first_seen_at": "2026-12-11T11:09:35.934Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1788257/000121390026128588/0001213900-26-128588-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T16:57:04.522Z",
-  "latest_poll_at": "2026-12-11T16:56:17.513Z"
+  "generated_at": "2026-12-11T17:42:48.379Z",
+  "latest_poll_at": "2026-12-11T17:42:23.900Z"
 }
