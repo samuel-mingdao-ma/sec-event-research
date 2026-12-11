@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Tennessee Valley Authority",
+      "form": "8-K",
+      "accession": "0001376986-26-000043",
+      "accepted_at": "2026-12-11T19:15:42.000Z",
+      "first_seen_at": "2026-12-11T19:16:33.651Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000043/0001376986-26-000043-index.htm"
+    },
+    {
       "company": "Axiom Solutions International, Inc.",
       "form": "8-K",
       "accession": "0001193125-26-494210",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T02:57:43.000Z",
       "first_seen_at": "2026-12-11T11:09:32.816Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1856725/000119312526493690/0001193125-26-493690-index.htm"
-    },
-    {
-      "company": "Flux Power Holdings, Inc.",
-      "form": "8-K",
-      "accession": "0001493152-26-056271",
-      "accepted_at": "2026-12-11T02:52:44.000Z",
-      "first_seen_at": "2026-12-11T11:09:32.816Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226056271/0001493152-26-056271-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T18:59:07.240Z",
-  "latest_poll_at": "2026-12-11T18:58:31.698Z"
+  "generated_at": "2026-12-11T19:29:36.590Z",
+  "latest_poll_at": "2026-12-11T19:29:36.151Z"
 }
