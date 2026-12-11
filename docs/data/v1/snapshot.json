@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Vizsla Silver Corp.",
+      "form": "6-K",
+      "accession": "0001062993-26-006492",
+      "accepted_at": "2026-12-11T20:22:28.000Z",
+      "first_seen_at": "2026-12-11T20:23:40.506Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1796073/000106299326006492/0001062993-26-006492-index.htm"
+    },
+    {
       "company": "Meridian Corp",
       "form": "8-K",
       "accession": "0001750735-26-000078",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T11:01:49.000Z",
       "first_seen_at": "2026-12-11T11:09:32.816Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526493784/0001193125-26-493784-index.htm"
-    },
-    {
-      "company": "REDWOOD TRUST INC",
-      "form": "8-K",
-      "accession": "0001104659-26-136362",
-      "accepted_at": "2026-12-11T11:01:13.000Z",
-      "first_seen_at": "2026-12-11T11:09:32.816Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/930236/000110465926136362/0001104659-26-136362-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T20:15:23.929Z",
-  "latest_poll_at": "2026-12-11T20:14:47.886Z"
+  "generated_at": "2026-12-11T20:30:40.581Z",
+  "latest_poll_at": "2026-12-11T20:29:41.498Z"
 }
