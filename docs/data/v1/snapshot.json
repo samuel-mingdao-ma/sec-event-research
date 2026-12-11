@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Meridian Corp",
+      "form": "8-K",
+      "accession": "0001750735-26-000078",
+      "accepted_at": "2026-12-11T20:13:57.000Z",
+      "first_seen_at": "2026-12-11T20:14:47.031Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1750735/000175073526000078/0001750735-26-000078-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Indianapolis",
       "form": "8-K/A",
       "accession": "0001331754-26-000246",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T11:01:13.000Z",
       "first_seen_at": "2026-12-11T11:09:32.816Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/930236/000110465926136362/0001104659-26-136362-index.htm"
-    },
-    {
-      "company": "SHINHAN FINANCIAL GROUP CO LTD",
-      "form": "6-K",
-      "accession": "0001193125-26-493770",
-      "accepted_at": "2026-12-11T11:00:15.000Z",
-      "first_seen_at": "2026-12-11T11:09:35.934Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1263043/000119312526493770/0001193125-26-493770-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T20:00:08.771Z",
-  "latest_poll_at": "2026-12-11T19:59:38.695Z"
+  "generated_at": "2026-12-11T20:15:23.929Z",
+  "latest_poll_at": "2026-12-11T20:14:47.886Z"
 }
