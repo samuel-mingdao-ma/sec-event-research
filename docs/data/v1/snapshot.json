@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "NexPoint Capital, Inc.",
+      "form": "8-K",
+      "accession": "0001193125-26-494284",
+      "accepted_at": "2026-12-11T19:40:27.000Z",
+      "first_seen_at": "2026-12-11T19:41:38.741Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1588272/000119312526494284/0001193125-26-494284-index.htm"
+    },
+    {
       "company": "Tennessee Valley Authority",
       "form": "8-K",
       "accession": "0001376986-26-000043",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T11:00:14.000Z",
       "first_seen_at": "2026-12-11T11:09:35.934Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1263043/000119312526493769/0001193125-26-493769-index.htm"
-    },
-    {
-      "company": "Rani Therapeutics Holdings, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-493690",
-      "accepted_at": "2026-12-11T02:57:43.000Z",
-      "first_seen_at": "2026-12-11T11:09:32.816Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1856725/000119312526493690/0001193125-26-493690-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T19:29:36.590Z",
-  "latest_poll_at": "2026-12-11T19:29:36.151Z"
+  "generated_at": "2026-12-11T19:44:53.160Z",
+  "latest_poll_at": "2026-12-11T19:44:39.979Z"
 }
