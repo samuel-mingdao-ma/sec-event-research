@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of Indianapolis",
+      "form": "8-K/A",
+      "accession": "0001331754-26-000246",
+      "accepted_at": "2026-12-11T19:52:25.000Z",
+      "first_seen_at": "2026-12-11T19:53:42.875Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331754/000133175426000246/0001331754-26-000246-index.htm"
+    },
+    {
       "company": "NexPoint Capital, Inc.",
       "form": "8-K",
       "accession": "0001193125-26-494284",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T11:00:15.000Z",
       "first_seen_at": "2026-12-11T11:09:35.934Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1263043/000119312526493770/0001193125-26-493770-index.htm"
-    },
-    {
-      "company": "SHINHAN FINANCIAL GROUP CO LTD",
-      "form": "6-K",
-      "accession": "0001193125-26-493769",
-      "accepted_at": "2026-12-11T11:00:14.000Z",
-      "first_seen_at": "2026-12-11T11:09:35.934Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1263043/000119312526493769/0001193125-26-493769-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T19:44:53.160Z",
-  "latest_poll_at": "2026-12-11T19:44:39.979Z"
+  "generated_at": "2026-12-11T20:00:08.771Z",
+  "latest_poll_at": "2026-12-11T19:59:38.695Z"
 }
