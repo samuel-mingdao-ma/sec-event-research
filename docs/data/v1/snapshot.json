@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "NATUZZI S P A",
+      "form": "6-K",
+      "accession": "0001193125-26-494068",
+      "accepted_at": "2026-12-11T16:38:17.000Z",
+      "first_seen_at": "2026-12-11T16:39:19.414Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/900391/000119312526494068/0001193125-26-494068-index.htm"
+    },
+    {
+      "company": "Stellantis N.V.",
+      "form": "6-K",
+      "accession": "0001605484-26-000109",
+      "accepted_at": "2026-12-11T16:34:14.000Z",
+      "first_seen_at": "2026-12-11T16:35:16.540Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000109/0001605484-26-000109-index.htm"
+    },
+    {
+      "company": "TURKCELL ILETISIM HIZMETLERI A S",
+      "form": "6-K",
+      "accession": "0001104659-26-136472",
+      "accepted_at": "2026-12-11T16:32:49.000Z",
+      "first_seen_at": "2026-12-11T16:33:14.512Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1071321/000110465926136472/0001104659-26-136472-index.htm"
+    },
+    {
       "company": "VASO Corp",
       "form": "8-K",
       "accession": "0001213900-26-128740",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-11T01:23:15.000Z",
       "first_seen_at": "2026-12-11T11:09:35.934Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1071438/000129281426005514/0001292814-26-005514-index.htm"
-    },
-    {
-      "company": "BRASKEM SA",
-      "form": "6-K/A",
-      "accession": "0001292814-26-005512",
-      "accepted_at": "2026-12-11T01:20:36.000Z",
-      "first_seen_at": "2026-12-11T11:09:35.934Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1071438/000129281426005512/0001292814-26-005512-index.htm"
-    },
-    {
-      "company": "BRASKEM SA",
-      "form": "6-K",
-      "accession": "0001292814-26-005510",
-      "accepted_at": "2026-12-11T01:17:14.000Z",
-      "first_seen_at": "2026-12-11T11:09:35.934Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1071438/000129281426005510/0001292814-26-005510-index.htm"
-    },
-    {
-      "company": "TAKEDA PHARMACEUTICAL CO LTD",
-      "form": "6-K",
-      "accession": "0001395064-26-000355",
-      "accepted_at": "2026-12-11T01:10:50.000Z",
-      "first_seen_at": "2026-12-11T11:09:35.934Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/0001395064-26-000355-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T16:26:28.968Z",
-  "latest_poll_at": "2026-12-11T16:26:13.096Z"
+  "generated_at": "2026-12-11T16:41:46.524Z",
+  "latest_poll_at": "2026-12-11T16:41:28.371Z"
 }
