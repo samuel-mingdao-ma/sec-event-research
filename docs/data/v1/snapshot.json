@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "VASO Corp",
+      "form": "8-K",
+      "accession": "0001213900-26-128740",
+      "accepted_at": "2026-12-11T16:22:35.000Z",
+      "first_seen_at": "2026-12-11T16:23:10.544Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/839087/000121390026128740/0001213900-26-128740-index.htm"
+    },
+    {
       "company": "AMERICAN VANGUARD CORP",
       "form": "8-K",
       "accession": "0001193125-26-494044",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T01:10:50.000Z",
       "first_seen_at": "2026-12-11T11:09:35.934Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/0001395064-26-000355-index.htm"
-    },
-    {
-      "company": "Nordicus Partners Corp",
-      "form": "8-K",
-      "accession": "0001493152-26-056261",
-      "accepted_at": "2026-12-11T01:05:14.000Z",
-      "first_seen_at": "2026-12-11T11:09:32.816Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226056261/0001493152-26-056261-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T16:11:11.840Z",
-  "latest_poll_at": "2026-12-11T16:11:10.118Z"
+  "generated_at": "2026-12-11T16:26:28.968Z",
+  "latest_poll_at": "2026-12-11T16:26:13.096Z"
 }
