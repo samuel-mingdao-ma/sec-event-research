@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Axiom Solutions International, Inc.",
+      "form": "8-K",
+      "accession": "0001193125-26-494210",
+      "accepted_at": "2026-12-11T18:51:02.000Z",
+      "first_seen_at": "2026-12-11T18:51:30.070Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2130999/000119312526494210/0001193125-26-494210-index.htm"
+    },
+    {
       "company": "HSBC HOLDINGS PLC",
       "form": "6-K",
       "accession": "0001654954-26-010504",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T02:52:44.000Z",
       "first_seen_at": "2026-12-11T11:09:32.816Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226056271/0001493152-26-056271-index.htm"
-    },
-    {
-      "company": "Onconetix, Inc.",
-      "form": "8-K",
-      "accession": "0001213900-26-128612",
-      "accepted_at": "2026-12-11T02:39:26.000Z",
-      "first_seen_at": "2026-12-11T11:09:32.816Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026128612/0001213900-26-128612-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T18:43:52.165Z",
-  "latest_poll_at": "2026-12-11T18:43:29.364Z"
+  "generated_at": "2026-12-11T18:59:07.240Z",
+  "latest_poll_at": "2026-12-11T18:58:31.698Z"
 }
