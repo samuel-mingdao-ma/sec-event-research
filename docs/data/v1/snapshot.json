@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Quantum Biopharma Ltd.",
+      "form": "6-K/A",
+      "accession": "0001185185-26-005968",
+      "accepted_at": "2026-12-11T20:32:22.000Z",
+      "first_seen_at": "2026-12-11T20:32:41.895Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1771885/000118518526005968/0001185185-26-005968-index.htm"
+    },
+    {
       "company": "Vizsla Silver Corp.",
       "form": "6-K",
       "accession": "0001062993-26-006492",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T11:02:07.000Z",
       "first_seen_at": "2026-12-11T11:09:35.934Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1163653/000119312526493783/0001193125-26-493783-index.htm"
-    },
-    {
-      "company": "ODYSSEY MARINE EXPLORATION INC",
-      "form": "8-K",
-      "accession": "0001193125-26-493784",
-      "accepted_at": "2026-12-11T11:01:49.000Z",
-      "first_seen_at": "2026-12-11T11:09:32.816Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526493784/0001193125-26-493784-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T20:30:40.581Z",
-  "latest_poll_at": "2026-12-11T20:29:41.498Z"
+  "generated_at": "2026-12-11T20:45:57.998Z",
+  "latest_poll_at": "2026-12-11T20:45:43.787Z"
 }
