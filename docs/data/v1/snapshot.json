@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "HSBC HOLDINGS PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010504",
+      "accepted_at": "2026-12-11T18:31:22.000Z",
+      "first_seen_at": "2026-12-11T18:32:28.785Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010504/0001654954-26-010504-index.htm"
+    },
+    {
       "company": "Above Food Ingredients Inc.",
       "form": "6-K",
       "accession": "0001104659-26-136495",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T02:39:26.000Z",
       "first_seen_at": "2026-12-11T11:09:32.816Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026128612/0001213900-26-128612-index.htm"
-    },
-    {
-      "company": "Chilwa Minerals Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-128608",
-      "accepted_at": "2026-12-11T02:27:50.000Z",
-      "first_seen_at": "2026-12-11T11:09:35.934Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2113605/000121390026128608/0001213900-26-128608-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T17:58:04.933Z",
-  "latest_poll_at": "2026-12-11T17:57:28.007Z"
+  "generated_at": "2026-12-11T18:43:52.165Z",
+  "latest_poll_at": "2026-12-11T18:43:29.364Z"
 }
