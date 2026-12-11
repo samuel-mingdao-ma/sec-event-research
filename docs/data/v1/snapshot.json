@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "IIOT-OXYS, Inc.",
+      "form": "8-K",
+      "accession": "0001683168-26-009434",
+      "accepted_at": "2026-12-11T16:54:07.000Z",
+      "first_seen_at": "2026-12-11T16:55:14.372Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009434/0001683168-26-009434-index.htm"
+    },
+    {
+      "company": "Lloyds Banking Group plc",
+      "form": "6-K",
+      "accession": "0001654954-26-010501",
+      "accepted_at": "2026-12-11T16:50:02.000Z",
+      "first_seen_at": "2026-12-11T16:51:24.358Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1160106/000165495426010501/0001654954-26-010501-index.htm"
+    },
+    {
       "company": "NATUZZI S P A",
       "form": "6-K",
       "accession": "0001193125-26-494068",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-11T01:51:19.000Z",
       "first_seen_at": "2026-12-11T11:09:35.934Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1788257/000121390026128588/0001213900-26-128588-index.htm"
-    },
-    {
-      "company": "BRASKEM SA",
-      "form": "6-K",
-      "accession": "0001292814-26-005516",
-      "accepted_at": "2026-12-11T01:25:35.000Z",
-      "first_seen_at": "2026-12-11T11:09:35.934Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1071438/000129281426005516/0001292814-26-005516-index.htm"
-    },
-    {
-      "company": "BRASKEM SA",
-      "form": "6-K",
-      "accession": "0001292814-26-005514",
-      "accepted_at": "2026-12-11T01:23:15.000Z",
-      "first_seen_at": "2026-12-11T11:09:35.934Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1071438/000129281426005514/0001292814-26-005514-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T16:41:46.524Z",
-  "latest_poll_at": "2026-12-11T16:41:28.371Z"
+  "generated_at": "2026-12-11T16:57:04.522Z",
+  "latest_poll_at": "2026-12-11T16:56:17.513Z"
 }
