@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Above Food Ingredients Inc.",
+      "form": "6-K",
+      "accession": "0001104659-26-136495",
+      "accepted_at": "2026-12-11T17:47:12.000Z",
+      "first_seen_at": "2026-12-11T17:48:23.732Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1979484/000110465926136495/0001104659-26-136495-index.htm"
+    },
+    {
       "company": "OceanaGold Corp",
       "form": "6-K",
       "accession": "0001279569-26-001142",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-11T02:27:50.000Z",
       "first_seen_at": "2026-12-11T11:09:35.934Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2113605/000121390026128608/0001213900-26-128608-index.htm"
-    },
-    {
-      "company": "Green Circle Decarbonize Technology Ltd",
-      "form": "6-K",
-      "accession": "0001493152-26-056265",
-      "accepted_at": "2026-12-11T02:14:55.000Z",
-      "first_seen_at": "2026-12-11T11:09:35.934Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1926293/000149315226056265/0001493152-26-056265-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-11T17:42:48.379Z",
-  "latest_poll_at": "2026-12-11T17:42:23.900Z"
+  "generated_at": "2026-12-11T17:58:04.933Z",
+  "latest_poll_at": "2026-12-11T17:57:28.007Z"
 }
