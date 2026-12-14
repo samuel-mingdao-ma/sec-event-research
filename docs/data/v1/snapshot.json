@@ -2,6 +2,46 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ITG, Inc./DE/",
+      "form": "8-K",
+      "accession": "0001628280-26-078963",
+      "accepted_at": "2026-12-14T22:30:30.000Z",
+      "first_seen_at": "2026-12-14T22:33:22.685Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2110117/000162828026078963/0001628280-26-078963-index.htm"
+    },
+    {
+      "company": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+      "form": "8-K",
+      "accession": "0001193125-26-496229",
+      "accepted_at": "2026-12-14T22:30:12.000Z",
+      "first_seen_at": "2026-12-14T22:31:22.468Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm"
+    },
+    {
+      "company": "Expro Ltd",
+      "form": "8-K",
+      "accession": "0001104659-26-137021",
+      "accepted_at": "2026-12-14T22:29:23.000Z",
+      "first_seen_at": "2026-12-14T22:30:22.281Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2126198/000110465926137021/0001104659-26-137021-index.htm"
+    },
+    {
+      "company": "Nexus Advanced Technologies Inc.",
+      "form": "6-K",
+      "accession": "0001829126-26-013421",
+      "accepted_at": "2026-12-14T22:26:51.000Z",
+      "first_seen_at": "2026-12-14T22:27:23.119Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2000756/000182912626013421/0001829126-26-013421-index.htm"
+    },
+    {
+      "company": "SIEBERT FINANCIAL CORP",
+      "form": "8-K",
+      "accession": "0001213900-26-129387",
+      "accepted_at": "2026-12-14T22:26:51.000Z",
+      "first_seen_at": "2026-12-14T22:27:21.763Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/65596/000121390026129387/0001213900-26-129387-index.htm"
+    },
+    {
       "company": "Rekor Systems, Inc.",
       "form": "8-K",
       "accession": "0001193125-26-496224",
@@ -760,46 +800,6 @@
       "accepted_at": "2026-12-14T21:16:53.000Z",
       "first_seen_at": "2026-12-14T21:18:13.307Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/0001104659-26-136948-index.htm"
-    },
-    {
-      "company": "NEW ENGLAND REALTY ASSOCIATES LIMITED PARTNERSHIP",
-      "form": "8-K",
-      "accession": "0001104659-26-136947",
-      "accepted_at": "2026-12-14T21:16:45.000Z",
-      "first_seen_at": "2026-12-14T21:18:13.307Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/746514/000110465926136947/0001104659-26-136947-index.htm"
-    },
-    {
-      "company": "NATURAL ALTERNATIVES INTERNATIONAL INC",
-      "form": "8-K",
-      "accession": "0001437749-26-039703",
-      "accepted_at": "2026-12-14T21:16:20.000Z",
-      "first_seen_at": "2026-12-14T21:17:12.688Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/787253/000143774926039703/0001437749-26-039703-index.htm"
-    },
-    {
-      "company": "Stride, Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-136945",
-      "accepted_at": "2026-12-14T21:15:44.000Z",
-      "first_seen_at": "2026-12-14T21:17:12.688Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1157408/000110465926136945/0001104659-26-136945-index.htm"
-    },
-    {
-      "company": "Akso Health Group",
-      "form": "6-K",
-      "accession": "0001213900-26-129323",
-      "accepted_at": "2026-12-14T21:15:41.000Z",
-      "first_seen_at": "2026-12-14T21:17:13.984Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1702318/000121390026129323/0001213900-26-129323-index.htm"
-    },
-    {
-      "company": "EnerSyn Global Inc.",
-      "form": "8-K",
-      "accession": "0001493152-26-056673",
-      "accepted_at": "2026-12-14T21:15:39.000Z",
-      "first_seen_at": "2026-12-14T21:17:12.688Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226056673/0001493152-26-056673-index.htm"
     }
   ],
   "guidance": [
@@ -1474,6 +1474,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T22:24:51.830Z",
-  "latest_poll_at": "2026-12-14T22:24:22.724Z"
+  "generated_at": "2026-12-14T22:40:09.268Z",
+  "latest_poll_at": "2026-12-14T22:39:24.124Z"
 }
