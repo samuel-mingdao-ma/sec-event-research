@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Curaleaf Holdings, Inc.",
+      "form": "8-K",
+      "accession": "0001628280-26-078875",
+      "accepted_at": "2026-12-14T20:00:25.000Z",
+      "first_seen_at": "2026-12-14T20:01:08.817Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1756770/000162828026078875/0001628280-26-078875-index.htm"
+    },
+    {
+      "company": "KKR FS Income Trust Select",
+      "form": "8-K",
+      "accession": "0001104659-26-136895",
+      "accepted_at": "2026-12-14T19:59:35.000Z",
+      "first_seen_at": "2026-12-14T20:01:08.817Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1975736/000110465926136895/0001104659-26-136895-index.htm"
+    },
+    {
+      "company": "KKR FS Income Trust",
+      "form": "8-K",
+      "accession": "0001104659-26-136894",
+      "accepted_at": "2026-12-14T19:58:40.000Z",
+      "first_seen_at": "2026-12-14T19:59:08.656Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1930679/000110465926136894/0001104659-26-136894-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Chicago",
       "form": "8-K/A",
       "accession": "0001331451-26-000234",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-14T12:30:26.000Z",
       "first_seen_at": "2026-12-14T14:08:02.984Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/0001493152-26-056589-index.htm"
-    },
-    {
-      "company": "Black Spade Acquisition III Co",
-      "form": "8-K",
-      "accession": "0001104659-26-136756",
-      "accepted_at": "2026-12-14T12:30:26.000Z",
-      "first_seen_at": "2026-12-14T14:08:02.984Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926136756/0001104659-26-136756-index.htm"
-    },
-    {
-      "company": "Agassi Sports Entertainment Corp.",
-      "form": "8-K",
-      "accession": "0001493152-26-056588",
-      "accepted_at": "2026-12-14T12:30:24.000Z",
-      "first_seen_at": "2026-12-14T14:08:02.984Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/930245/000149315226056588/0001493152-26-056588-index.htm"
-    },
-    {
-      "company": "Moleculin Biotech, Inc.",
-      "form": "8-K",
-      "accession": "0001437749-26-039561",
-      "accepted_at": "2026-12-14T12:30:20.000Z",
-      "first_seen_at": "2026-12-14T14:08:02.984Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926039561/0001437749-26-039561-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T19:20:48.894Z",
-  "latest_poll_at": "2026-12-14T19:20:06.953Z"
+  "generated_at": "2026-12-14T20:06:30.079Z",
+  "latest_poll_at": "2026-12-14T20:06:10.098Z"
 }
