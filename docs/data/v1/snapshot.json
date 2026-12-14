@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Otter Tail Corp",
+      "form": "8-K",
+      "accession": "0001466593-26-000085",
+      "accepted_at": "2026-12-14T20:39:11.000Z",
+      "first_seen_at": "2026-12-14T20:40:09.626Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1466593/000146659326000085/0001466593-26-000085-index.htm"
+    },
+    {
       "company": "Curaleaf Holdings, Inc.",
       "form": "8-K",
       "accession": "0001628280-26-078875",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-14T12:30:43.000Z",
       "first_seen_at": "2026-12-14T14:08:02.984Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926136757/0001104659-26-136757-index.htm"
-    },
-    {
-      "company": "Applied Digital Corp.",
-      "form": "8-K",
-      "accession": "0001493152-26-056589",
-      "accepted_at": "2026-12-14T12:30:26.000Z",
-      "first_seen_at": "2026-12-14T14:08:02.984Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/0001493152-26-056589-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T20:06:30.079Z",
-  "latest_poll_at": "2026-12-14T20:06:10.098Z"
+  "generated_at": "2026-12-14T20:52:11.179Z",
+  "latest_poll_at": "2026-12-14T20:52:10.570Z"
 }
