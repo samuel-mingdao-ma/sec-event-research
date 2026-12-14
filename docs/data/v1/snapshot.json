@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of Chicago",
+      "form": "8-K/A",
+      "accession": "0001331451-26-000234",
+      "accepted_at": "2026-12-14T19:12:07.000Z",
+      "first_seen_at": "2026-12-14T19:13:03.727Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000234/0001331451-26-000234-index.htm"
+    },
+    {
       "company": "HSBC HOLDINGS PLC",
       "form": "6-K",
       "accession": "0001654954-26-010531",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-14T12:30:20.000Z",
       "first_seen_at": "2026-12-14T14:08:02.984Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926039561/0001437749-26-039561-index.htm"
-    },
-    {
-      "company": "ZIM Integrated Shipping Services Ltd.",
-      "form": "6-K",
-      "accession": "0001178913-26-005689",
-      "accepted_at": "2026-12-14T12:30:09.000Z",
-      "first_seen_at": "2026-12-14T14:23:20.566Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1654126/000117891326005689/0001178913-26-005689-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T18:50:15.596Z",
-  "latest_poll_at": "2026-12-14T18:50:02.861Z"
+  "generated_at": "2026-12-14T19:20:48.894Z",
+  "latest_poll_at": "2026-12-14T19:20:06.953Z"
 }
