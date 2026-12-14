@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ANAPTYSBIO, INC",
+      "form": "8-K",
+      "accession": "0001193125-26-495615",
+      "accepted_at": "2026-12-14T18:14:36.000Z",
+      "first_seen_at": "2026-12-14T18:15:05.136Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526495615/0001193125-26-495615-index.htm"
+    },
+    {
       "company": "Zumiez Inc",
       "form": "8-K",
       "accession": "0001193125-26-495590",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-14T12:14:09.000Z",
       "first_seen_at": "2026-12-14T14:08:02.984Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526495236/0001193125-26-495236-index.htm"
-    },
-    {
-      "company": "PLUG POWER INC",
-      "form": "8-K",
-      "accession": "0001104659-26-136747",
-      "accepted_at": "2026-12-14T12:12:47.000Z",
-      "first_seen_at": "2026-12-14T14:08:02.984Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926136747/0001104659-26-136747-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T18:04:26.292Z",
-  "latest_poll_at": "2026-12-14T18:03:59.964Z"
+  "generated_at": "2026-12-14T18:19:44.323Z",
+  "latest_poll_at": "2026-12-14T18:19:06.296Z"
 }
