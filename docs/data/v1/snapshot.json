@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "HSBC HOLDINGS PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010531",
+      "accepted_at": "2026-12-14T18:42:57.000Z",
+      "first_seen_at": "2026-12-14T18:44:07.711Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010531/0001654954-26-010531-index.htm"
+    },
+    {
       "company": "BANK5 2026-5YR25",
       "form": "8-K",
       "accession": "0001539497-26-003326",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-14T12:30:09.000Z",
       "first_seen_at": "2026-12-14T14:23:20.566Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1654126/000117891326005689/0001178913-26-005689-index.htm"
-    },
-    {
-      "company": "Cadeler plc",
-      "form": "6-K",
-      "accession": "0002063345-26-000027",
-      "accepted_at": "2026-12-14T12:28:13.000Z",
-      "first_seen_at": "2026-12-14T14:23:20.566Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2063345/000206334526000027/0002063345-26-000027-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T18:34:59.211Z",
-  "latest_poll_at": "2026-12-14T18:34:03.994Z"
+  "generated_at": "2026-12-14T18:50:15.596Z",
+  "latest_poll_at": "2026-12-14T18:50:02.861Z"
 }
