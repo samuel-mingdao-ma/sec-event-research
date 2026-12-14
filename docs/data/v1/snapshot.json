@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Zumiez Inc",
+      "form": "8-K",
+      "accession": "0001193125-26-495590",
+      "accepted_at": "2026-12-14T18:00:06.000Z",
+      "first_seen_at": "2026-12-14T18:00:58.968Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312526495590/0001193125-26-495590-index.htm"
+    },
+    {
+      "company": "Green Circle Decarbonize Technology Ltd",
+      "form": "6-K",
+      "accession": "0001493152-26-056630",
+      "accepted_at": "2026-12-14T17:50:31.000Z",
+      "first_seen_at": "2026-12-14T17:51:01.939Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1926293/000149315226056630/0001493152-26-056630-index.htm"
+    },
+    {
       "company": "OceanaGold Corp",
       "form": "6-K",
       "accession": "0001279569-26-001148",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-14T12:12:47.000Z",
       "first_seen_at": "2026-12-14T14:08:02.984Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926136747/0001104659-26-136747-index.htm"
-    },
-    {
-      "company": "Park Ha Biological Technology Co., Ltd.",
-      "form": "6-K",
-      "accession": "0001493152-26-056581",
-      "accepted_at": "2026-12-14T12:10:01.000Z",
-      "first_seen_at": "2026-12-14T14:23:20.566Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1986247/000149315226056581/0001493152-26-056581-index.htm"
-    },
-    {
-      "company": "SOUTHSIDE BANCSHARES INC",
-      "form": "8-K",
-      "accession": "0000705432-26-000122",
-      "accepted_at": "2026-12-14T12:08:29.000Z",
-      "first_seen_at": "2026-12-14T14:08:02.984Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/705432/000070543226000122/0000705432-26-000122-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T17:49:08.439Z",
-  "latest_poll_at": "2026-12-14T17:48:59.072Z"
+  "generated_at": "2026-12-14T18:04:26.292Z",
+  "latest_poll_at": "2026-12-14T18:03:59.964Z"
 }
