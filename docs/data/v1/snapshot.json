@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "OceanaGold Corp",
+      "form": "6-K",
+      "accession": "0001279569-26-001148",
+      "accepted_at": "2026-12-14T17:42:59.000Z",
+      "first_seen_at": "2026-12-14T17:43:59.500Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1487326/000127956926001148/0001279569-26-001148-index.htm"
+    },
+    {
       "company": "Somitos Corp.",
       "form": "8-K",
       "accession": "0001683168-26-009487",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-14T12:08:29.000Z",
       "first_seen_at": "2026-12-14T14:08:02.984Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/705432/000070543226000122/0000705432-26-000122-index.htm"
-    },
-    {
-      "company": "Xanadu Quantum Technologies Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-129107",
-      "accepted_at": "2026-12-14T12:07:11.000Z",
-      "first_seen_at": "2026-12-14T14:23:20.566Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026129107/0001213900-26-129107-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T17:33:52.155Z",
-  "latest_poll_at": "2026-12-14T17:32:57.613Z"
+  "generated_at": "2026-12-14T17:49:08.439Z",
+  "latest_poll_at": "2026-12-14T17:48:59.072Z"
 }
