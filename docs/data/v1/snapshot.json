@@ -2,6 +2,38 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "BANK5 2026-5YR25",
+      "form": "8-K",
+      "accession": "0001539497-26-003326",
+      "accepted_at": "2026-12-14T18:31:17.000Z",
+      "first_seen_at": "2026-12-14T18:32:01.199Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2159643/000153949726003326/0001539497-26-003326-index.htm"
+    },
+    {
+      "company": "Fossil Group, Inc.",
+      "form": "8-K",
+      "accession": "0000883569-26-000077",
+      "accepted_at": "2026-12-14T18:28:44.000Z",
+      "first_seen_at": "2026-12-14T18:30:01.040Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/883569/000088356926000077/0000883569-26-000077-index.htm"
+    },
+    {
+      "company": "CRESUD INC",
+      "form": "6-K",
+      "accession": "0001034957-26-000090",
+      "accepted_at": "2026-12-14T18:28:11.000Z",
+      "first_seen_at": "2026-12-14T18:29:01.395Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1034957/000103495726000090/0001034957-26-000090-index.htm"
+    },
+    {
+      "company": "Frontier Nuclear & Minerals Inc.",
+      "form": "6-K",
+      "accession": "0001062993-26-006504",
+      "accepted_at": "2026-12-14T18:20:59.000Z",
+      "first_seen_at": "2026-12-14T18:22:09.905Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1769697/000106299326006504/0001062993-26-006504-index.htm"
+    },
+    {
       "company": "ANAPTYSBIO, INC",
       "form": "8-K",
       "accession": "0001193125-26-495615",
@@ -768,38 +800,6 @@
       "accepted_at": "2026-12-14T12:28:13.000Z",
       "first_seen_at": "2026-12-14T14:23:20.566Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2063345/000206334526000027/0002063345-26-000027-index.htm"
-    },
-    {
-      "company": "TERAWULF INC.",
-      "form": "8-K",
-      "accession": "0001628280-26-078720",
-      "accepted_at": "2026-12-14T12:25:05.000Z",
-      "first_seen_at": "2026-12-14T14:08:02.984Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/0001628280-26-078720-index.htm"
-    },
-    {
-      "company": "Collective Mining Ltd.",
-      "form": "6-K",
-      "accession": "0001279569-26-001144",
-      "accepted_at": "2026-12-14T12:18:36.000Z",
-      "first_seen_at": "2026-12-14T14:23:20.566Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1953575/000127956926001144/0001279569-26-001144-index.htm"
-    },
-    {
-      "company": "INNEOVA Holdings Ltd",
-      "form": "6-K",
-      "accession": "0001493152-26-056583",
-      "accepted_at": "2026-12-14T12:15:02.000Z",
-      "first_seen_at": "2026-12-14T14:23:20.566Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1933951/000149315226056583/0001493152-26-056583-index.htm"
-    },
-    {
-      "company": "Prelude Therapeutics Inc",
-      "form": "8-K",
-      "accession": "0001193125-26-495236",
-      "accepted_at": "2026-12-14T12:14:09.000Z",
-      "first_seen_at": "2026-12-14T14:08:02.984Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526495236/0001193125-26-495236-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T18:19:44.323Z",
-  "latest_poll_at": "2026-12-14T18:19:06.296Z"
+  "generated_at": "2026-12-14T18:34:59.211Z",
+  "latest_poll_at": "2026-12-14T18:34:03.994Z"
 }
