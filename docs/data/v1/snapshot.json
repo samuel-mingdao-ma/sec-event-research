@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Somitos Corp.",
+      "form": "8-K",
+      "accession": "0001683168-26-009487",
+      "accepted_at": "2026-12-14T17:26:43.000Z",
+      "first_seen_at": "2026-12-14T17:28:06.736Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2074643/000168316826009487/0001683168-26-009487-index.htm"
+    },
+    {
       "company": "NewGen Global Ltd",
       "form": "6-K",
       "accession": "0001213900-26-129192",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-14T12:07:11.000Z",
       "first_seen_at": "2026-12-14T14:23:20.566Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026129107/0001213900-26-129107-index.htm"
-    },
-    {
-      "company": "TAT TECHNOLOGIES LTD",
-      "form": "6-K",
-      "accession": "0001178913-26-005684",
-      "accepted_at": "2026-12-14T12:05:40.000Z",
-      "first_seen_at": "2026-12-14T14:23:20.566Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/0001178913-26-005684-index.htm"
     }
   ],
   "guidance": [
@@ -1444,6 +1444,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T17:18:36.090Z",
-  "latest_poll_at": "2026-12-14T17:17:56.857Z"
+  "generated_at": "2026-12-14T17:33:52.155Z",
+  "latest_poll_at": "2026-12-14T17:32:57.613Z"
 }
