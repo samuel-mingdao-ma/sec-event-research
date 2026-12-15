@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Origin Bancorp, Inc.",
+      "form": "8-K",
+      "accession": "0001516912-26-000072",
+      "accepted_at": "2026-12-15T17:35:34.000Z",
+      "first_seen_at": "2026-12-15T17:36:14.981Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1516912/000151691226000072/0001516912-26-000072-index.htm"
+    },
+    {
+      "company": "ArcelorMittal",
+      "form": "6-K",
+      "accession": "0001243429-26-000125",
+      "accepted_at": "2026-12-15T17:34:39.000Z",
+      "first_seen_at": "2026-12-15T17:35:15.441Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000125/0001243429-26-000125-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Cincinnati",
       "form": "8-K",
       "accession": "0001326771-26-000201",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-15T11:17:19.000Z",
       "first_seen_at": "2026-12-15T11:38:56.363Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/0001171843-26-008048-index.htm"
-    },
-    {
-      "company": "DEFSEC Technologies Inc.",
-      "form": "6-K",
-      "accession": "0001279569-26-001152",
-      "accepted_at": "2026-12-15T11:12:05.000Z",
-      "first_seen_at": "2026-12-15T11:38:56.363Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1889823/000127956926001152/0001279569-26-001152-index.htm"
-    },
-    {
-      "company": "Elemental Royalty Corp",
-      "form": "6-K",
-      "accession": "0001062993-26-006539",
-      "accepted_at": "2026-12-15T11:10:12.000Z",
-      "first_seen_at": "2026-12-15T11:38:56.363Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2086771/000106299326006539/0001062993-26-006539-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T17:30:34.233Z",
-  "latest_poll_at": "2026-12-15T17:30:20.073Z"
+  "generated_at": "2026-12-15T17:45:52.589Z",
+  "latest_poll_at": "2026-12-15T17:45:17.020Z"
 }
