@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "IRADIMED CORP",
+      "form": "8-K",
+      "accession": "0001628280-26-079151",
+      "accepted_at": "2026-12-15T17:47:03.000Z",
+      "first_seen_at": "2026-12-15T17:48:15.929Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1325618/000162828026079151/0001628280-26-079151-index.htm"
+    },
+    {
       "company": "Origin Bancorp, Inc.",
       "form": "8-K",
       "accession": "0001516912-26-000072",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-15T11:20:06.000Z",
       "first_seen_at": "2026-12-15T11:22:25.258Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000061/0001549595-26-000061-index.htm"
-    },
-    {
-      "company": "NOVO NORDISK A S",
-      "form": "6-K",
-      "accession": "0001171843-26-008048",
-      "accepted_at": "2026-12-15T11:17:19.000Z",
-      "first_seen_at": "2026-12-15T11:38:56.363Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/0001171843-26-008048-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T17:45:52.589Z",
-  "latest_poll_at": "2026-12-15T17:45:17.020Z"
+  "generated_at": "2026-12-15T18:01:09.101Z",
+  "latest_poll_at": "2026-12-15T18:00:22.286Z"
 }
