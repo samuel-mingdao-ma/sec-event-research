@@ -2,6 +2,54 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "BANK 2026-BNK53",
+      "form": "8-K",
+      "accession": "0001539497-26-003334",
+      "accepted_at": "2026-12-15T20:01:13.000Z",
+      "first_seen_at": "2026-12-15T20:02:30.776Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2167004/000153949726003334/0001539497-26-003334-index.htm"
+    },
+    {
+      "company": "Lightstone Value Plus REIT II, Inc.",
+      "form": "8-K",
+      "accession": "0001185185-26-006048",
+      "accepted_at": "2026-12-15T20:00:10.000Z",
+      "first_seen_at": "2026-12-15T20:01:30.684Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1436975/000118518526006048/0001185185-26-006048-index.htm"
+    },
+    {
+      "company": "Lightstone Value Plus REIT I, Inc.",
+      "form": "8-K",
+      "accession": "0001185185-26-006046",
+      "accepted_at": "2026-12-15T19:57:37.000Z",
+      "first_seen_at": "2026-12-15T19:58:30.857Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1296884/000118518526006046/0001185185-26-006046-index.htm"
+    },
+    {
+      "company": "Lightstone Value Plus REIT III, Inc.",
+      "form": "8-K",
+      "accession": "0001185185-26-006044",
+      "accepted_at": "2026-12-15T19:54:45.000Z",
+      "first_seen_at": "2026-12-15T19:56:30.524Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1563756/000118518526006044/0001185185-26-006044-index.htm"
+    },
+    {
+      "company": "Lightstone Value Plus REIT IV, Inc.",
+      "form": "8-K",
+      "accession": "0001185185-26-006043",
+      "accepted_at": "2026-12-15T19:53:26.000Z",
+      "first_seen_at": "2026-12-15T19:54:29.764Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1619312/000118518526006043/0001185185-26-006043-index.htm"
+    },
+    {
+      "company": "CIM GROUP, INC.",
+      "form": "8-K",
+      "accession": "0001498547-26-000101",
+      "accepted_at": "2026-12-15T19:48:28.000Z",
+      "first_seen_at": "2026-12-15T19:49:29.235Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1498547/000149854726000101/0001498547-26-000101-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of New York",
       "form": "8-K",
       "accession": "0001654954-26-010564",
@@ -752,54 +800,6 @@
       "accepted_at": "2026-12-15T12:30:15.000Z",
       "first_seen_at": "2026-12-15T13:15:32.085Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/0001193125-26-496727-index.htm"
-    },
-    {
-      "company": "Clearmind Medicine Inc.",
-      "form": "6-K",
-      "accession": "0001213900-26-129466",
-      "accepted_at": "2026-12-15T12:29:39.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1892500/000121390026129466/0001213900-26-129466-index.htm"
-    },
-    {
-      "company": "MESOBLAST LTD",
-      "form": "6-K",
-      "accession": "0001345099-26-000113",
-      "accepted_at": "2026-12-15T12:10:48.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000113/0001345099-26-000113-index.htm"
-    },
-    {
-      "company": "Ivanhoe Electric Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-137157",
-      "accepted_at": "2026-12-15T12:08:38.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1879016/000110465926137157/0001104659-26-137157-index.htm"
-    },
-    {
-      "company": "PFIZER INC",
-      "form": "8-K",
-      "accession": "0000078003-26-000139",
-      "accepted_at": "2026-12-15T12:05:38.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/0000078003-26-000139-index.htm"
-    },
-    {
-      "company": "Absci Corp",
-      "form": "8-K",
-      "accession": "0001672688-26-000156",
-      "accepted_at": "2026-12-15T12:03:08.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/0001672688-26-000156-index.htm"
-    },
-    {
-      "company": "GoldMining Inc.",
-      "form": "6-K",
-      "accession": "0001437749-26-039777",
-      "accepted_at": "2026-12-15T12:01:33.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1538847/000143774926039777/0001437749-26-039777-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T19:33:11.466Z",
-  "latest_poll_at": "2026-12-15T19:32:31.044Z"
+  "generated_at": "2026-12-15T20:03:42.990Z",
+  "latest_poll_at": "2026-12-15T20:03:31.552Z"
 }
