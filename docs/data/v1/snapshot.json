@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "GENMAB A/S",
+      "form": "6-K",
+      "accession": "0001434265-26-000181",
+      "accepted_at": "2026-12-15T20:47:19.000Z",
+      "first_seen_at": "2026-12-15T20:48:46.215Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000181/0001434265-26-000181-index.htm"
+    },
+    {
+      "company": "BROADWIND, INC.",
+      "form": "8-K",
+      "accession": "0001437749-26-039861",
+      "accepted_at": "2026-12-15T20:42:01.000Z",
+      "first_seen_at": "2026-12-15T20:42:36.098Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926039861/0001437749-26-039861-index.htm"
+    },
+    {
+      "company": "GENMAB A/S",
+      "form": "6-K",
+      "accession": "0001434265-26-000179",
+      "accepted_at": "2026-12-15T20:40:13.000Z",
+      "first_seen_at": "2026-12-15T20:41:36.483Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000179/0001434265-26-000179-index.htm"
+    },
+    {
       "company": "ORIGIN TEA INC.",
       "form": "8-K",
       "accession": "0001520138-26-000591",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-15T12:50:50.000Z",
       "first_seen_at": "2026-12-15T13:15:37.829Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/887225/000119312526496737/0001193125-26-496737-index.htm"
-    },
-    {
-      "company": "Yatra Online, Inc.",
-      "form": "6-K/A",
-      "accession": "0001493152-26-056772",
-      "accepted_at": "2026-12-15T12:46:23.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1516899/000149315226056772/0001493152-26-056772-index.htm"
-    },
-    {
-      "company": "Pyxis Oncology, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-496732",
-      "accepted_at": "2026-12-15T12:42:16.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/0001193125-26-496732-index.htm"
-    },
-    {
-      "company": "JD.com, Inc.",
-      "form": "6-K",
-      "accession": "0001193125-26-496733",
-      "accepted_at": "2026-12-15T12:42:14.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1549802/000119312526496733/0001193125-26-496733-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T20:34:18.716Z",
-  "latest_poll_at": "2026-12-15T20:33:34.539Z"
+  "generated_at": "2026-12-15T20:49:34.923Z",
+  "latest_poll_at": "2026-12-15T20:48:48.535Z"
 }
