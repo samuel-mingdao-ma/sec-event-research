@@ -2,6 +2,38 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Blue Moon Metals Inc.",
+      "form": "6-K",
+      "accession": "0001554855-26-002493",
+      "accepted_at": "2026-12-15T18:10:57.000Z",
+      "first_seen_at": "2026-12-15T18:11:19.777Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1732379/000155485526002493/0001554855-26-002493-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of Atlanta",
+      "form": "8-K",
+      "accession": "0001331465-26-000228",
+      "accepted_at": "2026-12-15T18:08:57.000Z",
+      "first_seen_at": "2026-12-15T18:09:25.668Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331465/000133146526000228/0001331465-26-000228-index.htm"
+    },
+    {
+      "company": "TELECOM ARGENTINA SA",
+      "form": "6-K",
+      "accession": "0001104659-26-137240",
+      "accepted_at": "2026-12-15T18:07:37.000Z",
+      "first_seen_at": "2026-12-15T18:09:26.531Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/932470/000110465926137240/0001104659-26-137240-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of Chicago",
+      "form": "8-K",
+      "accession": "0001331451-26-000236",
+      "accepted_at": "2026-12-15T18:03:50.000Z",
+      "first_seen_at": "2026-12-15T18:04:18.398Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000236/0001331451-26-000236-index.htm"
+    },
+    {
       "company": "IRADIMED CORP",
       "form": "8-K",
       "accession": "0001628280-26-079151",
@@ -768,38 +800,6 @@
       "accepted_at": "2026-12-15T11:37:19.000Z",
       "first_seen_at": "2026-12-15T13:15:32.085Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/0001099219-26-000069-index.htm"
-    },
-    {
-      "company": "Jayud Global Logistics Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-129455",
-      "accepted_at": "2026-12-15T11:30:25.000Z",
-      "first_seen_at": "2026-12-15T11:38:56.363Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1938186/000121390026129455/0001213900-26-129455-index.htm"
-    },
-    {
-      "company": "ASTRAZENECA PLC",
-      "form": "6-K",
-      "accession": "0001654954-26-010534",
-      "accepted_at": "2026-12-15T11:29:09.000Z",
-      "first_seen_at": "2026-12-15T11:38:56.363Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/0001654954-26-010534-index.htm"
-    },
-    {
-      "company": "ArcelorMittal",
-      "form": "6-K",
-      "accession": "0001243429-26-000123",
-      "accepted_at": "2026-12-15T11:20:27.000Z",
-      "first_seen_at": "2026-12-15T11:38:56.363Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000123/0001243429-26-000123-index.htm"
-    },
-    {
-      "company": "Nurix Therapeutics, Inc.",
-      "form": "8-K",
-      "accession": "0001549595-26-000061",
-      "accepted_at": "2026-12-15T11:20:06.000Z",
-      "first_seen_at": "2026-12-15T11:22:25.258Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000061/0001549595-26-000061-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T18:01:09.101Z",
-  "latest_poll_at": "2026-12-15T18:00:22.286Z"
+  "generated_at": "2026-12-15T18:16:25.247Z",
+  "latest_poll_at": "2026-12-15T18:16:18.271Z"
 }
