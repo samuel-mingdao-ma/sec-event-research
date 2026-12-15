@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ORIGIN TEA INC.",
+      "form": "8-K",
+      "accession": "0001520138-26-000591",
+      "accepted_at": "2026-12-15T20:32:59.000Z",
+      "first_seen_at": "2026-12-15T20:33:33.456Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000591/0001520138-26-000591-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of Indianapolis",
+      "form": "8-K",
+      "accession": "0001331754-26-000251",
+      "accepted_at": "2026-12-15T20:25:35.000Z",
+      "first_seen_at": "2026-12-15T20:26:46.253Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331754/000133175426000251/0001331754-26-000251-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Des Moines",
       "form": "8-K",
       "accession": "0001325814-26-000197",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-15T12:42:14.000Z",
       "first_seen_at": "2026-12-15T13:15:37.829Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1549802/000119312526496733/0001193125-26-496733-index.htm"
-    },
-    {
-      "company": "YYForce Inc.",
-      "form": "6-K",
-      "accession": "0001213900-26-129467",
-      "accepted_at": "2026-12-15T12:40:12.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1985337/000121390026129467/0001213900-26-129467-index.htm"
-    },
-    {
-      "company": "Wise Group plc",
-      "form": "6-K",
-      "accession": "0001654954-26-010539",
-      "accepted_at": "2026-12-15T12:31:31.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010539/0001654954-26-010539-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T20:19:00.194Z",
-  "latest_poll_at": "2026-12-15T20:18:38.673Z"
+  "generated_at": "2026-12-15T20:34:18.716Z",
+  "latest_poll_at": "2026-12-15T20:33:34.539Z"
 }
