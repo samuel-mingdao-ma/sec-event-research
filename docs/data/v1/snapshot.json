@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "BioScience Health Innovations, Inc.",
+      "form": "8-K",
+      "accession": "0001096906-26-001982",
+      "accepted_at": "2026-12-15T19:06:31.000Z",
+      "first_seen_at": "2026-12-15T19:07:25.569Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1784440/000109690626001982/0001096906-26-001982-index.htm"
+    },
+    {
+      "company": "SOAR AI, Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-056828",
+      "accepted_at": "2026-12-15T19:05:16.000Z",
+      "first_seen_at": "2026-12-15T19:06:25.527Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226056828/0001493152-26-056828-index.htm"
+    },
+    {
       "company": "Black Mammoth Metals Corp.",
       "form": "6-K",
       "accession": "0001279569-26-001160",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-15T12:00:06.000Z",
       "first_seen_at": "2026-12-15T13:15:32.085Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526496712/0001193125-26-496712-index.htm"
-    },
-    {
-      "company": "Ping An Biomedical Co., Ltd.",
-      "form": "6-K",
-      "accession": "0001213900-26-129459",
-      "accepted_at": "2026-12-15T12:00:05.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1897532/000121390026129459/0001213900-26-129459-index.htm"
-    },
-    {
-      "company": "NovoCure Ltd",
-      "form": "8-K",
-      "accession": "0001645113-26-000093",
-      "accepted_at": "2026-12-15T12:00:02.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000093/0001645113-26-000093-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T19:02:33.675Z",
-  "latest_poll_at": "2026-12-15T19:02:31.734Z"
+  "generated_at": "2026-12-15T19:17:53.224Z",
+  "latest_poll_at": "2026-12-15T19:17:26.908Z"
 }
