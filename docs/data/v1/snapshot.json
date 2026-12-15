@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of Cincinnati",
+      "form": "8-K",
+      "accession": "0001326771-26-000201",
+      "accepted_at": "2026-12-15T17:27:41.000Z",
+      "first_seen_at": "2026-12-15T17:28:14.321Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326771/000132677126000201/0001326771-26-000201-index.htm"
+    },
+    {
+      "company": "Fatpipe Inc/UT",
+      "form": "8-K",
+      "accession": "0001493152-26-056802",
+      "accepted_at": "2026-12-15T17:24:24.000Z",
+      "first_seen_at": "2026-12-15T17:25:25.260Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1993400/000149315226056802/0001493152-26-056802-index.htm"
+    },
+    {
+      "company": "GREENWAY TECHNOLOGIES, INC. & SUBSIDIARIES",
+      "form": "8-K",
+      "accession": "0001493152-26-056800",
+      "accepted_at": "2026-12-15T17:19:01.000Z",
+      "first_seen_at": "2026-12-15T17:20:21.349Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1572386/000149315226056800/0001493152-26-056800-index.htm"
+    },
+    {
       "company": "AMERICAN EXPRESS CO",
       "form": "8-K",
       "accession": "0000004962-26-000454",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-15T11:10:12.000Z",
       "first_seen_at": "2026-12-15T11:38:56.363Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2086771/000106299326006539/0001062993-26-006539-index.htm"
-    },
-    {
-      "company": "Bluemount Holdings Ltd",
-      "form": "6-K",
-      "accession": "0001893417-26-000025",
-      "accepted_at": "2026-12-15T11:09:32.000Z",
-      "first_seen_at": "2026-12-15T11:38:56.363Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2027815/000189341726000025/0001893417-26-000025-index.htm"
-    },
-    {
-      "company": "Immuron Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-129449",
-      "accepted_at": "2026-12-15T11:06:41.000Z",
-      "first_seen_at": "2026-12-15T11:38:56.363Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1660046/000121390026129449/0001213900-26-129449-index.htm"
-    },
-    {
-      "company": "HDFC BANK LTD",
-      "form": "6-K",
-      "accession": "0001193125-26-496657",
-      "accepted_at": "2026-12-15T11:05:26.000Z",
-      "first_seen_at": "2026-12-15T11:38:56.363Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1144967/000119312526496657/0001193125-26-496657-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T17:15:14.166Z",
-  "latest_poll_at": "2026-12-15T17:15:13.474Z"
+  "generated_at": "2026-12-15T17:30:34.233Z",
+  "latest_poll_at": "2026-12-15T17:30:20.073Z"
 }
