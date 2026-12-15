@@ -2,6 +2,54 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of New York",
+      "form": "8-K",
+      "accession": "0001654954-26-010564",
+      "accepted_at": "2026-12-15T19:31:22.000Z",
+      "first_seen_at": "2026-12-15T19:32:27.753Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495426010564/0001654954-26-010564-index.htm"
+    },
+    {
+      "company": "Rubico Inc.",
+      "form": "6-K",
+      "accession": "0001171843-26-008062",
+      "accepted_at": "2026-12-15T19:30:05.000Z",
+      "first_seen_at": "2026-12-15T19:31:28.607Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1943421/000117184326008062/0001171843-26-008062-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of Pittsburgh",
+      "form": "8-K/A",
+      "accession": "0001330399-26-000182",
+      "accepted_at": "2026-12-15T19:27:54.000Z",
+      "first_seen_at": "2026-12-15T19:28:27.845Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1330399/000133039926000182/0001330399-26-000182-index.htm"
+    },
+    {
+      "company": "ARES INDUSTRIAL REAL ESTATE INCOME TRUST Inc.",
+      "form": "8-K",
+      "accession": "0001628280-26-079180",
+      "accepted_at": "2026-12-15T19:21:57.000Z",
+      "first_seen_at": "2026-12-15T19:22:37.052Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1625941/000162828026079180/0001628280-26-079180-index.htm"
+    },
+    {
+      "company": "Ares Real Estate Income Trust Inc.",
+      "form": "8-K",
+      "accession": "0001628280-26-079178",
+      "accepted_at": "2026-12-15T19:21:06.000Z",
+      "first_seen_at": "2026-12-15T19:22:37.052Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1327978/000162828026079178/0001628280-26-079178-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of Boston",
+      "form": "8-K",
+      "accession": "0001331463-26-000243",
+      "accepted_at": "2026-12-15T19:20:19.000Z",
+      "first_seen_at": "2026-12-15T19:21:26.901Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000243/0001331463-26-000243-index.htm"
+    },
+    {
       "company": "BioScience Health Innovations, Inc.",
       "form": "8-K",
       "accession": "0001096906-26-001982",
@@ -752,54 +800,6 @@
       "accepted_at": "2026-12-15T12:01:33.000Z",
       "first_seen_at": "2026-12-15T13:15:37.829Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1538847/000143774926039777/0001437749-26-039777-index.htm"
-    },
-    {
-      "company": "RENTOKIL INITIAL PLC /FI",
-      "form": "6-K",
-      "accession": "0001654954-26-010536",
-      "accepted_at": "2026-12-15T12:01:32.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010536/0001654954-26-010536-index.htm"
-    },
-    {
-      "company": "KT CORP",
-      "form": "6-K",
-      "accession": "0001628280-26-079067",
-      "accepted_at": "2026-12-15T12:01:20.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/892450/000162828026079067/0001628280-26-079067-index.htm"
-    },
-    {
-      "company": "VINCE HOLDING CORP.",
-      "form": "8-K",
-      "accession": "0001193125-26-496716",
-      "accepted_at": "2026-12-15T12:01:15.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/0001193125-26-496716-index.htm"
-    },
-    {
-      "company": "Opera Ltd",
-      "form": "6-K",
-      "accession": "0001737450-26-000034",
-      "accepted_at": "2026-12-15T12:01:12.000Z",
-      "first_seen_at": "2026-12-15T13:15:37.829Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737450/000173745026000034/0001737450-26-000034-index.htm"
-    },
-    {
-      "company": "LSI INDUSTRIES INC",
-      "form": "8-K",
-      "accession": "0001437749-26-039776",
-      "accepted_at": "2026-12-15T12:00:26.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/763532/000143774926039776/0001437749-26-039776-index.htm"
-    },
-    {
-      "company": "SLB LIMITED/NV",
-      "form": "8-K",
-      "accession": "0001193125-26-496712",
-      "accepted_at": "2026-12-15T12:00:06.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526496712/0001193125-26-496712-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T19:17:53.224Z",
-  "latest_poll_at": "2026-12-15T19:17:26.908Z"
+  "generated_at": "2026-12-15T19:33:11.466Z",
+  "latest_poll_at": "2026-12-15T19:32:31.044Z"
 }
