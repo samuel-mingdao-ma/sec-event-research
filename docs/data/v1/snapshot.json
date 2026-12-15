@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "APEX CRITICAL METALS CORP.",
+      "form": "6-K",
+      "accession": "0001062993-26-006546",
+      "accepted_at": "2026-12-15T18:37:33.000Z",
+      "first_seen_at": "2026-12-15T18:38:30.741Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2093856/000106299326006546/0001062993-26-006546-index.htm"
+    },
+    {
+      "company": "HSBC HOLDINGS PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010560",
+      "accepted_at": "2026-12-15T18:36:56.000Z",
+      "first_seen_at": "2026-12-15T18:37:28.497Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010560/0001654954-26-010560-index.htm"
+    },
+    {
       "company": "BTQ Technologies Corp.",
       "form": "6-K",
       "accession": "0001279569-26-001159",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-15T11:46:09.000Z",
       "first_seen_at": "2026-12-15T13:15:37.829Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1953575/000127956926001154/0001279569-26-001154-index.htm"
-    },
-    {
-      "company": "Brookfield Asset Management Ltd.",
-      "form": "8-K",
-      "accession": "0001171843-26-008049",
-      "accepted_at": "2026-12-15T11:45:16.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326008049/0001171843-26-008049-index.htm"
-    },
-    {
-      "company": "GameStop Corp.",
-      "form": "8-K",
-      "accession": "0001326380-26-000086",
-      "accepted_at": "2026-12-15T11:42:39.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000086/0001326380-26-000086-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T18:31:43.136Z",
-  "latest_poll_at": "2026-12-15T18:31:26.643Z"
+  "generated_at": "2026-12-15T18:47:01.758Z",
+  "latest_poll_at": "2026-12-15T18:46:26.782Z"
 }
