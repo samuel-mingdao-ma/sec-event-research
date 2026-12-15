@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "FullPAC, Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-056703",
+      "accepted_at": "2026-12-15T00:48:09.000Z",
+      "first_seen_at": "2026-12-15T00:48:34.798Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2076148/000149315226056703/0001493152-26-056703-index.htm"
+    },
+    {
       "company": "ITG, Inc./DE/",
       "form": "8-K",
       "accession": "0001628280-26-078963",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-14T21:17:23.000Z",
       "first_seen_at": "2026-12-14T21:18:13.307Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000041/0000080035-26-000041-index.htm"
-    },
-    {
-      "company": "EQUINIX INC",
-      "form": "8-K",
-      "accession": "0001104659-26-136948",
-      "accepted_at": "2026-12-14T21:16:53.000Z",
-      "first_seen_at": "2026-12-14T21:18:13.307Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/0001104659-26-136948-index.htm"
     }
   ],
   "guidance": [
@@ -1474,6 +1474,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-14T22:40:09.268Z",
-  "latest_poll_at": "2026-12-14T22:39:24.124Z"
+  "generated_at": "2026-12-15T00:58:18.709Z",
+  "latest_poll_at": "2026-12-15T00:57:36.524Z"
 }
