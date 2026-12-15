@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of Des Moines",
+      "form": "8-K",
+      "accession": "0001325814-26-000197",
+      "accepted_at": "2026-12-15T20:05:50.000Z",
+      "first_seen_at": "2026-12-15T20:06:31.642Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1325814/000132581426000197/0001325814-26-000197-index.htm"
+    },
+    {
       "company": "BANK 2026-BNK53",
       "form": "8-K",
       "accession": "0001539497-26-003334",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-15T12:31:31.000Z",
       "first_seen_at": "2026-12-15T13:15:37.829Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010539/0001654954-26-010539-index.htm"
-    },
-    {
-      "company": "PALVELLA THERAPEUTICS, INC.",
-      "form": "8-K",
-      "accession": "0001193125-26-496727",
-      "accepted_at": "2026-12-15T12:30:15.000Z",
-      "first_seen_at": "2026-12-15T13:15:32.085Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/0001193125-26-496727-index.htm"
     }
   ],
   "guidance": [
@@ -1504,6 +1504,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-15T20:03:42.990Z",
-  "latest_poll_at": "2026-12-15T20:03:31.552Z"
+  "generated_at": "2026-12-15T20:19:00.194Z",
+  "latest_poll_at": "2026-12-15T20:18:38.673Z"
 }
