@@ -2,6 +2,38 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "HSBC HOLDINGS PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010580",
+      "accepted_at": "2026-12-16T18:38:53.000Z",
+      "first_seen_at": "2026-12-16T18:39:45.605Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010580/0001654954-26-010580-index.htm"
+    },
+    {
+      "company": "ATHENA GOLD CORP",
+      "form": "6-K",
+      "accession": "0001683168-26-009571",
+      "accepted_at": "2026-12-16T18:31:26.000Z",
+      "first_seen_at": "2026-12-16T18:32:49.746Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1304409/000168316826009571/0001683168-26-009571-index.htm"
+    },
+    {
+      "company": "EVI INDUSTRIES, INC.",
+      "form": "8-K",
+      "accession": "0001437749-26-039996",
+      "accepted_at": "2026-12-16T18:30:22.000Z",
+      "first_seen_at": "2026-12-16T18:31:02.744Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/65312/000143774926039996/0001437749-26-039996-index.htm"
+    },
+    {
+      "company": "QCR HOLDINGS INC",
+      "form": "8-K",
+      "accession": "0001171843-26-008094",
+      "accepted_at": "2026-12-16T18:30:15.000Z",
+      "first_seen_at": "2026-12-16T18:31:02.744Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/906465/000117184326008094/0001171843-26-008094-index.htm"
+    },
+    {
       "company": "Exeter Automobile Receivables Trust 2026-5",
       "form": "8-K",
       "accession": "0000929638-26-004701",
@@ -768,38 +800,6 @@
       "accepted_at": "2026-12-16T12:05:39.000Z",
       "first_seen_at": "2026-12-16T13:18:43.785Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526498454/0001193125-26-498454-index.htm"
-    },
-    {
-      "company": "ABM INDUSTRIES INC /DE/",
-      "form": "8-K",
-      "accession": "0001193125-26-498453",
-      "accepted_at": "2026-12-16T12:05:28.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm"
-    },
-    {
-      "company": "BioStem Technologies, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-498451",
-      "accepted_at": "2026-12-16T12:05:14.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1658678/000119312526498451/0001193125-26-498451-index.htm"
-    },
-    {
-      "company": "Krystal Biotech, Inc.",
-      "form": "8-K",
-      "accession": "0001711279-26-000076",
-      "accepted_at": "2026-12-16T12:04:15.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1711279/000171127926000076/0001711279-26-000076-index.htm"
-    },
-    {
-      "company": "Adicet Bio, Inc.",
-      "form": "8-K",
-      "accession": "0001720580-26-000071",
-      "accepted_at": "2026-12-16T12:02:45.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/0001720580-26-000071-index.htm"
     }
   ],
   "guidance": [
@@ -1534,6 +1534,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-16T18:30:01.217Z",
-  "latest_poll_at": "2026-12-16T18:29:45.816Z"
+  "generated_at": "2026-12-16T18:45:20.489Z",
+  "latest_poll_at": "2026-12-16T18:44:56.600Z"
 }
