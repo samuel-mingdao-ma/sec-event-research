@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "GENMAB A/S",
+      "form": "6-K",
+      "accession": "0001434265-26-000186",
+      "accepted_at": "2026-12-16T18:54:27.000Z",
+      "first_seen_at": "2026-12-16T18:55:47.586Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000186/0001434265-26-000186-index.htm"
+    },
+    {
+      "company": "UFP INDUSTRIES INC",
+      "form": "8-K",
+      "accession": "0000912767-26-000066",
+      "accepted_at": "2026-12-16T18:49:52.000Z",
+      "first_seen_at": "2026-12-16T18:50:47.385Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/912767/000091276726000066/0000912767-26-000066-index.htm"
+    },
+    {
       "company": "HSBC HOLDINGS PLC",
       "form": "6-K",
       "accession": "0001654954-26-010580",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-16T12:08:01.000Z",
       "first_seen_at": "2026-12-16T13:18:43.785Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/0001193125-26-498464-index.htm"
-    },
-    {
-      "company": "Aura Biosciences, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-498458",
-      "accepted_at": "2026-12-16T12:06:22.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526498458/0001193125-26-498458-index.htm"
-    },
-    {
-      "company": "EyePoint, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-498454",
-      "accepted_at": "2026-12-16T12:05:39.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526498454/0001193125-26-498454-index.htm"
     }
   ],
   "guidance": [
@@ -1534,6 +1534,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-16T18:45:20.489Z",
-  "latest_poll_at": "2026-12-16T18:44:56.600Z"
+  "generated_at": "2026-12-16T19:00:39.016Z",
+  "latest_poll_at": "2026-12-16T18:59:47.767Z"
 }
