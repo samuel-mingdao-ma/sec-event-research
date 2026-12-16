@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ENI SPA",
+      "form": "6-K",
+      "accession": "0001174947-26-001047",
+      "accepted_at": "2026-12-16T15:36:45.000Z",
+      "first_seen_at": "2026-12-16T15:37:16.161Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726001047/0001174947-26-001047-index.htm"
+    },
+    {
+      "company": "DAVION HEALTHCARE PLC",
+      "form": "6-K",
+      "accession": "0001683168-26-009565",
+      "accepted_at": "2026-12-16T15:34:07.000Z",
+      "first_seen_at": "2026-12-16T15:35:15.981Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2039072/000168316826009565/0001683168-26-009565-index.htm"
+    },
+    {
       "company": "Hancock Park Corporate Income, Inc.",
       "form": "8-K",
       "accession": "0001661306-26-000102",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-16T11:13:59.000Z",
       "first_seen_at": "2026-12-16T12:00:01.645Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/0001062993-26-006563-index.htm"
-    },
-    {
-      "company": "KB Financial Group Inc.",
-      "form": "6-K",
-      "accession": "0001193125-26-498388",
-      "accepted_at": "2026-12-16T11:13:06.000Z",
-      "first_seen_at": "2026-12-16T12:00:01.645Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1445930/000119312526498388/0001193125-26-498388-index.htm"
-    },
-    {
-      "company": "KB Financial Group Inc.",
-      "form": "6-K",
-      "accession": "0001193125-26-498386",
-      "accepted_at": "2026-12-16T11:11:33.000Z",
-      "first_seen_at": "2026-12-16T12:00:01.645Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1445930/000119312526498386/0001193125-26-498386-index.htm"
     }
   ],
   "guidance": [
@@ -1534,6 +1534,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-16T15:29:52.335Z",
-  "latest_poll_at": "2026-12-16T15:29:15.329Z"
+  "generated_at": "2026-12-16T18:14:40.169Z",
+  "latest_poll_at": "2026-12-16T15:37:16.864Z"
 }
