@@ -2,6 +2,54 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "BARCLAYS PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010583",
+      "accepted_at": "2026-12-16T19:13:04.000Z",
+      "first_seen_at": "2026-12-16T19:13:49.807Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426010583/0001654954-26-010583-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of New York",
+      "form": "8-K/A",
+      "accession": "0001654954-26-010582",
+      "accepted_at": "2026-12-16T19:07:40.000Z",
+      "first_seen_at": "2026-12-16T19:08:48.159Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495426010582/0001654954-26-010582-index.htm"
+    },
+    {
+      "company": "Muzinich Corporate Lending Income Fund, Inc.",
+      "form": "8-K",
+      "accession": "0001213900-26-130061",
+      "accepted_at": "2026-12-16T19:07:33.000Z",
+      "first_seen_at": "2026-12-16T19:08:48.159Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1985375/000121390026130061/0001213900-26-130061-index.htm"
+    },
+    {
+      "company": "FIRST FINANCIAL CORP /IN/",
+      "form": "8-K",
+      "accession": "0000714562-26-000074",
+      "accepted_at": "2026-12-16T19:06:59.000Z",
+      "first_seen_at": "2026-12-16T19:07:49.474Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/0000714562-26-000074-index.htm"
+    },
+    {
+      "company": "Muzinich BDC, Inc.",
+      "form": "8-K",
+      "accession": "0001213900-26-130057",
+      "accepted_at": "2026-12-16T19:04:26.000Z",
+      "first_seen_at": "2026-12-16T19:05:47.967Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1779523/000121390026130057/0001213900-26-130057-index.htm"
+    },
+    {
+      "company": "THOR INDUSTRIES INC",
+      "form": "8-K",
+      "accession": "0000730263-26-000042",
+      "accepted_at": "2026-12-16T19:02:55.000Z",
+      "first_seen_at": "2026-12-16T19:03:50.397Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000042/0000730263-26-000042-index.htm"
+    },
+    {
       "company": "GENMAB A/S",
       "form": "6-K",
       "accession": "0001434265-26-000186",
@@ -752,54 +800,6 @@
       "accepted_at": "2026-12-16T12:30:16.000Z",
       "first_seen_at": "2026-12-16T13:18:43.785Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm"
-    },
-    {
-      "company": "HSBC HOLDINGS PLC",
-      "form": "6-K",
-      "accession": "0001654954-26-010570",
-      "accepted_at": "2026-12-16T12:27:08.000Z",
-      "first_seen_at": "2026-12-16T13:47:03.896Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/0001654954-26-010570-index.htm"
-    },
-    {
-      "company": "ROBO.AI INC.",
-      "form": "6-K",
-      "accession": "0001213900-26-129914",
-      "accepted_at": "2026-12-16T12:16:16.000Z",
-      "first_seen_at": "2026-12-16T13:47:03.896Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1932737/000121390026129914/0001213900-26-129914-index.htm"
-    },
-    {
-      "company": "Electra Battery Materials Corp",
-      "form": "6-K",
-      "accession": "0001171843-26-008078",
-      "accepted_at": "2026-12-16T12:15:04.000Z",
-      "first_seen_at": "2026-12-16T13:47:03.896Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1907184/000117184326008078/0001171843-26-008078-index.htm"
-    },
-    {
-      "company": "TIC Solutions, Inc.",
-      "form": "8-K",
-      "accession": "0001628280-26-079452",
-      "accepted_at": "2026-12-16T12:11:29.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2032966/000162828026079452/0001628280-26-079452-index.htm"
-    },
-    {
-      "company": "Novelis Inc.",
-      "form": "8-K",
-      "accession": "0001304280-26-000048",
-      "accepted_at": "2026-12-16T12:08:14.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1304280/000130428026000048/0001304280-26-000048-index.htm"
-    },
-    {
-      "company": "Alkermes plc.",
-      "form": "8-K",
-      "accession": "0001193125-26-498464",
-      "accepted_at": "2026-12-16T12:08:01.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/0001193125-26-498464-index.htm"
     }
   ],
   "guidance": [
@@ -1534,6 +1534,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-16T19:00:39.016Z",
-  "latest_poll_at": "2026-12-16T18:59:47.767Z"
+  "generated_at": "2026-12-16T19:15:56.507Z",
+  "latest_poll_at": "2026-12-16T19:15:50.756Z"
 }
