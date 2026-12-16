@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "PROCACCIANTI HOTEL REIT, INC.",
+      "form": "8-K",
+      "accession": "0001104659-26-137851",
+      "accepted_at": "2026-12-16T20:39:10.000Z",
+      "first_seen_at": "2026-12-16T20:39:59.186Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1692345/000110465926137851/0001104659-26-137851-index.htm"
+    },
+    {
+      "company": "JOHN WILEY & SONS, INC.",
+      "form": "8-K",
+      "accession": "0001628280-26-079649",
+      "accepted_at": "2026-12-16T20:38:54.000Z",
+      "first_seen_at": "2026-12-16T20:41:05.505Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026079649/0001628280-26-079649-index.htm"
+    },
+    {
       "company": "Hi-Great Group Holding Co",
       "form": "8-K",
       "accession": "0001213900-26-130098",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-16T13:00:15.000Z",
       "first_seen_at": "2026-12-16T13:18:43.785Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/0001193125-26-498519-index.htm"
-    },
-    {
-      "company": "Radiopharm Theranostics Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-129928",
-      "accepted_at": "2026-12-16T13:00:09.000Z",
-      "first_seen_at": "2026-12-16T13:47:03.896Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026129928/0001213900-26-129928-index.htm"
-    },
-    {
-      "company": "AIFU Inc.",
-      "form": "6-K",
-      "accession": "0001213900-26-129926",
-      "accepted_at": "2026-12-16T13:00:09.000Z",
-      "first_seen_at": "2026-12-16T13:47:03.896Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026129926/0001213900-26-129926-index.htm"
     }
   ],
   "guidance": [
@@ -1534,6 +1534,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-16T20:17:06.378Z",
-  "latest_poll_at": "2026-12-16T20:17:03.090Z"
+  "generated_at": "2026-12-16T20:47:42.479Z",
+  "latest_poll_at": "2026-12-16T20:47:09.012Z"
 }
