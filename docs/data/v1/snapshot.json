@@ -2,6 +2,38 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ALBANY INNOVATIVE MATERIALS, INC. /DE/",
+      "form": "8-K",
+      "accession": "0001628280-26-079551",
+      "accepted_at": "2026-12-16T19:26:06.000Z",
+      "first_seen_at": "2026-12-16T19:26:50.491Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079551/0001628280-26-079551-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of New York",
+      "form": "8-K/A",
+      "accession": "0001654954-26-010585",
+      "accepted_at": "2026-12-16T19:22:28.000Z",
+      "first_seen_at": "2026-12-16T19:23:50.072Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495426010585/0001654954-26-010585-index.htm"
+    },
+    {
+      "company": "U. S. Premium Beef, LLC",
+      "form": "8-K",
+      "accession": "0001683168-26-009577",
+      "accepted_at": "2026-12-16T19:20:49.000Z",
+      "first_seen_at": "2026-12-16T19:21:49.953Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1289237/000168316826009577/0001683168-26-009577-index.htm"
+    },
+    {
+      "company": "Muzinich Corporate Lending Income Fund, Inc.",
+      "form": "8-K",
+      "accession": "0001213900-26-130068",
+      "accepted_at": "2026-12-16T19:18:42.000Z",
+      "first_seen_at": "2026-12-16T19:19:49.440Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1985375/000121390026130068/0001213900-26-130068-index.htm"
+    },
+    {
       "company": "BARCLAYS PLC",
       "form": "6-K",
       "accession": "0001654954-26-010583",
@@ -768,38 +800,6 @@
       "accepted_at": "2026-12-16T12:33:12.000Z",
       "first_seen_at": "2026-12-16T13:18:43.785Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm"
-    },
-    {
-      "company": "Turning Point Brands, Inc.",
-      "form": "8-K",
-      "accession": "0001437749-26-039964",
-      "accepted_at": "2026-12-16T12:31:58.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1290677/000143774926039964/0001437749-26-039964-index.htm"
-    },
-    {
-      "company": "SideChannel, Inc.",
-      "form": "8-K",
-      "accession": "0001493152-26-056957",
-      "accepted_at": "2026-12-16T12:30:30.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/0001493152-26-056957-index.htm"
-    },
-    {
-      "company": "Incannex Healthcare Inc.",
-      "form": "8-K",
-      "accession": "0001213900-26-129920",
-      "accepted_at": "2026-12-16T12:30:17.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1873875/000121390026129920/0001213900-26-129920-index.htm"
-    },
-    {
-      "company": "Harmony Biosciences Holdings, Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-137591",
-      "accepted_at": "2026-12-16T12:30:16.000Z",
-      "first_seen_at": "2026-12-16T13:18:43.785Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm"
     }
   ],
   "guidance": [
@@ -1534,6 +1534,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-16T19:15:56.507Z",
-  "latest_poll_at": "2026-12-16T19:15:50.756Z"
+  "generated_at": "2026-12-16T19:31:14.998Z",
+  "latest_poll_at": "2026-12-16T19:30:53.694Z"
 }
