@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Hi-Great Group Holding Co",
+      "form": "8-K",
+      "accession": "0001213900-26-130098",
+      "accepted_at": "2026-12-16T20:08:03.000Z",
+      "first_seen_at": "2026-12-16T20:08:54.668Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1807616/000121390026130098/0001213900-26-130098-index.htm"
+    },
+    {
+      "company": "Invesco Commercial Real Estate Finance Trust, Inc.",
+      "form": "8-K",
+      "accession": "0001976927-26-000098",
+      "accepted_at": "2026-12-16T20:07:24.000Z",
+      "first_seen_at": "2026-12-16T20:07:58.769Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1976927/000197692726000098/0001976927-26-000098-index.htm"
+    },
+    {
       "company": "TriplePoint Private Venture Credit Inc.",
       "form": "8-K",
       "accession": "0001213900-26-130093",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-16T13:00:09.000Z",
       "first_seen_at": "2026-12-16T13:47:03.896Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1413855/000121390026129926/0001213900-26-129926-index.htm"
-    },
-    {
-      "company": "Defi Technologies, Inc.",
-      "form": "6-K",
-      "accession": "0001279569-26-001163",
-      "accepted_at": "2026-12-16T12:59:17.000Z",
-      "first_seen_at": "2026-12-16T13:47:03.896Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1888274/000127956926001163/0001279569-26-001163-index.htm"
-    },
-    {
-      "company": "PRUDENTIAL PLC",
-      "form": "6-K",
-      "accession": "0001654954-26-010572",
-      "accepted_at": "2026-12-16T12:44:46.000Z",
-      "first_seen_at": "2026-12-16T13:47:03.896Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1116578/000165495426010572/0001654954-26-010572-index.htm"
     }
   ],
   "guidance": [
@@ -1534,6 +1534,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-16T20:01:50.114Z",
-  "latest_poll_at": "2026-12-16T20:00:54.768Z"
+  "generated_at": "2026-12-16T20:17:06.378Z",
+  "latest_poll_at": "2026-12-16T20:17:03.090Z"
 }
