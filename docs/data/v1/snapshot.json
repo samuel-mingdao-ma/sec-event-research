@@ -2,6 +2,38 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "McEwen Inc.",
+      "form": "8-K",
+      "accession": "0001104659-26-138569",
+      "accepted_at": "2026-12-17T22:27:41.000Z",
+      "first_seen_at": "2026-12-17T22:28:13.523Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/314203/000110465926138569/0001104659-26-138569-index.htm"
+    },
+    {
+      "company": "WILLIS LEASE FINANCE CORP",
+      "form": "8-K",
+      "accession": "0001193125-26-501561",
+      "accepted_at": "2026-12-17T22:26:34.000Z",
+      "first_seen_at": "2026-12-17T22:27:13.230Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/0001193125-26-501561-index.htm"
+    },
+    {
+      "company": "BLUEFLARE, INC.",
+      "form": "8-K",
+      "accession": "0001493152-26-057247",
+      "accepted_at": "2026-12-17T22:26:22.000Z",
+      "first_seen_at": "2026-12-17T22:27:13.230Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/0001493152-26-057247-index.htm"
+    },
+    {
+      "company": "Matador Resources Co",
+      "form": "8-K/A",
+      "accession": "0001520006-26-000062",
+      "accepted_at": "2026-12-17T22:25:08.000Z",
+      "first_seen_at": "2026-12-17T22:26:13.333Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1520006/000152000626000062/0001520006-26-000062-index.htm"
+    },
+    {
       "company": "Soluna Holdings, Inc",
       "form": "8-K",
       "accession": "0001493152-26-057244",
@@ -768,38 +800,6 @@
       "accepted_at": "2026-12-17T21:17:46.000Z",
       "first_seen_at": "2026-12-17T21:19:05.481Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2026514/000121390026130523/0001213900-26-130523-index.htm"
-    },
-    {
-      "company": "EQUITY BANCSHARES INC",
-      "form": "8-K",
-      "accession": "0001193125-26-501359",
-      "accepted_at": "2026-12-17T21:17:29.000Z",
-      "first_seen_at": "2026-12-17T21:18:05.820Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1227500/000119312526501359/0001193125-26-501359-index.htm"
-    },
-    {
-      "company": "SR Bancorp, Inc.",
-      "form": "8-K",
-      "accession": "0000943374-26-000521",
-      "accepted_at": "2026-12-17T21:16:13.000Z",
-      "first_seen_at": "2026-12-17T21:17:04.061Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1951276/000094337426000521/0000943374-26-000521-index.htm"
-    },
-    {
-      "company": "Amrize Ltd",
-      "form": "8-K",
-      "accession": "0002035989-26-000097",
-      "accepted_at": "2026-12-17T21:16:12.000Z",
-      "first_seen_at": "2026-12-17T21:17:04.061Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2035989/000203598926000097/0002035989-26-000097-index.htm"
-    },
-    {
-      "company": "Cartesian Growth Corp II",
-      "form": "8-K",
-      "accession": "0001185185-26-006115",
-      "accepted_at": "2026-12-17T21:15:43.000Z",
-      "first_seen_at": "2026-12-17T21:17:04.061Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1889112/000118518526006115/0001185185-26-006115-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T22:24:15.117Z",
-  "latest_poll_at": "2026-12-17T22:23:19.628Z"
+  "generated_at": "2026-12-17T22:39:33.957Z",
+  "latest_poll_at": "2026-12-17T22:39:14.938Z"
 }
