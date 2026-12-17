@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "RENASANT CORP",
+      "form": "8-K",
+      "accession": "0000715072-26-000095",
+      "accepted_at": "2026-12-17T19:12:01.000Z",
+      "first_seen_at": "2026-12-17T19:12:47.645Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/715072/000071507226000095/0000715072-26-000095-index.htm"
+    },
+    {
       "company": "Ferrari N.V.",
       "form": "6-K",
       "accession": "0001648416-26-000153",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-17T13:00:03.000Z",
       "first_seen_at": "2026-12-17T14:05:57.800Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2091467/000119312526500367/0001193125-26-500367-index.htm"
-    },
-    {
-      "company": "COMMERCIAL METALS Co",
-      "form": "8-K",
-      "accession": "0000022444-26-000072",
-      "accepted_at": "2026-12-17T12:55:14.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/22444/000002244426000072/0000022444-26-000072-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T19:04:21.156Z",
-  "latest_poll_at": "2026-12-17T19:03:47.339Z"
+  "generated_at": "2026-12-17T19:19:38.768Z",
+  "latest_poll_at": "2026-12-17T19:18:48.665Z"
 }
