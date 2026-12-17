@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Itau Unibanco Holding S.A.",
+      "form": "6-K",
+      "accession": "0001132597-26-000294",
+      "accepted_at": "2026-12-17T17:34:57.000Z",
+      "first_seen_at": "2026-12-17T17:37:43.625Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1132597/000113259726000294/0001132597-26-000294-index.htm"
+    },
+    {
       "company": "DR REDDYS LABORATORIES LTD",
       "form": "6-K",
       "accession": "0001575872-26-000839",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-17T12:05:24.000Z",
       "first_seen_at": "2026-12-17T12:19:58.877Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm"
-    },
-    {
-      "company": "PRUDENTIAL PLC",
-      "form": "6-K",
-      "accession": "0001654954-26-010615",
-      "accepted_at": "2026-12-17T12:03:27.000Z",
-      "first_seen_at": "2026-12-17T12:20:04.856Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1116578/000165495426010615/0001654954-26-010615-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T17:32:26.894Z",
-  "latest_poll_at": "2026-12-17T17:31:49.558Z"
+  "generated_at": "2026-12-17T17:47:46.472Z",
+  "latest_poll_at": "2026-12-17T17:47:38.116Z"
 }
