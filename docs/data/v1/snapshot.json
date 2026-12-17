@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "PLUMAS BANCORP",
+      "form": "8-K",
+      "accession": "0001437749-26-040148",
+      "accepted_at": "2026-12-17T20:00:55.000Z",
+      "first_seen_at": "2026-12-17T20:01:54.011Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1168455/000143774926040148/0001437749-26-040148-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of Atlanta",
+      "form": "8-K",
+      "accession": "0001331465-26-000231",
+      "accepted_at": "2026-12-17T20:00:28.000Z",
+      "first_seen_at": "2026-12-17T20:00:53.846Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331465/000133146526000231/0001331465-26-000231-index.htm"
+    },
+    {
+      "company": "DONEGAL GROUP INC",
+      "form": "8-K",
+      "accession": "0001171843-26-008132",
+      "accepted_at": "2026-12-17T20:00:16.000Z",
+      "first_seen_at": "2026-12-17T20:00:53.846Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/800457/000117184326008132/0001171843-26-008132-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Boston",
       "form": "8-K",
       "accession": "0001331463-26-000246",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-17T13:03:59.000Z",
       "first_seen_at": "2026-12-17T14:05:39.039Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000134/0000763744-26-000134-index.htm"
-    },
-    {
-      "company": "Aqua Metals, Inc.",
-      "form": "8-K",
-      "accession": "0001437749-26-040093",
-      "accepted_at": "2026-12-17T13:03:06.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926040093/0001437749-26-040093-index.htm"
-    },
-    {
-      "company": "NEUROONE MEDICAL TECHNOLOGIES Corp",
-      "form": "8-K",
-      "accession": "0001213900-26-130282",
-      "accepted_at": "2026-12-17T13:00:41.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/0001213900-26-130282-index.htm"
-    },
-    {
-      "company": "CDT Equity Inc.",
-      "form": "8-K",
-      "accession": "0001493152-26-057129",
-      "accepted_at": "2026-12-17T13:00:40.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057129/0001493152-26-057129-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T19:50:14.975Z",
-  "latest_poll_at": "2026-12-17T19:50:03.439Z"
+  "generated_at": "2026-12-17T20:05:34.548Z",
+  "latest_poll_at": "2026-12-17T20:04:59.390Z"
 }
