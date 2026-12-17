@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "SUNation Energy, Inc.",
+      "form": "8-K",
+      "accession": "0001140361-26-048511",
+      "accepted_at": "2026-12-17T18:29:38.000Z",
+      "first_seen_at": "2026-12-17T18:30:42.197Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/0001140361-26-048511-index.htm"
+    },
+    {
+      "company": "DS SMITH PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010625",
+      "accepted_at": "2026-12-17T18:29:16.000Z",
+      "first_seen_at": "2026-12-17T18:29:42.596Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2145470/000165495426010625/0001654954-26-010625-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of San Francisco",
+      "form": "8-K",
+      "accession": "0001316944-26-000207",
+      "accepted_at": "2026-12-17T18:27:08.000Z",
+      "first_seen_at": "2026-12-17T18:27:41.811Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1316944/000131694426000207/0001316944-26-000207-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Des Moines",
       "form": "8-K",
       "accession": "0001325814-26-000199",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-17T12:30:41.000Z",
       "first_seen_at": "2026-12-17T14:05:57.800Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2027722/000121390026130266/0001213900-26-130266-index.htm"
-    },
-    {
-      "company": "Climb Bio, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-500304",
-      "accepted_at": "2026-12-17T12:30:14.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526500304/0001193125-26-500304-index.htm"
-    },
-    {
-      "company": "Bausch & Lomb Corp",
-      "form": "8-K",
-      "accession": "0001193125-26-500303",
-      "accepted_at": "2026-12-17T12:28:18.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1860742/000119312526500303/0001193125-26-500303-index.htm"
-    },
-    {
-      "company": "SAB Biotherapeutics, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-500300",
-      "accepted_at": "2026-12-17T12:25:03.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/0001193125-26-500300-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T18:18:25.645Z",
-  "latest_poll_at": "2026-12-17T18:17:41.957Z"
+  "generated_at": "2026-12-17T18:33:42.922Z",
+  "latest_poll_at": "2026-12-17T18:32:48.336Z"
 }
