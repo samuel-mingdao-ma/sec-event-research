@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Phoenix Asia Holdings Ltd",
+      "form": "6-K",
+      "accession": "0001493152-26-057187",
+      "accepted_at": "2026-12-17T18:01:40.000Z",
+      "first_seen_at": "2026-12-17T18:02:43.163Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2035709/000149315226057187/0001493152-26-057187-index.htm"
+    },
+    {
+      "company": "TRINITY BIOTECH PLC",
+      "form": "6-K",
+      "accession": "0001554855-26-002504",
+      "accepted_at": "2026-12-17T17:47:53.000Z",
+      "first_seen_at": "2026-12-17T17:48:38.629Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/888721/000155485526002504/0001554855-26-002504-index.htm"
+    },
+    {
       "company": "Itau Unibanco Holding S.A.",
       "form": "6-K",
       "accession": "0001132597-26-000294",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-17T12:24:39.000Z",
       "first_seen_at": "2026-12-17T14:05:39.039Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1850119/000110465926138072/0001104659-26-138072-index.htm"
-    },
-    {
-      "company": "Ridgepost Capital, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-500294",
-      "accepted_at": "2026-12-17T12:15:15.000Z",
-      "first_seen_at": "2026-12-17T12:19:58.877Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1841968/000119312526500294/0001193125-26-500294-index.htm"
-    },
-    {
-      "company": "FACTSET RESEARCH SYSTEMS INC",
-      "form": "8-K",
-      "accession": "0001628280-26-079909",
-      "accepted_at": "2026-12-17T12:05:24.000Z",
-      "first_seen_at": "2026-12-17T12:19:58.877Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T17:47:46.472Z",
-  "latest_poll_at": "2026-12-17T17:47:38.116Z"
+  "generated_at": "2026-12-17T18:03:07.273Z",
+  "latest_poll_at": "2026-12-17T18:02:43.443Z"
 }
