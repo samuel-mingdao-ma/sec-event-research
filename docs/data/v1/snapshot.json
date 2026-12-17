@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of Des Moines",
+      "form": "8-K",
+      "accession": "0001325814-26-000199",
+      "accepted_at": "2026-12-17T18:03:49.000Z",
+      "first_seen_at": "2026-12-17T18:04:39.186Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1325814/000132581426000199/0001325814-26-000199-index.htm"
+    },
+    {
       "company": "Phoenix Asia Holdings Ltd",
       "form": "6-K",
       "accession": "0001493152-26-057187",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-17T12:25:03.000Z",
       "first_seen_at": "2026-12-17T14:05:39.039Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/0001193125-26-500300-index.htm"
-    },
-    {
-      "company": "Century Therapeutics, Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-138072",
-      "accepted_at": "2026-12-17T12:24:39.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1850119/000110465926138072/0001104659-26-138072-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T18:03:07.273Z",
-  "latest_poll_at": "2026-12-17T18:02:43.443Z"
+  "generated_at": "2026-12-17T18:18:25.645Z",
+  "latest_poll_at": "2026-12-17T18:17:41.957Z"
 }
