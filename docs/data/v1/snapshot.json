@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Integrated Media Technology Ltd",
+      "form": "6-K",
+      "accession": "0001668438-26-000017",
+      "accepted_at": "2026-12-17T16:35:16.000Z",
+      "first_seen_at": "2026-12-17T16:36:34.744Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1668438/000166843826000017/0001668438-26-000017-index.htm"
+    },
+    {
+      "company": "House of Doge Inc.",
+      "form": "8-K",
+      "accession": "0001213900-26-130370",
+      "accepted_at": "2026-12-17T16:33:09.000Z",
+      "first_seen_at": "2026-12-17T16:34:35.544Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1903595/000121390026130370/0001213900-26-130370-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Cincinnati",
       "form": "8-K",
       "accession": "0001326771-26-000203",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-17T12:00:56.000Z",
       "first_seen_at": "2026-12-17T12:03:07.831Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1961592/000106299326006586/0001062993-26-006586-index.htm"
-    },
-    {
-      "company": "CARMAX INC",
-      "form": "8-K",
-      "accession": "0001170010-26-000114",
-      "accepted_at": "2026-12-17T12:00:32.000Z",
-      "first_seen_at": "2026-12-17T12:03:06.544Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/0001170010-26-000114-index.htm"
-    },
-    {
-      "company": "Vision Marine Technologies Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-138062",
-      "accepted_at": "2026-12-17T12:00:27.000Z",
-      "first_seen_at": "2026-12-17T12:03:06.544Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926138062/0001104659-26-138062-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T16:31:13.431Z",
-  "latest_poll_at": "2026-12-17T16:30:29.405Z"
+  "generated_at": "2026-12-17T16:46:32.104Z",
+  "latest_poll_at": "2026-12-17T16:46:31.080Z"
 }
