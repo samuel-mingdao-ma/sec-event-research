@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ExchangeRight Income Fund",
+      "form": "8-K",
+      "accession": "0001193125-26-500530",
+      "accepted_at": "2026-12-17T15:30:15.000Z",
+      "first_seen_at": "2026-12-17T15:31:24.610Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1771514/000119312526500530/0001193125-26-500530-index.htm"
+    },
+    {
       "company": "JLL Income Property Trust, Inc.",
       "form": "8-K",
       "accession": "0001314152-26-000253",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-17T11:55:07.000Z",
       "first_seen_at": "2026-12-17T12:03:07.831Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1762506/000119312526500282/0001193125-26-500282-index.htm"
-    },
-    {
-      "company": "Guardian Metal Resources PLC",
-      "form": "6-K",
-      "accession": "0001654954-26-010613",
-      "accepted_at": "2026-12-17T11:49:08.000Z",
-      "first_seen_at": "2026-12-17T12:03:07.831Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2039972/000165495426010613/0001654954-26-010613-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T15:29:37.093Z",
-  "latest_poll_at": "2026-12-17T15:29:30.599Z"
+  "generated_at": "2026-12-17T15:45:14.008Z",
+  "latest_poll_at": "2026-12-17T15:44:26.062Z"
 }
