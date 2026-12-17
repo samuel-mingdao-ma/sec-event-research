@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ADVENT TECHNOLOGIES HOLDINGS, INC.",
+      "form": "8-K",
+      "accession": "0001829126-26-013544",
+      "accepted_at": "2026-12-17T17:03:17.000Z",
+      "first_seen_at": "2026-12-17T17:04:32.382Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1744494/000182912626013544/0001829126-26-013544-index.htm"
+    },
+    {
       "company": "ArcelorMittal",
       "form": "6-K",
       "accession": "0001243429-26-000130",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-17T12:02:29.000Z",
       "first_seen_at": "2026-12-17T12:03:06.544Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/0001628280-26-079908-index.htm"
-    },
-    {
-      "company": "Decoy Therapeutics Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-500289",
-      "accepted_at": "2026-12-17T12:02:13.000Z",
-      "first_seen_at": "2026-12-17T12:03:06.544Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526500289/0001193125-26-500289-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T17:01:52.387Z",
-  "latest_poll_at": "2026-12-17T17:01:32.793Z"
+  "generated_at": "2026-12-17T17:17:09.275Z",
+  "latest_poll_at": "2026-12-17T17:16:41.272Z"
 }
