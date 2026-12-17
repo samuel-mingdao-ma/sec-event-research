@@ -2,6 +2,158 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "FIRST MID BANCSHARES, INC.",
+      "form": "8-K",
+      "accession": "0001171843-26-008147",
+      "accepted_at": "2026-12-17T22:07:22.000Z",
+      "first_seen_at": "2026-12-17T22:08:11.077Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008147/0001171843-26-008147-index.htm"
+    },
+    {
+      "company": "Biodexa Pharmaceuticals Plc",
+      "form": "6-K",
+      "accession": "0001214659-26-015591",
+      "accepted_at": "2026-12-17T22:05:44.000Z",
+      "first_seen_at": "2026-12-17T22:06:25.057Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015591/0001214659-26-015591-index.htm"
+    },
+    {
+      "company": "JBS N.V.",
+      "form": "8-K",
+      "accession": "0001791942-26-000017",
+      "accepted_at": "2026-12-17T22:04:41.000Z",
+      "first_seen_at": "2026-12-17T22:05:10.432Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000017/0001791942-26-000017-index.htm"
+    },
+    {
+      "company": "Brookfield Infrastructure Partners L.P.",
+      "form": "6-K",
+      "accession": "0001104659-26-138532",
+      "accepted_at": "2026-12-17T22:03:51.000Z",
+      "first_seen_at": "2026-12-17T22:05:32.025Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1406234/000110465926138532/0001104659-26-138532-index.htm"
+    },
+    {
+      "company": "Lightspeed Commerce Inc.",
+      "form": "6-K",
+      "accession": "0001823306-26-000055",
+      "accepted_at": "2026-12-17T22:03:42.000Z",
+      "first_seen_at": "2026-12-17T22:04:11.107Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1823306/000182330626000055/0001823306-26-000055-index.htm"
+    },
+    {
+      "company": "LiveOne, Inc.",
+      "form": "8-K",
+      "accession": "0001213900-26-130560",
+      "accepted_at": "2026-12-17T22:01:09.000Z",
+      "first_seen_at": "2026-12-17T22:02:10.296Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026130560/0001213900-26-130560-index.htm"
+    },
+    {
+      "company": "Primis Financial Corp.",
+      "form": "8-K",
+      "accession": "0001104659-26-138529",
+      "accepted_at": "2026-12-17T22:00:49.000Z",
+      "first_seen_at": "2026-12-17T22:02:10.296Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1325670/000110465926138529/0001104659-26-138529-index.htm"
+    },
+    {
+      "company": "PALATIN TECHNOLOGIES INC",
+      "form": "8-K",
+      "accession": "0001493152-26-057235",
+      "accepted_at": "2026-12-17T22:00:25.000Z",
+      "first_seen_at": "2026-12-17T22:01:10.170Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/911216/000149315226057235/0001493152-26-057235-index.htm"
+    },
+    {
+      "company": "NexMetals Mining Corp.",
+      "form": "8-K",
+      "accession": "0001493152-26-057234",
+      "accepted_at": "2026-12-17T22:00:17.000Z",
+      "first_seen_at": "2026-12-17T22:01:10.170Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226057234/0001493152-26-057234-index.htm"
+    },
+    {
+      "company": "Eledon Pharmaceuticals, Inc.",
+      "form": "8-K",
+      "accession": "0001193125-26-501509",
+      "accepted_at": "2026-12-17T22:00:04.000Z",
+      "first_seen_at": "2026-12-17T22:01:10.170Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501509/0001193125-26-501509-index.htm"
+    },
+    {
+      "company": "South Bow Corp",
+      "form": "6-K",
+      "accession": "0001171843-26-008146",
+      "accepted_at": "2026-12-17T22:00:03.000Z",
+      "first_seen_at": "2026-12-17T22:01:11.336Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326008146/0001171843-26-008146-index.htm"
+    },
+    {
+      "company": "IM Cannabis Corp.",
+      "form": "6-K",
+      "accession": "0001178913-26-005778",
+      "accepted_at": "2026-12-17T21:58:48.000Z",
+      "first_seen_at": "2026-12-17T21:59:10.178Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005778/0001178913-26-005778-index.htm"
+    },
+    {
+      "company": "Suzano S.A.",
+      "form": "6-K",
+      "accession": "0001628280-26-080096",
+      "accepted_at": "2026-12-17T21:58:39.000Z",
+      "first_seen_at": "2026-12-17T21:59:10.178Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/909327/000162828026080096/0001628280-26-080096-index.htm"
+    },
+    {
+      "company": "TALOS ENERGY INC.",
+      "form": "8-K",
+      "accession": "0001193125-26-501504",
+      "accepted_at": "2026-12-17T21:57:09.000Z",
+      "first_seen_at": "2026-12-17T21:58:09.760Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1724965/000119312526501504/0001193125-26-501504-index.htm"
+    },
+    {
+      "company": "RED RIVER BANCSHARES INC",
+      "form": "8-K",
+      "accession": "0001071236-26-000075",
+      "accepted_at": "2026-12-17T21:56:45.000Z",
+      "first_seen_at": "2026-12-17T21:57:09.538Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1071236/000107123626000075/0001071236-26-000075-index.htm"
+    },
+    {
+      "company": "Macro Bank Inc.",
+      "form": "6-K",
+      "accession": "0001104659-26-138524",
+      "accepted_at": "2026-12-17T21:55:57.000Z",
+      "first_seen_at": "2026-12-17T21:57:10.562Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1347426/000110465926138524/0001104659-26-138524-index.htm"
+    },
+    {
+      "company": "Pineapple Financial Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-057227",
+      "accepted_at": "2026-12-17T21:55:11.000Z",
+      "first_seen_at": "2026-12-17T21:56:09.203Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1938109/000149315226057227/0001493152-26-057227-index.htm"
+    },
+    {
+      "company": "IES Holdings, Inc.",
+      "form": "8-K",
+      "accession": "0001048268-26-000219",
+      "accepted_at": "2026-12-17T21:54:52.000Z",
+      "first_seen_at": "2026-12-17T21:56:09.203Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000219/0001048268-26-000219-index.htm"
+    },
+    {
+      "company": "Suzano S.A.",
+      "form": "6-K",
+      "accession": "0001628280-26-080094",
+      "accepted_at": "2026-12-17T21:53:44.000Z",
+      "first_seen_at": "2026-12-17T21:54:16.883Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/909327/000162828026080094/0001628280-26-080094-index.htm"
+    },
+    {
       "company": "Apimeds Pharmaceuticals US, Inc.",
       "form": "8-K",
       "accession": "0001213900-26-130558",
@@ -648,158 +800,6 @@
       "accepted_at": "2026-12-17T21:15:11.000Z",
       "first_seen_at": "2026-12-17T21:16:09.432Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222-index.htm"
-    },
-    {
-      "company": "Helport AI Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-130517",
-      "accepted_at": "2026-12-17T21:15:07.000Z",
-      "first_seen_at": "2026-12-17T21:16:12.886Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2001699/000121390026130517/0001213900-26-130517-index.htm"
-    },
-    {
-      "company": "Oruka Therapeutics, Inc.",
-      "form": "8-K",
-      "accession": "0001213900-26-130514",
-      "accepted_at": "2026-12-17T21:15:02.000Z",
-      "first_seen_at": "2026-12-17T21:16:09.432Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026130514/0001213900-26-130514-index.htm"
-    },
-    {
-      "company": "Green Brick Partners, Inc.",
-      "form": "8-K",
-      "accession": "0001628280-26-080060",
-      "accepted_at": "2026-12-17T21:14:23.000Z",
-      "first_seen_at": "2026-12-17T21:15:03.809Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026080060/0001628280-26-080060-index.htm"
-    },
-    {
-      "company": "CISCO SYSTEMS, INC.",
-      "form": "8-K",
-      "accession": "0000858877-26-000212",
-      "accepted_at": "2026-12-17T21:14:14.000Z",
-      "first_seen_at": "2026-12-17T21:15:03.809Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/0000858877-26-000212-index.htm"
-    },
-    {
-      "company": "BNB Standard Corp",
-      "form": "8-K",
-      "accession": "0001482541-26-000103",
-      "accepted_at": "2026-12-17T21:14:06.000Z",
-      "first_seen_at": "2026-12-17T21:15:03.809Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000103/0001482541-26-000103-index.htm"
-    },
-    {
-      "company": "PAPA JOHNS INTERNATIONAL INC",
-      "form": "8-K",
-      "accession": "0001628280-26-080059",
-      "accepted_at": "2026-12-17T21:13:53.000Z",
-      "first_seen_at": "2026-12-17T21:15:03.809Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026080059/0001628280-26-080059-index.htm"
-    },
-    {
-      "company": "Core Scientific, Inc./tx",
-      "form": "8-K",
-      "accession": "0001839341-26-000035",
-      "accepted_at": "2026-12-17T21:13:43.000Z",
-      "first_seen_at": "2026-12-17T21:14:12.786Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000035/0001839341-26-000035-index.htm"
-    },
-    {
-      "company": "Dutch Bros Inc.",
-      "form": "8-K",
-      "accession": "0001866581-26-000214",
-      "accepted_at": "2026-12-17T21:11:59.000Z",
-      "first_seen_at": "2026-12-17T21:13:03.409Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658126000214/0001866581-26-000214-index.htm"
-    },
-    {
-      "company": "ACCENDRA HEALTH INC/VA/",
-      "form": "8-K",
-      "accession": "0001104659-26-138454",
-      "accepted_at": "2026-12-17T21:10:12.000Z",
-      "first_seen_at": "2026-12-17T21:11:03.135Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/75252/000110465926138454/0001104659-26-138454-index.htm"
-    },
-    {
-      "company": "OLD NATIONAL BANCORP /IN/",
-      "form": "8-K",
-      "accession": "0001628280-26-080053",
-      "accepted_at": "2026-12-17T21:09:40.000Z",
-      "first_seen_at": "2026-12-17T21:10:03.071Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/707179/000162828026080053/0001628280-26-080053-index.htm"
-    },
-    {
-      "company": "Prelude Therapeutics Inc",
-      "form": "8-K",
-      "accession": "0001193125-26-501323",
-      "accepted_at": "2026-12-17T21:09:14.000Z",
-      "first_seen_at": "2026-12-17T21:10:03.071Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526501323/0001193125-26-501323-index.htm"
-    },
-    {
-      "company": "Axos Financial, Inc.",
-      "form": "8-K",
-      "accession": "0001299709-26-000094",
-      "accepted_at": "2026-12-17T21:09:00.000Z",
-      "first_seen_at": "2026-12-17T21:10:03.071Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1299709/000129970926000094/0001299709-26-000094-index.htm"
-    },
-    {
-      "company": "Guidewire Software, Inc.",
-      "form": "8-K",
-      "accession": "0001528396-26-000089",
-      "accepted_at": "2026-12-17T21:08:48.000Z",
-      "first_seen_at": "2026-12-17T21:10:03.071Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000089/0001528396-26-000089-index.htm"
-    },
-    {
-      "company": "Mission Produce, Inc.",
-      "form": "8-K",
-      "accession": "0001802974-26-000053",
-      "accepted_at": "2026-12-17T21:08:42.000Z",
-      "first_seen_at": "2026-12-17T21:10:03.071Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000053/0001802974-26-000053-index.htm"
-    },
-    {
-      "company": "Block, Inc.",
-      "form": "8-K",
-      "accession": "0001628280-26-080049",
-      "accepted_at": "2026-12-17T21:07:48.000Z",
-      "first_seen_at": "2026-12-17T21:09:02.683Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026080049/0001628280-26-080049-index.htm"
-    },
-    {
-      "company": "SCHOLASTIC CORP",
-      "form": "8-K",
-      "accession": "0000866729-26-000029",
-      "accepted_at": "2026-12-17T21:07:39.000Z",
-      "first_seen_at": "2026-12-17T21:08:04.784Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/0000866729-26-000029-index.htm"
-    },
-    {
-      "company": "Crescent Capital BDC, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-501310",
-      "accepted_at": "2026-12-17T21:07:08.000Z",
-      "first_seen_at": "2026-12-17T21:08:04.784Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1633336/000119312526501310/0001193125-26-501310-index.htm"
-    },
-    {
-      "company": "PROGRESS SOFTWARE CORP /MA",
-      "form": "8-K",
-      "accession": "0000876167-26-000145",
-      "accepted_at": "2026-12-17T21:06:46.000Z",
-      "first_seen_at": "2026-12-17T21:08:04.784Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/0000876167-26-000145-index.htm"
-    },
-    {
-      "company": "P3 Health Partners Inc.",
-      "form": "8-K",
-      "accession": "0001832511-26-000048",
-      "accepted_at": "2026-12-17T21:06:40.000Z",
-      "first_seen_at": "2026-12-17T21:07:02.642Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1832511/000183251126000048/0001832511-26-000048-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T21:53:39.269Z",
-  "latest_poll_at": "2026-12-17T21:53:09.343Z"
+  "generated_at": "2026-12-17T22:08:57.078Z",
+  "latest_poll_at": "2026-12-17T22:08:12.595Z"
 }
