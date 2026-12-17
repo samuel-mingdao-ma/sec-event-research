@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Ferrari N.V.",
+      "form": "6-K",
+      "accession": "0001648416-26-000153",
+      "accepted_at": "2026-12-17T18:59:34.000Z",
+      "first_seen_at": "2026-12-17T19:00:03.671Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000153/0001648416-26-000153-index.htm"
+    },
+    {
+      "company": "IB Acquisition Corp.",
+      "form": "8-K",
+      "accession": "0001493152-26-057194",
+      "accepted_at": "2026-12-17T18:58:39.000Z",
+      "first_seen_at": "2026-12-17T18:59:45.632Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1998781/000149315226057194/0001493152-26-057194-index.htm"
+    },
+    {
       "company": "HSBC HOLDINGS PLC",
       "form": "6-K",
       "accession": "0001654954-26-010630",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-17T12:55:14.000Z",
       "first_seen_at": "2026-12-17T14:05:39.039Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/22444/000002244426000072/0000022444-26-000072-index.htm"
-    },
-    {
-      "company": "NORWOOD FINANCIAL CORP",
-      "form": "8-K",
-      "accession": "0001013272-26-000031",
-      "accepted_at": "2026-12-17T12:46:18.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1013272/000101327226000031/0001013272-26-000031-index.htm"
-    },
-    {
-      "company": "ALLSTATE CORP",
-      "form": "8-K",
-      "accession": "0000899051-26-000168",
-      "accepted_at": "2026-12-17T12:44:31.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000168/0000899051-26-000168-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T18:49:02.128Z",
-  "latest_poll_at": "2026-12-17T18:48:55.801Z"
+  "generated_at": "2026-12-17T19:04:21.156Z",
+  "latest_poll_at": "2026-12-17T19:03:47.339Z"
 }
