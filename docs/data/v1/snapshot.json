@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "BIOHARVEST SCIENCES INC.",
+      "form": "6-K",
+      "accession": "0001723464-26-000066",
+      "accepted_at": "2026-12-17T19:28:10.000Z",
+      "first_seen_at": "2026-12-17T19:28:49.898Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1723464/000172346426000066/0001723464-26-000066-index.htm"
+    },
+    {
+      "company": "CAMECO CORP",
+      "form": "6-K",
+      "accession": "0001193125-26-501004",
+      "accepted_at": "2026-12-17T19:21:48.000Z",
+      "first_seen_at": "2026-12-17T19:22:49.182Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526501004/0001193125-26-501004-index.htm"
+    },
+    {
       "company": "RENASANT CORP",
       "form": "8-K",
       "accession": "0000715072-26-000095",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-17T13:00:16.000Z",
       "first_seen_at": "2026-12-17T14:05:57.800Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1981662/000121390026130281/0001213900-26-130281-index.htm"
-    },
-    {
-      "company": "Radiopharm Theranostics Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-130278",
-      "accepted_at": "2026-12-17T13:00:16.000Z",
-      "first_seen_at": "2026-12-17T14:05:57.800Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026130278/0001213900-26-130278-index.htm"
-    },
-    {
-      "company": "Boyd Group Services Inc.",
-      "form": "6-K",
-      "accession": "0001193125-26-500367",
-      "accepted_at": "2026-12-17T13:00:03.000Z",
-      "first_seen_at": "2026-12-17T14:05:57.800Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2091467/000119312526500367/0001193125-26-500367-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T19:19:38.768Z",
-  "latest_poll_at": "2026-12-17T19:18:48.665Z"
+  "generated_at": "2026-12-17T19:34:56.020Z",
+  "latest_poll_at": "2026-12-17T19:33:50.757Z"
 }
