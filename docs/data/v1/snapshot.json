@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of New York",
+      "form": "8-K",
+      "accession": "0001654954-26-010636",
+      "accepted_at": "2026-12-17T20:50:12.000Z",
+      "first_seen_at": "2026-12-17T20:51:00.219Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495426010636/0001654954-26-010636-index.htm"
+    },
+    {
+      "company": "BCB BANCORP INC",
+      "form": "8-K",
+      "accession": "0001193125-26-501217",
+      "accepted_at": "2026-12-17T20:46:38.000Z",
+      "first_seen_at": "2026-12-17T20:47:59.864Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1228454/000119312526501217/0001193125-26-501217-index.htm"
+    },
+    {
+      "company": "ATLANTIC AMERICAN CORP",
+      "form": "8-K",
+      "accession": "0001140361-26-048556",
+      "accepted_at": "2026-12-17T20:41:57.000Z",
+      "first_seen_at": "2026-12-17T20:43:05.796Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/8177/000114036126048556/0001140361-26-048556-index.htm"
+    },
+    {
       "company": "OceanaGold Corp",
       "form": "6-K",
       "accession": "0001279569-26-001166",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-17T13:13:50.000Z",
       "first_seen_at": "2026-12-17T14:05:39.039Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026130290/0001213900-26-130290-index.htm"
-    },
-    {
-      "company": "LEMAITRE VASCULAR INC",
-      "form": "8-K",
-      "accession": "0001193125-26-500378",
-      "accepted_at": "2026-12-17T13:07:35.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1158895/000119312526500378/0001193125-26-500378-index.htm"
-    },
-    {
-      "company": "McKinley Acquisition Corp",
-      "form": "8-K",
-      "accession": "0001213900-26-130284",
-      "accepted_at": "2026-12-17T13:05:38.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130284/0001213900-26-130284-index.htm"
-    },
-    {
-      "company": "CLEARONE INC",
-      "form": "8-K",
-      "accession": "0001753926-26-002442",
-      "accepted_at": "2026-12-17T13:05:11.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002442/0001753926-26-002442-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T20:36:07.626Z",
-  "latest_poll_at": "2026-12-17T20:35:59.034Z"
+  "generated_at": "2026-12-17T20:51:25.554Z",
+  "latest_poll_at": "2026-12-17T20:51:11.673Z"
 }
