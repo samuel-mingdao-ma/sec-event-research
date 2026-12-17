@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ArcelorMittal",
+      "form": "6-K",
+      "accession": "0001243429-26-000130",
+      "accepted_at": "2026-12-17T16:56:08.000Z",
+      "first_seen_at": "2026-12-17T16:56:34.984Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000130/0001243429-26-000130-index.htm"
+    },
+    {
+      "company": "OLB GROUP, INC.",
+      "form": "8-K",
+      "accession": "0001185185-26-006108",
+      "accepted_at": "2026-12-17T16:55:39.000Z",
+      "first_seen_at": "2026-12-17T16:56:34.074Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526006108/0001185185-26-006108-index.htm"
+    },
+    {
+      "company": "Rubico Inc.",
+      "form": "6-K",
+      "accession": "0001171843-26-008129",
+      "accepted_at": "2026-12-17T16:52:48.000Z",
+      "first_seen_at": "2026-12-17T16:53:37.410Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1943421/000117184326008129/0001171843-26-008129-index.htm"
+    },
+    {
       "company": "Integrated Media Technology Ltd",
       "form": "6-K",
       "accession": "0001668438-26-000017",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-17T12:02:13.000Z",
       "first_seen_at": "2026-12-17T12:03:06.544Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526500289/0001193125-26-500289-index.htm"
-    },
-    {
-      "company": "Yimutian Inc.",
-      "form": "6-K",
-      "accession": "0001213900-26-130257",
-      "accepted_at": "2026-12-17T12:02:02.000Z",
-      "first_seen_at": "2026-12-17T12:03:07.831Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1991605/000121390026130257/0001213900-26-130257-index.htm"
-    },
-    {
-      "company": "J.Jill, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-500288",
-      "accepted_at": "2026-12-17T12:01:22.000Z",
-      "first_seen_at": "2026-12-17T12:03:06.544Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526500288/0001193125-26-500288-index.htm"
-    },
-    {
-      "company": "Gold X2 Mining Inc.",
-      "form": "6-K",
-      "accession": "0001062993-26-006586",
-      "accepted_at": "2026-12-17T12:00:56.000Z",
-      "first_seen_at": "2026-12-17T12:03:07.831Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1961592/000106299326006586/0001062993-26-006586-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T16:46:32.104Z",
-  "latest_poll_at": "2026-12-17T16:46:31.080Z"
+  "generated_at": "2026-12-17T17:01:52.387Z",
+  "latest_poll_at": "2026-12-17T17:01:32.793Z"
 }
