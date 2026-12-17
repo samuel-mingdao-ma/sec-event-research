@@ -2,6 +2,38 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Transglobal Management Group, Inc.",
+      "form": "8-K",
+      "accession": "0001683168-26-009606",
+      "accepted_at": "2026-12-17T16:09:00.000Z",
+      "first_seen_at": "2026-12-17T16:09:27.428Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1434601/000168316826009606/0001683168-26-009606-index.htm"
+    },
+    {
+      "company": "BOS BETTER ONLINE SOLUTIONS LTD",
+      "form": "6-K",
+      "accession": "0001213900-26-130356",
+      "accepted_at": "2026-12-17T16:03:28.000Z",
+      "first_seen_at": "2026-12-17T16:04:27.491Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1005516/000121390026130356/0001213900-26-130356-index.htm"
+    },
+    {
+      "company": "PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK",
+      "form": "6-K",
+      "accession": "0001001807-26-000082",
+      "accepted_at": "2026-12-17T16:02:39.000Z",
+      "first_seen_at": "2026-12-17T16:03:32.148Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000082/0001001807-26-000082-index.htm"
+    },
+    {
+      "company": "BCE INC",
+      "form": "6-K",
+      "accession": "0001193125-26-500567",
+      "accepted_at": "2026-12-17T16:01:31.000Z",
+      "first_seen_at": "2026-12-17T16:02:27.563Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/718940/000119312526500567/0001193125-26-500567-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Topeka",
       "form": "8-K",
       "accession": "0001325878-26-000257",
@@ -768,38 +800,6 @@
       "accepted_at": "2026-12-17T12:00:19.000Z",
       "first_seen_at": "2026-12-17T12:03:06.544Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1602658/000143774926040091/0001437749-26-040091-index.htm"
-    },
-    {
-      "company": "Chilwa Minerals Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-130256",
-      "accepted_at": "2026-12-17T12:00:04.000Z",
-      "first_seen_at": "2026-12-17T12:03:07.831Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2113605/000121390026130256/0001213900-26-130256-index.htm"
-    },
-    {
-      "company": "Zhongchao Inc.",
-      "form": "6-K",
-      "accession": "0001213900-26-130255",
-      "accepted_at": "2026-12-17T12:00:02.000Z",
-      "first_seen_at": "2026-12-17T12:03:07.831Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1785566/000121390026130255/0001213900-26-130255-index.htm"
-    },
-    {
-      "company": "Huadi International Group Co., Ltd.",
-      "form": "6-K",
-      "accession": "0001213900-26-130254",
-      "accepted_at": "2026-12-17T12:00:01.000Z",
-      "first_seen_at": "2026-12-17T12:03:07.831Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1791725/000121390026130254/0001213900-26-130254-index.htm"
-    },
-    {
-      "company": "RYDER SYSTEM INC",
-      "form": "8-K",
-      "accession": "0000085961-26-000025",
-      "accepted_at": "2026-12-17T11:57:11.000Z",
-      "first_seen_at": "2026-12-17T12:03:06.544Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/85961/000008596126000025/0000085961-26-000025-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T16:00:34.932Z",
-  "latest_poll_at": "2026-12-17T16:00:29.571Z"
+  "generated_at": "2026-12-17T16:15:55.219Z",
+  "latest_poll_at": "2026-12-17T16:15:35.789Z"
 }
