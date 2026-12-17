@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of Boston",
+      "form": "8-K",
+      "accession": "0001331463-26-000246",
+      "accepted_at": "2026-12-17T19:45:49.000Z",
+      "first_seen_at": "2026-12-17T19:46:51.810Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000246/0001331463-26-000246-index.htm"
+    },
+    {
+      "company": "COMMUNITY BANCORP /VT",
+      "form": "8-K",
+      "accession": "0001654954-26-010632",
+      "accepted_at": "2026-12-17T19:35:59.000Z",
+      "first_seen_at": "2026-12-17T19:36:50.486Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/0001654954-26-010632-index.htm"
+    },
+    {
+      "company": "VAIL RESORTS INC",
+      "form": "8-K",
+      "accession": "0000812011-26-000186",
+      "accepted_at": "2026-12-17T19:33:56.000Z",
+      "first_seen_at": "2026-12-17T19:34:50.126Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000186/0000812011-26-000186-index.htm"
+    },
+    {
       "company": "BIOHARVEST SCIENCES INC.",
       "form": "6-K",
       "accession": "0001723464-26-000066",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-17T13:00:40.000Z",
       "first_seen_at": "2026-12-17T14:05:39.039Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057129/0001493152-26-057129-index.htm"
-    },
-    {
-      "company": "Marwynn Holdings, Inc.",
-      "form": "8-K",
-      "accession": "0001213900-26-130280",
-      "accepted_at": "2026-12-17T13:00:29.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026130280/0001213900-26-130280-index.htm"
-    },
-    {
-      "company": "CitroTech Inc.",
-      "form": "8-K",
-      "accession": "0001683168-26-009601",
-      "accepted_at": "2026-12-17T13:00:16.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826009601/0001683168-26-009601-index.htm"
-    },
-    {
-      "company": "NewGen Global Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-130281",
-      "accepted_at": "2026-12-17T13:00:16.000Z",
-      "first_seen_at": "2026-12-17T14:05:57.800Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1981662/000121390026130281/0001213900-26-130281-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T19:34:56.020Z",
-  "latest_poll_at": "2026-12-17T19:33:50.757Z"
+  "generated_at": "2026-12-17T19:50:14.975Z",
+  "latest_poll_at": "2026-12-17T19:50:03.439Z"
 }
