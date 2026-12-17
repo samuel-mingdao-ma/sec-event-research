@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "HSBC HOLDINGS PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010630",
+      "accepted_at": "2026-12-17T18:47:23.000Z",
+      "first_seen_at": "2026-12-17T18:47:46.086Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010630/0001654954-26-010630-index.htm"
+    },
+    {
+      "company": "DS SMITH PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010629",
+      "accepted_at": "2026-12-17T18:43:47.000Z",
+      "first_seen_at": "2026-12-17T18:44:49.776Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2145470/000165495426010629/0001654954-26-010629-index.htm"
+    },
+    {
       "company": "SUNation Energy, Inc.",
       "form": "8-K",
       "accession": "0001140361-26-048511",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-17T12:44:31.000Z",
       "first_seen_at": "2026-12-17T14:05:39.039Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000168/0000899051-26-000168-index.htm"
-    },
-    {
-      "company": "FUELCELL ENERGY INC",
-      "form": "8-K",
-      "accession": "0001104659-26-138076",
-      "accepted_at": "2026-12-17T12:35:16.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/0001104659-26-138076-index.htm"
-    },
-    {
-      "company": "Grande Group Ltd/HK",
-      "form": "6-K",
-      "accession": "0001213900-26-130266",
-      "accepted_at": "2026-12-17T12:30:41.000Z",
-      "first_seen_at": "2026-12-17T14:05:57.800Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2027722/000121390026130266/0001213900-26-130266-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T18:33:42.922Z",
-  "latest_poll_at": "2026-12-17T18:32:48.336Z"
+  "generated_at": "2026-12-17T18:49:02.128Z",
+  "latest_poll_at": "2026-12-17T18:48:55.801Z"
 }
