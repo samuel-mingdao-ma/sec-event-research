@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Federal Home Loan Bank of Topeka",
+      "form": "8-K",
+      "accession": "0001325878-26-000257",
+      "accepted_at": "2026-12-17T15:49:53.000Z",
+      "first_seen_at": "2026-12-17T15:50:26.475Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1325878/000132587826000257/0001325878-26-000257-index.htm"
+    },
+    {
       "company": "ExchangeRight Income Fund",
       "form": "8-K",
       "accession": "0001193125-26-500530",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-17T11:57:11.000Z",
       "first_seen_at": "2026-12-17T12:03:06.544Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/85961/000008596126000025/0000085961-26-000025-index.htm"
-    },
-    {
-      "company": "Vista Energy, S.A.B. de C.V.",
-      "form": "6-K",
-      "accession": "0001193125-26-500282",
-      "accepted_at": "2026-12-17T11:55:07.000Z",
-      "first_seen_at": "2026-12-17T12:03:07.831Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1762506/000119312526500282/0001193125-26-500282-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T15:45:14.008Z",
-  "latest_poll_at": "2026-12-17T15:44:26.062Z"
+  "generated_at": "2026-12-17T16:00:34.932Z",
+  "latest_poll_at": "2026-12-17T16:00:29.571Z"
 }
