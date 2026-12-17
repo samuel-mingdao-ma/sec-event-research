@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "OceanaGold Corp",
+      "form": "6-K",
+      "accession": "0001279569-26-001166",
+      "accepted_at": "2026-12-17T20:31:40.000Z",
+      "first_seen_at": "2026-12-17T20:32:58.955Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1487326/000127956926001166/0001279569-26-001166-index.htm"
+    },
+    {
       "company": "PLUMAS BANCORP",
       "form": "8-K",
       "accession": "0001437749-26-040148",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-17T13:05:11.000Z",
       "first_seen_at": "2026-12-17T14:05:39.039Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002442/0001753926-26-002442-index.htm"
-    },
-    {
-      "company": "LCI INDUSTRIES",
-      "form": "8-K",
-      "accession": "0000763744-26-000134",
-      "accepted_at": "2026-12-17T13:03:59.000Z",
-      "first_seen_at": "2026-12-17T14:05:39.039Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000134/0000763744-26-000134-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T20:05:34.548Z",
-  "latest_poll_at": "2026-12-17T20:04:59.390Z"
+  "generated_at": "2026-12-17T20:36:07.626Z",
+  "latest_poll_at": "2026-12-17T20:35:59.034Z"
 }
