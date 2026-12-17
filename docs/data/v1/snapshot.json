@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "DR REDDYS LABORATORIES LTD",
+      "form": "6-K",
+      "accession": "0001575872-26-000839",
+      "accepted_at": "2026-12-17T17:18:35.000Z",
+      "first_seen_at": "2026-12-17T17:20:42.330Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000839/0001575872-26-000839-index.htm"
+    },
+    {
+      "company": "Federal Home Loan Bank of Chicago",
+      "form": "8-K",
+      "accession": "0001331451-26-000241",
+      "accepted_at": "2026-12-17T17:18:02.000Z",
+      "first_seen_at": "2026-12-17T17:18:34.456Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000241/0001331451-26-000241-index.htm"
+    },
+    {
       "company": "ADVENT TECHNOLOGIES HOLDINGS, INC.",
       "form": "8-K",
       "accession": "0001829126-26-013544",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-17T12:03:27.000Z",
       "first_seen_at": "2026-12-17T12:20:04.856Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1116578/000165495426010615/0001654954-26-010615-index.htm"
-    },
-    {
-      "company": "Austin Gold Corp.",
-      "form": "6-K",
-      "accession": "0001062993-26-006588",
-      "accepted_at": "2026-12-17T12:03:10.000Z",
-      "first_seen_at": "2026-12-17T12:20:04.856Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1817740/000106299326006588/0001062993-26-006588-index.htm"
-    },
-    {
-      "company": "GENERAL MILLS INC",
-      "form": "8-K",
-      "accession": "0001628280-26-079908",
-      "accepted_at": "2026-12-17T12:02:29.000Z",
-      "first_seen_at": "2026-12-17T12:03:06.544Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/0001628280-26-079908-index.htm"
     }
   ],
   "guidance": [
@@ -1549,6 +1549,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-17T17:17:09.275Z",
-  "latest_poll_at": "2026-12-17T17:16:41.272Z"
+  "generated_at": "2026-12-17T17:32:26.894Z",
+  "latest_poll_at": "2026-12-17T17:31:49.558Z"
 }
