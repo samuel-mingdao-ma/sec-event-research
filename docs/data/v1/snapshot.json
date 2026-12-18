@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "BA Credit Card Funding, LLC",
+      "form": "8-K",
+      "accession": "0000929638-26-004754",
+      "accepted_at": "2026-12-18T19:28:13.000Z",
+      "first_seen_at": "2026-12-18T19:29:24.752Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1370238/000092963826004754/0000929638-26-004754-index.htm"
+    },
+    {
+      "company": "Fortress Net Lease REIT",
+      "form": "8-K",
+      "accession": "0001193125-26-503037",
+      "accepted_at": "2026-12-18T19:26:51.000Z",
+      "first_seen_at": "2026-12-18T19:27:28.275Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1966394/000119312526503037/0001193125-26-503037-index.htm"
+    },
+    {
+      "company": "FORTRESS CREDIT REALTY INCOME TRUST",
+      "form": "8-K",
+      "accession": "0001193125-26-503034",
+      "accepted_at": "2026-12-18T19:25:16.000Z",
+      "first_seen_at": "2026-12-18T19:26:30.512Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2026738/000119312526503034/0001193125-26-503034-index.htm"
+    },
+    {
       "company": "Federal Home Loan Bank of Topeka",
       "form": "8-K",
       "accession": "0001325878-26-000259",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-18T12:00:07.000Z",
       "first_seen_at": "2026-12-18T17:26:02.184Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526502096/0001193125-26-502096-index.htm"
-    },
-    {
-      "company": "Jinxin Technology Holding Co",
-      "form": "6-K",
-      "accession": "0001213900-26-130678",
-      "accepted_at": "2026-12-18T12:00:04.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1967631/000121390026130678/0001213900-26-130678-index.htm"
-    },
-    {
-      "company": "Vista Energy, S.A.B. de C.V.",
-      "form": "6-K",
-      "accession": "0001193125-26-502091",
-      "accepted_at": "2026-12-18T11:55:03.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1762506/000119312526502091/0001193125-26-502091-index.htm"
-    },
-    {
-      "company": "Target Hospitality Corp.",
-      "form": "8-K",
-      "accession": "0001104659-26-138847",
-      "accepted_at": "2026-12-18T11:52:42.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1712189/000110465926138847/0001104659-26-138847-index.htm"
     }
   ],
   "guidance": [
@@ -1564,6 +1564,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-18T19:24:43.354Z",
-  "latest_poll_at": "2026-12-18T19:24:34.676Z"
+  "generated_at": "2026-12-18T19:40:01.827Z",
+  "latest_poll_at": "2026-12-18T19:39:26.493Z"
 }
