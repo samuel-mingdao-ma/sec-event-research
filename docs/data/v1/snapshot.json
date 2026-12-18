@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "HSBC HOLDINGS PLC",
+      "form": "6-K",
+      "accession": "0001654954-26-010670",
+      "accepted_at": "2026-12-18T18:58:09.000Z",
+      "first_seen_at": "2026-12-18T18:58:34.515Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010670/0001654954-26-010670-index.htm"
+    },
+    {
+      "company": "CATERPILLAR FINANCIAL SERVICES CORP",
+      "form": "8-K",
+      "accession": "0001104659-26-139046",
+      "accepted_at": "2026-12-18T18:55:54.000Z",
+      "first_seen_at": "2026-12-18T18:56:21.679Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/764764/000110465926139046/0001104659-26-139046-index.htm"
+    },
+    {
+      "company": "SOUTHERN MISSOURI BANCORP, INC.",
+      "form": "8-K",
+      "accession": "0001104659-26-139045",
+      "accepted_at": "2026-12-18T18:54:50.000Z",
+      "first_seen_at": "2026-12-18T18:55:26.928Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/916907/000110465926139045/0001104659-26-139045-index.htm"
+    },
+    {
       "company": "SOL Strategies Inc.",
       "form": "6-K",
       "accession": "0001062993-26-006613",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-18T11:52:05.000Z",
       "first_seen_at": "2026-12-18T17:26:03.483Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1116578/000165495426010642/0001654954-26-010642-index.htm"
-    },
-    {
-      "company": "newcleo plc",
-      "form": "6-K",
-      "accession": "0000950103-26-019485",
-      "accepted_at": "2026-12-18T11:41:28.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019485/0000950103-26-019485-index.htm"
-    },
-    {
-      "company": "PINNACLE WEST CAPITAL CORP",
-      "form": "8-K",
-      "accession": "0000764622-26-000059",
-      "accepted_at": "2026-12-18T11:35:04.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/0000764622-26-000059-index.htm"
-    },
-    {
-      "company": "BrilliA Inc",
-      "form": "6-K",
-      "accession": "0001213900-26-130669",
-      "accepted_at": "2026-12-18T11:30:49.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2000230/000121390026130669/0001213900-26-130669-index.htm"
     }
   ],
   "guidance": [
@@ -1564,6 +1564,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-18T18:54:09.195Z",
-  "latest_poll_at": "2026-12-18T18:53:29.541Z"
+  "generated_at": "2026-12-18T19:09:25.590Z",
+  "latest_poll_at": "2026-12-18T19:09:25.572Z"
 }
