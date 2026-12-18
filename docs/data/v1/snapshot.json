@@ -2,6 +2,46 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "SOL Strategies Inc.",
+      "form": "6-K",
+      "accession": "0001062993-26-006613",
+      "accepted_at": "2026-12-18T18:52:36.000Z",
+      "first_seen_at": "2026-12-18T18:53:29.210Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006613/0001062993-26-006613-index.htm"
+    },
+    {
+      "company": "PROVIDENT FINANCIAL SERVICES INC",
+      "form": "8-K",
+      "accession": "0001628280-26-080313",
+      "accepted_at": "2026-12-18T18:47:50.000Z",
+      "first_seen_at": "2026-12-18T18:48:22.124Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1178970/000162828026080313/0001628280-26-080313-index.htm"
+    },
+    {
+      "company": "TURKCELL ILETISIM HIZMETLERI A S",
+      "form": "6-K",
+      "accession": "0001104659-26-139043",
+      "accepted_at": "2026-12-18T18:46:11.000Z",
+      "first_seen_at": "2026-12-18T18:47:43.525Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1071321/000110465926139043/0001104659-26-139043-index.htm"
+    },
+    {
+      "company": "CF BANKSHARES INC.",
+      "form": "8-K",
+      "accession": "0001193125-26-502986",
+      "accepted_at": "2026-12-18T18:45:23.000Z",
+      "first_seen_at": "2026-12-18T18:46:26.771Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1070680/000119312526502986/0001193125-26-502986-index.htm"
+    },
+    {
+      "company": "KNOREX LTD.",
+      "form": "6-K",
+      "accession": "0001493152-26-057362",
+      "accepted_at": "2026-12-18T18:45:22.000Z",
+      "first_seen_at": "2026-12-18T18:46:32.773Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1982960/000149315226057362/0001493152-26-057362-index.htm"
+    },
+    {
       "company": "AGNICO EAGLE MINES LTD",
       "form": "6-K",
       "accession": "0001104659-26-139039",
@@ -760,46 +800,6 @@
       "accepted_at": "2026-12-18T11:30:49.000Z",
       "first_seen_at": "2026-12-18T17:26:03.483Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2000230/000121390026130669/0001213900-26-130669-index.htm"
-    },
-    {
-      "company": "MoneyHero Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-130668",
-      "accepted_at": "2026-12-18T11:30:24.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1974044/000121390026130668/0001213900-26-130668-index.htm"
-    },
-    {
-      "company": "New ERA Energy & Digital, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-502049",
-      "accepted_at": "2026-12-18T11:30:15.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526502049/0001193125-26-502049-index.htm"
-    },
-    {
-      "company": "PDD Holdings Inc.",
-      "form": "6-K",
-      "accession": "0001104659-26-138825",
-      "accepted_at": "2026-12-18T11:18:08.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926138825/0001104659-26-138825-index.htm"
-    },
-    {
-      "company": "Amber International Holding Ltd",
-      "form": "6-K",
-      "accession": "0001104659-26-138816",
-      "accepted_at": "2026-12-18T11:13:11.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926138816/0001104659-26-138816-index.htm"
-    },
-    {
-      "company": "Globavend Holdings Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-130661",
-      "accepted_at": "2026-12-18T11:10:44.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1978527/000121390026130661/0001213900-26-130661-index.htm"
     }
   ],
   "guidance": [
@@ -1564,6 +1564,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-18T18:38:53.525Z",
-  "latest_poll_at": "2026-12-18T18:38:23.436Z"
+  "generated_at": "2026-12-18T18:54:09.195Z",
+  "latest_poll_at": "2026-12-18T18:53:29.541Z"
 }
