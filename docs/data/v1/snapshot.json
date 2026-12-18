@@ -2,6 +2,54 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "STRUCTURED OBLIGATIONS CORP LONG TERM CERTS SER 2003-5",
+      "form": "8-K",
+      "accession": "0001539497-26-003375",
+      "accepted_at": "2026-12-18T20:04:47.000Z",
+      "first_seen_at": "2026-12-18T20:05:28.285Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1269371/000153949726003375/0001539497-26-003375-index.htm"
+    },
+    {
+      "company": "STRUCTURED OBLIGATIONS CORP LONG TERM CERTS SER 2003-4",
+      "form": "8-K",
+      "accession": "0001539497-26-003374",
+      "accepted_at": "2026-12-18T20:03:04.000Z",
+      "first_seen_at": "2026-12-18T20:03:28.157Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1264157/000153949726003374/0001539497-26-003374-index.htm"
+    },
+    {
+      "company": "SILICON LABORATORIES INC.",
+      "form": "8-K",
+      "accession": "0001193125-26-503103",
+      "accepted_at": "2026-12-18T20:01:58.000Z",
+      "first_seen_at": "2026-12-18T20:02:33.667Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1038074/000119312526503103/0001193125-26-503103-index.htm"
+    },
+    {
+      "company": "STRUCTURED OBLIGATIONS CORP LONG TERM CERT SER 2003 3",
+      "form": "8-K",
+      "accession": "0001539497-26-003373",
+      "accepted_at": "2026-12-18T20:01:35.000Z",
+      "first_seen_at": "2026-12-18T20:02:33.667Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1255604/000153949726003373/0001539497-26-003373-index.htm"
+    },
+    {
+      "company": "STRUCTURED OBLIGATIONS CORP SELECT NOTES TRUST LT SER 2003-2",
+      "form": "8-K",
+      "accession": "0001539497-26-003372",
+      "accepted_at": "2026-12-18T19:59:35.000Z",
+      "first_seen_at": "2026-12-18T20:00:28.201Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1227090/000153949726003372/0001539497-26-003372-index.htm"
+    },
+    {
+      "company": "STRUCTURED OBLIGATIONS CORP SELECT NOTES TRUST LT SER 2003-1",
+      "form": "8-K",
+      "accession": "0001539497-26-003371",
+      "accepted_at": "2026-12-18T19:57:08.000Z",
+      "first_seen_at": "2026-12-18T19:57:28.056Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1223444/000153949726003371/0001539497-26-003371-index.htm"
+    },
+    {
       "company": "Strategic Student & Senior Housing Trust, Inc.",
       "form": "8-K",
       "accession": "0001193125-26-503081",
@@ -752,54 +800,6 @@
       "accepted_at": "2026-12-18T12:26:57.000Z",
       "first_seen_at": "2026-12-18T17:26:03.483Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010644/0001654954-26-010644-index.htm"
-    },
-    {
-      "company": "AFFILIATED MANAGERS GROUP, INC.",
-      "form": "8-K",
-      "accession": "0001193125-26-502119",
-      "accepted_at": "2026-12-18T12:14:31.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1004434/000119312526502119/0001193125-26-502119-index.htm"
-    },
-    {
-      "company": "Madison Air Solutions Corp",
-      "form": "8-K",
-      "accession": "0001628280-26-080237",
-      "accepted_at": "2026-12-18T12:08:56.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2098430/000162828026080237/0001628280-26-080237-index.htm"
-    },
-    {
-      "company": "DARDEN RESTAURANTS INC",
-      "form": "8-K",
-      "accession": "0000940944-26-000079",
-      "accepted_at": "2026-12-18T12:04:19.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm"
-    },
-    {
-      "company": "SIGNET JEWELERS LTD",
-      "form": "8-K",
-      "accession": "0000832988-26-000298",
-      "accepted_at": "2026-12-18T12:03:38.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000298/0000832988-26-000298-index.htm"
-    },
-    {
-      "company": "SharonAI Holdings Inc.",
-      "form": "8-K",
-      "accession": "0001493152-26-057289",
-      "accepted_at": "2026-12-18T12:00:41.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/0001493152-26-057289-index.htm"
-    },
-    {
-      "company": "AB Private Lending Fund",
-      "form": "8-K",
-      "accession": "0001193125-26-502098",
-      "accepted_at": "2026-12-18T12:00:41.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1982701/000119312526502098/0001193125-26-502098-index.htm"
     }
   ],
   "guidance": [
@@ -1564,6 +1564,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-18T19:55:18.439Z",
-  "latest_poll_at": "2026-12-18T19:54:36.818Z"
+  "generated_at": "2026-12-18T20:10:40.910Z",
+  "latest_poll_at": "2026-12-18T20:10:29.147Z"
 }
