@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "ALPHA MODUS HOLDINGS, INC.",
+      "form": "8-K",
+      "accession": "0001493152-26-057383",
+      "accepted_at": "2026-12-18T20:22:09.000Z",
+      "first_seen_at": "2026-12-18T20:22:34.866Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226057383/0001493152-26-057383-index.htm"
+    },
+    {
+      "company": "Stepstone Private Credit Fund LLC",
+      "form": "8-K",
+      "accession": "0001193125-26-503121",
+      "accepted_at": "2026-12-18T20:14:41.000Z",
+      "first_seen_at": "2026-12-18T20:15:29.305Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1950803/000119312526503121/0001193125-26-503121-index.htm"
+    },
+    {
+      "company": "Scully Royalty Ltd.",
+      "form": "6-K",
+      "accession": "0001104659-26-139082",
+      "accepted_at": "2026-12-18T20:14:04.000Z",
+      "first_seen_at": "2026-12-18T20:15:33.963Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/16859/000110465926139082/0001104659-26-139082-index.htm"
+    },
+    {
       "company": "STRUCTURED OBLIGATIONS CORP LONG TERM CERTS SER 2003-5",
       "form": "8-K",
       "accession": "0001539497-26-003375",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-18T12:39:17.000Z",
       "first_seen_at": "2026-12-18T17:26:03.483Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1786909/000120561326000091/0001205613-26-000091-index.htm"
-    },
-    {
-      "company": "AST SpaceMobile, Inc.",
-      "form": "8-K",
-      "accession": "0001493152-26-057290",
-      "accepted_at": "2026-12-18T12:30:14.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/0001493152-26-057290-index.htm"
-    },
-    {
-      "company": "Damora Therapeutics, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-502133",
-      "accepted_at": "2026-12-18T12:30:07.000Z",
-      "first_seen_at": "2026-12-18T17:26:02.184Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526502133/0001193125-26-502133-index.htm"
-    },
-    {
-      "company": "VODAFONE GROUP PUBLIC LTD CO",
-      "form": "6-K",
-      "accession": "0001654954-26-010644",
-      "accepted_at": "2026-12-18T12:26:57.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010644/0001654954-26-010644-index.htm"
     }
   ],
   "guidance": [
@@ -1564,6 +1564,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-18T20:10:40.910Z",
-  "latest_poll_at": "2026-12-18T20:10:29.147Z"
+  "generated_at": "2026-12-18T20:26:06.441Z",
+  "latest_poll_at": "2026-12-18T20:25:30.431Z"
 }
