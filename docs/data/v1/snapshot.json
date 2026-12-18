@@ -2,6 +2,22 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Capitol Federal Financial, Inc.",
+      "form": "8-K",
+      "accession": "0001490906-26-000051",
+      "accepted_at": "2026-12-18T20:32:26.000Z",
+      "first_seen_at": "2026-12-18T20:33:39.869Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1490906/000149090626000051/0001490906-26-000051-index.htm"
+    },
+    {
+      "company": "CRESUD INC",
+      "form": "6-K",
+      "accession": "0001034957-26-000093",
+      "accepted_at": "2026-12-18T20:32:06.000Z",
+      "first_seen_at": "2026-12-18T20:32:43.285Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1034957/000103495726000093/0001034957-26-000093-index.htm"
+    },
+    {
       "company": "ALPHA MODUS HOLDINGS, INC.",
       "form": "8-K",
       "accession": "0001493152-26-057383",
@@ -784,22 +800,6 @@
       "accepted_at": "2026-12-18T12:49:39.000Z",
       "first_seen_at": "2026-12-18T17:26:02.184Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026080245/0001628280-26-080245-index.htm"
-    },
-    {
-      "company": "DS SMITH PLC",
-      "form": "6-K",
-      "accession": "0001654954-26-010647",
-      "accepted_at": "2026-12-18T12:44:26.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/2145470/000165495426010647/0001654954-26-010647-index.htm"
-    },
-    {
-      "company": "Sibanye Stillwater Ltd",
-      "form": "6-K",
-      "accession": "0001205613-26-000091",
-      "accepted_at": "2026-12-18T12:39:17.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1786909/000120561326000091/0001205613-26-000091-index.htm"
     }
   ],
   "guidance": [
@@ -1564,6 +1564,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-18T20:26:06.441Z",
-  "latest_poll_at": "2026-12-18T20:25:30.431Z"
+  "generated_at": "2026-12-18T20:41:24.282Z",
+  "latest_poll_at": "2026-12-18T20:40:43.387Z"
 }
