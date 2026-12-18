@@ -2,6 +2,30 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "COPART INC",
+      "form": "8-K",
+      "accession": "0001193125-26-503454",
+      "accepted_at": "2026-12-18T22:29:59.000Z",
+      "first_seen_at": "2026-12-18T22:31:44.282Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526503454/0001193125-26-503454-index.htm"
+    },
+    {
+      "company": "Freight Technologies, Inc.",
+      "form": "6-K",
+      "accession": "0001493152-26-057511",
+      "accepted_at": "2026-12-18T22:29:19.000Z",
+      "first_seen_at": "2026-12-18T22:30:03.177Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1687542/000149315226057511/0001493152-26-057511-index.htm"
+    },
+    {
+      "company": "SOAR AI, Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-057509",
+      "accepted_at": "2026-12-18T22:28:42.000Z",
+      "first_seen_at": "2026-12-18T22:29:44.087Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/0001493152-26-057509-index.htm"
+    },
+    {
       "company": "Hess Midstream LP",
       "form": "8-K",
       "accession": "0001193125-26-503450",
@@ -776,30 +800,6 @@
       "accepted_at": "2026-12-18T21:25:04.000Z",
       "first_seen_at": "2026-12-18T21:25:36.418Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/1412502/000110465926139151/0001104659-26-139151-index.htm"
-    },
-    {
-      "company": "BlackRock HPS Credit Strategies Fund",
-      "form": "8-K",
-      "accession": "0001193125-26-503296",
-      "accepted_at": "2026-12-18T21:23:58.000Z",
-      "first_seen_at": "2026-12-18T21:24:36.012Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1752019/000119312526503296/0001193125-26-503296-index.htm"
-    },
-    {
-      "company": "Omada Health, Inc.",
-      "form": "8-K/A",
-      "accession": "0001628280-26-080419",
-      "accepted_at": "2026-12-18T21:19:39.000Z",
-      "first_seen_at": "2026-12-18T21:20:38.770Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1611115/000162828026080419/0001628280-26-080419-index.htm"
-    },
-    {
-      "company": "CVR ENERGY INC",
-      "form": "8-K",
-      "accession": "0001376139-26-000060",
-      "accepted_at": "2026-12-18T21:19:14.000Z",
-      "first_seen_at": "2026-12-18T21:20:38.770Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000060/0001376139-26-000060-index.htm"
     }
   ],
   "guidance": [
@@ -1594,6 +1594,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-18T22:29:24.160Z",
-  "latest_poll_at": "2026-12-18T22:28:45.326Z"
+  "generated_at": "2026-12-18T22:44:46.717Z",
+  "latest_poll_at": "2026-12-18T22:44:45.292Z"
 }
