@@ -2,6 +2,14 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "DAVIS COMMODITIES Ltd",
+      "form": "6-K",
+      "accession": "0001683168-26-009649",
+      "accepted_at": "2026-12-18T17:56:29.000Z",
+      "first_seen_at": "2026-12-18T17:57:30.810Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1949478/000168316826009649/0001683168-26-009649-index.htm"
+    },
+    {
       "company": "PEARSON PLC",
       "form": "6-K",
       "accession": "0001654954-26-010664",
@@ -792,14 +800,6 @@
       "accepted_at": "2026-12-18T11:06:59.000Z",
       "first_seen_at": "2026-12-18T17:26:03.483Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2152859/000119312526502008/0001193125-26-502008-index.htm"
-    },
-    {
-      "company": "NOAH HOLDINGS LTD",
-      "form": "6-K",
-      "accession": "0001104659-26-138783",
-      "accepted_at": "2026-12-18T11:06:11.000Z",
-      "first_seen_at": "2026-12-18T17:26:03.483Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1499543/000110465926138783/0001104659-26-138783-index.htm"
     }
   ],
   "guidance": [
@@ -1564,6 +1564,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-18T17:52:53.628Z",
-  "latest_poll_at": "2026-12-18T17:52:22.964Z"
+  "generated_at": "2026-12-18T18:08:11.781Z",
+  "latest_poll_at": "2026-12-18T18:07:24.624Z"
 }
