@@ -2,6 +2,102 @@
   "schema_version": 1,
   "filings": [
     {
+      "company": "Aterian, Inc.",
+      "form": "8-K",
+      "accession": "0001437749-26-040313",
+      "accepted_at": "2026-12-18T21:55:56.000Z",
+      "first_seen_at": "2026-12-18T21:56:40.266Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1757715/000143774926040313/0001437749-26-040313-index.htm"
+    },
+    {
+      "company": "Macro Bank Inc.",
+      "form": "6-K",
+      "accession": "0001104659-26-139184",
+      "accepted_at": "2026-12-18T21:55:14.000Z",
+      "first_seen_at": "2026-12-18T21:55:40.990Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1347426/000110465926139184/0001104659-26-139184-index.htm"
+    },
+    {
+      "company": "ETHAN ALLEN INTERIORS INC",
+      "form": "8-K",
+      "accession": "0001437749-26-040312",
+      "accepted_at": "2026-12-18T21:53:11.000Z",
+      "first_seen_at": "2026-12-18T21:53:39.834Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/896156/000143774926040312/0001437749-26-040312-index.htm"
+    },
+    {
+      "company": "SARATOGA INVESTMENT CORP.",
+      "form": "8-K",
+      "accession": "0001213900-26-130962",
+      "accepted_at": "2026-12-18T21:52:22.000Z",
+      "first_seen_at": "2026-12-18T21:53:39.834Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1377936/000121390026130962/0001213900-26-130962-index.htm"
+    },
+    {
+      "company": "Better Home & Finance Holding Co",
+      "form": "8-K",
+      "accession": "0001628280-26-080461",
+      "accepted_at": "2026-12-18T21:46:12.000Z",
+      "first_seen_at": "2026-12-18T21:47:46.758Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/0001628280-26-080461-index.htm"
+    },
+    {
+      "company": "Genprex, Inc.",
+      "form": "8-K",
+      "accession": "0001437749-26-040307",
+      "accepted_at": "2026-12-18T21:45:37.000Z",
+      "first_seen_at": "2026-12-18T21:46:39.038Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1595248/000143774926040307/0001437749-26-040307-index.htm"
+    },
+    {
+      "company": "Telomir Pharmaceuticals, Inc.",
+      "form": "8-K",
+      "accession": "0001493152-26-057437",
+      "accepted_at": "2026-12-18T21:45:27.000Z",
+      "first_seen_at": "2026-12-18T21:46:39.038Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1971532/000149315226057437/0001493152-26-057437-index.htm"
+    },
+    {
+      "company": "ICON PLC",
+      "form": "6-K",
+      "accession": "0001628280-26-080459",
+      "accepted_at": "2026-12-18T21:45:18.000Z",
+      "first_seen_at": "2026-12-18T21:46:50.330Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1060955/000162828026080459/0001628280-26-080459-index.htm"
+    },
+    {
+      "company": "Cottonwood Communities, Inc.",
+      "form": "8-K",
+      "accession": "0001692951-26-000246",
+      "accepted_at": "2026-12-18T21:42:59.000Z",
+      "first_seen_at": "2026-12-18T21:43:38.723Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000246/0001692951-26-000246-index.htm"
+    },
+    {
+      "company": "INNOVATE Corp.",
+      "form": "8-K",
+      "accession": "0001006837-26-000147",
+      "accepted_at": "2026-12-18T21:42:46.000Z",
+      "first_seen_at": "2026-12-18T21:43:38.723Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000147/0001006837-26-000147-index.htm"
+    },
+    {
+      "company": "DESTINATION XL GROUP, INC.",
+      "form": "8-K",
+      "accession": "0001193125-26-503355",
+      "accepted_at": "2026-12-18T21:42:28.000Z",
+      "first_seen_at": "2026-12-18T21:43:38.723Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526503355/0001193125-26-503355-index.htm"
+    },
+    {
+      "company": "CB Financial Services, Inc.",
+      "form": "8-K",
+      "accession": "0001605301-26-000047",
+      "accepted_at": "2026-12-18T21:42:24.000Z",
+      "first_seen_at": "2026-12-18T21:43:38.723Z",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1605301/000160530126000047/0001605301-26-000047-index.htm"
+    },
+    {
       "company": "PAPA JOHNS INTERNATIONAL INC",
       "form": "8-K",
       "accession": "0001628280-26-080453",
@@ -704,102 +800,6 @@
       "accepted_at": "2026-12-18T21:05:32.000Z",
       "first_seen_at": "2026-12-18T21:06:34.157Z",
       "sec_url": "https://www.sec.gov/Archives/edgar/data/2009312/000149315226057403/0001493152-26-057403-index.htm"
-    },
-    {
-      "company": "AMTD Digital Inc.",
-      "form": "6-K",
-      "accession": "0001213900-26-130912",
-      "accepted_at": "2026-12-18T21:05:31.000Z",
-      "first_seen_at": "2026-12-18T21:06:35.429Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1809691/000121390026130912/0001213900-26-130912-index.htm"
-    },
-    {
-      "company": "AMTD IDEA GROUP",
-      "form": "6-K",
-      "accession": "0001213900-26-130911",
-      "accepted_at": "2026-12-18T21:05:31.000Z",
-      "first_seen_at": "2026-12-18T21:06:35.429Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1769731/000121390026130911/0001213900-26-130911-index.htm"
-    },
-    {
-      "company": "Oaktree Gardens OLP, LLC",
-      "form": "8-K",
-      "accession": "0001193125-26-503220",
-      "accepted_at": "2026-12-18T21:05:29.000Z",
-      "first_seen_at": "2026-12-18T21:06:34.157Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1974793/000119312526503220/0001193125-26-503220-index.htm"
-    },
-    {
-      "company": "BX Liquidation, Inc.",
-      "form": "8-K",
-      "accession": "0001104659-26-139112",
-      "accepted_at": "2026-12-18T21:05:22.000Z",
-      "first_seen_at": "2026-12-18T21:06:34.157Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926139112/0001104659-26-139112-index.htm"
-    },
-    {
-      "company": "Zoned Properties, Inc.",
-      "form": "8-K",
-      "accession": "0001213900-26-130908",
-      "accepted_at": "2026-12-18T21:05:19.000Z",
-      "first_seen_at": "2026-12-18T21:06:34.157Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026130908/0001213900-26-130908-index.htm"
-    },
-    {
-      "company": "NU SKIN ENTERPRISES, INC.",
-      "form": "8-K",
-      "accession": "0001140361-26-048844",
-      "accepted_at": "2026-12-18T21:05:19.000Z",
-      "first_seen_at": "2026-12-18T21:06:34.157Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126048844/0001140361-26-048844-index.htm"
-    },
-    {
-      "company": "Polyrizon Ltd.",
-      "form": "6-K",
-      "accession": "0001213900-26-130910",
-      "accepted_at": "2026-12-18T21:05:18.000Z",
-      "first_seen_at": "2026-12-18T21:06:35.429Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1893645/000121390026130910/0001213900-26-130910-index.htm"
-    },
-    {
-      "company": "Sono Group N.V.",
-      "form": "8-K",
-      "accession": "0001171843-26-008167",
-      "accepted_at": "2026-12-18T21:05:17.000Z",
-      "first_seen_at": "2026-12-18T21:06:34.157Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326008167/0001171843-26-008167-index.htm"
-    },
-    {
-      "company": "Silvercrest Asset Management Group Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-503213",
-      "accepted_at": "2026-12-18T21:05:16.000Z",
-      "first_seen_at": "2026-12-18T21:06:34.157Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1549966/000119312526503213/0001193125-26-503213-index.htm"
-    },
-    {
-      "company": "MESA ROYALTY TRUST/TX",
-      "form": "8-K",
-      "accession": "0001104659-26-139113",
-      "accepted_at": "2026-12-18T21:05:16.000Z",
-      "first_seen_at": "2026-12-18T21:06:34.157Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/0001104659-26-139113-index.htm"
-    },
-    {
-      "company": "FibroBiologics, Inc.",
-      "form": "8-K",
-      "accession": "0001193125-26-503201",
-      "accepted_at": "2026-12-18T21:05:15.000Z",
-      "first_seen_at": "2026-12-18T21:06:34.157Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526503201/0001193125-26-503201-index.htm"
-    },
-    {
-      "company": "Intelligent Group Ltd",
-      "form": "6-K",
-      "accession": "0001213900-26-130909",
-      "accepted_at": "2026-12-18T21:05:12.000Z",
-      "first_seen_at": "2026-12-18T21:06:35.429Z",
-      "sec_url": "https://www.sec.gov/Archives/edgar/data/1916416/000121390026130909/0001213900-26-130909-index.htm"
     }
   ],
   "guidance": [
@@ -1564,6 +1564,6 @@
     "total_changes": 60,
     "holdout_filings": 125
   },
-  "generated_at": "2026-12-18T21:43:18.811Z",
-  "latest_poll_at": "2026-12-18T21:42:38.983Z"
+  "generated_at": "2026-12-18T21:58:35.532Z",
+  "latest_poll_at": "2026-12-18T21:57:41.127Z"
 }
